@@ -1,0 +1,248 @@
+[0.418s] Invoking command in '/home/unitree/ayapov_ws/build/unitree_ros2_example': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/unitree_ros2/example/src -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/unitree_ros2_example
+[0.529s] -- The C compiler identification is GNU 9.4.0
+[0.623s] -- The CXX compiler identification is GNU 9.4.0
+[0.632s] -- Check for working C compiler: /usr/bin/cc
+[0.768s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.770s] -- Detecting C compiler ABI info
+[0.915s] -- Detecting C compiler ABI info - done
+[0.944s] -- Detecting C compile features
+[0.944s] -- Detecting C compile features - done
+[0.949s] -- Check for working CXX compiler: /usr/bin/c++
+[1.100s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.103s] -- Detecting CXX compiler ABI info
+[1.264s] -- Detecting CXX compiler ABI info - done
+[1.298s] -- Detecting CXX compile features
+[1.299s] -- Detecting CXX compile features - done
+[1.307s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.371s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.371s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.826s] -- Found unitree_go: 0.0.0 (/home/unitree/ayapov_ws/install/unitree_go/share/unitree_go/cmake)
+[1.907s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.929s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[2.111s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[2.170s] -- Found FastRTPS: /opt/ros/foxy/include  
+[2.326s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.580s] -- Found unitree_hg: 0.0.0 (/home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake)
+[2.675s] -- Found unitree_api: 0.0.0 (/home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake)
+[2.773s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[2.873s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[2.878s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[2.880s] -- Looking for pthread.h
+[3.024s] -- Looking for pthread.h - found
+[3.025s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.172s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[3.172s] -- Looking for pthread_create in pthreads
+[3.304s] -- Looking for pthread_create in pthreads - not found
+[3.305s] -- Looking for pthread_create in pthread
+[3.459s] -- Looking for pthread_create in pthread - found
+[3.462s] -- Found Threads: TRUE  
+[3.750s] -- Found rosbag2_cpp: 0.3.11 (/opt/ros/foxy/share/rosbag2_cpp/cmake)
+[3.843s] -- Setting yaml-cpp_DIR to: '/opt/ros/foxy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/lib/cmake/yaml-cpp'
+[3.936s] -- Found yaml-cpp version 0.6.2
+[3.946s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[4.114s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.124s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.129s] -- Configured cppcheck include dirs: /home/unitree/ayapov_ws/src/unitree_ros2/example/src/include;/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common;/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/nlohmann
+[4.129s] -- Configured cppcheck exclude dirs and/or files: 
+[4.138s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[4.138s] -- Configured cpplint exclude dirs and/or files: 
+[4.143s] -- Added test 'lint_cmake' to check CMake code style
+[4.153s] -- Added test 'uncrustify' to check C / C++ code style
+[4.153s] -- Configured uncrustify additional arguments: 
+[4.156s] -- Added test 'xmllint' to check XML markup files
+[4.164s] -- Configuring done
+[4.395s] -- Generating done
+[4.400s] -- Build files have been written to: /home/unitree/ayapov_ws/build/unitree_ros2_example
+[4.428s] Invoked command in '/home/unitree/ayapov_ws/build/unitree_ros2_example' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/unitree_ros2/example/src -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/unitree_ros2_example
+[4.432s] Invoking command in '/home/unitree/ayapov_ws/build/unitree_ros2_example': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/unitree_ros2_example -- -j4 -l4
+[4.535s] [35m[1mScanning dependencies of target go2_robot_state_client[0m
+[4.535s] [35m[1mScanning dependencies of target read_low_state_hg[0m
+[4.535s] [35m[1mScanning dependencies of target low_level_ctrl_hg[0m
+[4.557s] [35m[1mScanning dependencies of target g1_arm_sdk_dds_example[0m
+[4.671s] [  1%] [32mBuilding CXX object CMakeFiles/low_level_ctrl_hg.dir/src/h1-2/lowlevel/low_level_ctrl_hg.cpp.o[0m
+[4.674s] [  3%] [32mBuilding CXX object CMakeFiles/g1_arm_sdk_dds_example.dir/src/g1/high_level/g1_arm_sdk_dds_example.cpp.o[0m
+[4.690s] [  5%] [32mBuilding CXX object CMakeFiles/read_low_state_hg.dir/src/read_low_state_hg.cpp.o[0m
+[4.702s] [  6%] [32mBuilding CXX object CMakeFiles/go2_robot_state_client.dir/src/go2/go2_robot_state_client.cpp.o[0m
+[16.382s] [  8%] [32m[1mLinking CXX executable read_low_state_hg[0m
+[17.039s] [  8%] Built target read_low_state_hg
+[17.078s] [ 10%] [32mBuilding CXX object CMakeFiles/go2_robot_state_client.dir/src/common/motor_crc.cpp.o[0m
+[18.025s] [ 12%] [32mBuilding CXX object CMakeFiles/low_level_ctrl_hg.dir/src/common/motor_crc_hg.cpp.o[0m
+[18.394s] [ 13%] [32mBuilding CXX object CMakeFiles/g1_arm_sdk_dds_example.dir/src/common/motor_crc.cpp.o[0m
+[22.223s] [ 15%] [32m[1mLinking CXX executable low_level_ctrl_hg[0m
+[22.496s] [35m[1mScanning dependencies of target g1_ankle_swing_example[0m
+[22.606s] [ 17%] [32mBuilding CXX object CMakeFiles/g1_ankle_swing_example.dir/src/g1/lowlevel/g1_ankle_swing_example.cpp.o[0m
+[22.858s] [ 17%] Built target low_level_ctrl_hg
+[22.886s] [35m[1mScanning dependencies of target read_wireless_controller[0m
+[22.977s] [ 18%] [32mBuilding CXX object CMakeFiles/read_wireless_controller.dir/src/read_wireless_controller.cpp.o[0m
+[23.337s] [ 20%] [32m[1mLinking CXX executable g1_arm_sdk_dds_example[0m
+[23.977s] [ 20%] Built target g1_arm_sdk_dds_example
+[24.007s] [35m[1mScanning dependencies of target b2w_sport_client[0m
+[24.126s] [ 22%] [32mBuilding CXX object CMakeFiles/b2w_sport_client.dir/src/b2w/b2w_sport_client.cpp.o[0m
+[24.235s] [ 24%] [32m[1mLinking CXX executable go2_robot_state_client[0m
+[24.979s] [ 24%] Built target go2_robot_state_client
+[25.011s] [35m[1mScanning dependencies of target read_low_state[0m
+[25.101s] [ 25%] [32mBuilding CXX object CMakeFiles/read_low_state.dir/src/read_low_state.cpp.o[0m
+[33.722s] [ 27%] [32mBuilding CXX object CMakeFiles/b2w_sport_client.dir/src/common/ros2_b2_sport_client.cpp.o[0m
+[33.848s] [ 29%] [32m[1mLinking CXX executable read_wireless_controller[0m
+[34.396s] [ 29%] Built target read_wireless_controller
+[34.424s] [35m[1mScanning dependencies of target low_level_ctrl[0m
+[34.514s] [ 31%] [32mBuilding CXX object CMakeFiles/low_level_ctrl.dir/src/low_level_ctrl.cpp.o[0m
+[36.283s] [ 32%] [32m[1mLinking CXX executable read_low_state[0m
+[36.918s] [ 32%] Built target read_low_state
+[36.953s] [ 34%] [32mBuilding CXX object CMakeFiles/low_level_ctrl.dir/src/common/motor_crc.cpp.o[0m
+[40.965s] [ 36%] [32mBuilding CXX object CMakeFiles/g1_ankle_swing_example.dir/src/common/motor_crc_hg.cpp.o[0m
+[41.094s] [35m[1mScanning dependencies of target read_motion_state[0m
+[41.193s] [ 37%] [32mBuilding CXX object CMakeFiles/read_motion_state.dir/src/read_motion_state.cpp.o[0m
+[42.118s] [ 39%] [32m[1mLinking CXX executable low_level_ctrl[0m
+[42.516s] [ 39%] Built target low_level_ctrl
+[42.543s] [35m[1mScanning dependencies of target go2_sport_client[0m
+[42.657s] [ 41%] [32mBuilding CXX object CMakeFiles/go2_sport_client.dir/src/go2/go2_sport_client.cpp.o[0m
+[43.235s] [ 43%] [32m[1mLinking CXX executable b2w_sport_client[0m
+[43.713s] [ 43%] Built target b2w_sport_client
+[43.750s] [ 44%] [32mBuilding CXX object CMakeFiles/go2_sport_client.dir/src/common/ros2_sport_client.cpp.o[0m
+[45.953s] [ 46%] [32m[1mLinking CXX executable g1_ankle_swing_example[0m
+[46.816s] [ 46%] Built target g1_ankle_swing_example
+[46.843s] [35m[1mScanning dependencies of target b2_stand_example[0m
+[46.949s] [ 48%] [32mBuilding CXX object CMakeFiles/b2_stand_example.dir/src/b2/b2_stand_example.cpp.o[0m
+[47.253s] In file included from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common/b2_base_client.hpp:16[m[K,
+[47.254s]                  from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/b2/b2_motion_switch_client.hpp:11[m[K,
+[47.254s]                  from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/b2/b2_stand_example.cpp:11[m[K:
+[47.254s] [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common/ut_errror.hpp:13:59:[m[K [01;35m[Kwarning: [m[Kbackslash-newline at end of file
+[47.254s]    13 | #define UT_PRINT_ERR(code, error)                         \
+[47.254s]       |                                                            
+[53.356s] [ 50%] [32m[1mLinking CXX executable read_motion_state[0m
+[53.955s] [ 50%] Built target read_motion_state
+[53.984s] [35m[1mScanning dependencies of target go2_stand_example[0m
+[54.124s] [ 51%] [32mBuilding CXX object CMakeFiles/go2_stand_example.dir/src/go2/go2_stand_example.cpp.o[0m
+[57.850s] [ 53%] [32mBuilding CXX object CMakeFiles/go2_stand_example.dir/src/common/motor_crc.cpp.o[0m
+[61.257s] [ 55%] [32m[1mLinking CXX executable go2_sport_client[0m
+[62.338s] [ 55%] Built target go2_sport_client
+[62.372s] [35m[1mScanning dependencies of target g1_low_level_example[0m
+[62.469s] [ 56%] [32mBuilding CXX object CMakeFiles/g1_low_level_example.dir/src/g1/lowlevel/g1_low_level_example.cpp.o[0m
+[63.255s] [ 58%] [32mBuilding CXX object CMakeFiles/g1_low_level_example.dir/src/common/motor_crc_hg.cpp.o[0m
+[67.412s] [ 60%] [32m[1mLinking CXX executable go2_stand_example[0m
+[67.658s] [35m[1mScanning dependencies of target g1_dex3_example[0m
+[67.845s] [ 62%] [32mBuilding CXX object CMakeFiles/g1_dex3_example.dir/src/g1/dex3/g1_dex3_example.cpp.o[0m
+[68.013s] [ 62%] Built target go2_stand_example
+[68.042s] [ 63%] [32mBuilding CXX object CMakeFiles/g1_dex3_example.dir/src/common/motor_crc.cpp.o[0m
+[68.537s] [ 65%] [32mBuilding CXX object CMakeFiles/b2_stand_example.dir/src/common/motor_crc.cpp.o[0m
+[73.144s] [35m[1mScanning dependencies of target g1_loco_client_example[0m
+[73.257s] [ 67%] [32mBuilding CXX object CMakeFiles/g1_loco_client_example.dir/src/g1/high_level/loco_client_example.cpp.o[0m
+[73.477s] [ 68%] [32m[1mLinking CXX executable b2_stand_example[0m
+[73.583s] In file included from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common/base_client.hpp:11[m[K,
+[73.583s]                  from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/g1/g1_loco_client.hpp:10[m[K,
+[73.584s]                  from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/g1/high_level/loco_client_example.cpp:3[m[K:
+[73.584s] [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common/ut_errror.hpp:13:59:[m[K [01;35m[Kwarning: [m[Kbackslash-newline at end of file
+[73.584s]    13 | #define UT_PRINT_ERR(code, error)                         \
+[73.584s]       |                                                            
+[74.358s] [ 68%] Built target b2_stand_example
+[74.385s] [35m[1mScanning dependencies of target g1_audio_client_example[0m
+[74.491s] [ 70%] [32mBuilding CXX object CMakeFiles/g1_audio_client_example.dir/src/g1/audio_client/g1_audio_client_example.cpp.o[0m
+[74.852s] In file included from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common/base_client.hpp:11[m[K,
+[74.852s]                  from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/g1/g1_audio_client.hpp:6[m[K,
+[74.852s]                  from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/g1/audio_client/g1_audio_client_example.cpp:11[m[K:
+[74.852s] [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common/ut_errror.hpp:13:59:[m[K [01;35m[Kwarning: [m[Kbackslash-newline at end of file
+[74.853s]    13 | #define UT_PRINT_ERR(code, error)                         \
+[74.853s]       |                                                            
+[75.751s] [ 72%] [32m[1mLinking CXX executable g1_low_level_example[0m
+[76.375s] [ 72%] Built target g1_low_level_example
+[76.404s] [35m[1mScanning dependencies of target b2w_stand_example[0m
+[76.517s] [ 74%] [32mBuilding CXX object CMakeFiles/b2w_stand_example.dir/src/b2w/b2w_stand_example.cpp.o[0m
+[76.847s] In file included from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common/b2_base_client.hpp:16[m[K,
+[76.847s]                  from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/b2/b2_motion_switch_client.hpp:11[m[K,
+[76.847s]                  from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/b2w/b2w_stand_example.cpp:11[m[K:
+[76.847s] [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common/ut_errror.hpp:13:59:[m[K [01;35m[Kwarning: [m[Kbackslash-newline at end of file
+[76.847s]    13 | #define UT_PRINT_ERR(code, error)                         \
+[76.847s]       |                                                            
+[84.556s] [ 75%] [32m[1mLinking CXX executable g1_dex3_example[0m
+[85.188s] [ 75%] Built target g1_dex3_example
+[85.227s] [ 77%] [32mBuilding CXX object CMakeFiles/b2w_stand_example.dir/src/common/motor_crc.cpp.o[0m
+[90.256s] [35m[1mScanning dependencies of target g1_dual_arm_example[0m
+[90.372s] [ 79%] [32mBuilding CXX object CMakeFiles/g1_dual_arm_example.dir/src/g1/lowlevel/g1_dual_arm_example.cpp.o[0m
+[90.709s] In file included from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common/base_client.hpp:11[m[K,
+[90.710s]                  from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/g1/g1_motion_switch_client.hpp:11[m[K,
+[90.710s]                  from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/g1/lowlevel/g1_dual_arm_example.cpp:18[m[K:
+[90.710s] [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common/ut_errror.hpp:13:59:[m[K [01;35m[Kwarning: [m[Kbackslash-newline at end of file
+[90.710s]    13 | #define UT_PRINT_ERR(code, error)                         \
+[90.710s]       |                                                            
+[92.413s] [ 81%] [32mBuilding CXX object CMakeFiles/g1_loco_client_example.dir/src/common/motor_crc.cpp.o[0m
+[93.795s] [ 82%] [32m[1mLinking CXX executable g1_audio_client_example[0m
+[94.708s] [ 82%] Built target g1_audio_client_example
+[94.775s] [35m[1mScanning dependencies of target g1_arm_action_example[0m
+[94.891s] [ 84%] [32mBuilding CXX object CMakeFiles/g1_arm_action_example.dir/src/g1/high_level/g1_arm_action_example.cpp.o[0m
+[94.998s] In file included from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/g1/high_level/g1_arm_action_example.cpp:11[m[K:
+[94.998s] [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common/ut_errror.hpp:13:59:[m[K [01;35m[Kwarning: [m[Kbackslash-newline at end of file
+[94.998s]    13 | #define UT_PRINT_ERR(code, error)                         \
+[94.998s]       |                                                            
+[97.785s] [ 86%] [32m[1mLinking CXX executable g1_loco_client_example[0m
+[98.563s] [ 86%] Built target g1_loco_client_example
+[98.605s] [ 87%] [32mBuilding CXX object CMakeFiles/g1_arm_action_example.dir/src/common/motor_crc.cpp.o[0m
+[98.867s] [ 89%] [32m[1mLinking CXX executable b2w_stand_example[0m
+[99.764s] In file included from [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/g1/high_level/g1_arm_action_example.cpp:12[m[K:
+[99.764s] [01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/g1/g1_arm_action_client.hpp:45:51:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[99.765s]    45 |     "sport_services_interface#Expert%20interface")[01;35m[K;[m[K
+[99.765s]       |                                                   [01;35m[K^[m[K
+[99.808s] [ 89%] Built target b2w_stand_example
+[99.848s] [ 91%] [32mBuilding CXX object CMakeFiles/g1_dual_arm_example.dir/src/common/motor_crc_hg.cpp.o[0m
+[103.764s] [35m[1mScanning dependencies of target b2_sport_client[0m
+[103.872s] [ 93%] [32mBuilding CXX object CMakeFiles/b2_sport_client.dir/src/b2/b2_sport_client.cpp.o[0m
+[104.857s] [ 94%] [32mBuilding CXX object CMakeFiles/b2_sport_client.dir/src/common/ros2_b2_sport_client.cpp.o[0m
+[112.862s] [ 96%] [32m[1mLinking CXX executable g1_arm_action_example[0m
+[113.636s] [ 96%] Built target g1_arm_action_example
+[114.294s] [ 98%] [32m[1mLinking CXX executable b2_sport_client[0m
+[114.698s] [ 98%] Built target b2_sport_client
+[115.963s] [100%] [32m[1mLinking CXX executable g1_dual_arm_example[0m
+[116.805s] [100%] Built target g1_dual_arm_example
+[116.834s] Invoked command in '/home/unitree/ayapov_ws/build/unitree_ros2_example' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/unitree_ros2_example -- -j4 -l4
+[117.034s] Invoking command in '/home/unitree/ayapov_ws/build/unitree_ros2_example': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/unitree_ros2_example
+[117.057s] -- Install configuration: ""
+[117.057s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/low_level_ctrl
+[117.059s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/low_level_ctrl" to ""
+[117.059s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/low_level_ctrl_hg
+[117.063s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/low_level_ctrl_hg" to ""
+[117.063s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_low_level_example
+[117.067s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_low_level_example" to ""
+[117.067s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_low_state
+[117.070s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_low_state" to ""
+[117.071s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_low_state_hg
+[117.074s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_low_state_hg" to ""
+[117.074s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_motion_state
+[117.078s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_motion_state" to ""
+[117.078s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_wireless_controller
+[117.081s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_wireless_controller" to ""
+[117.081s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_sport_client
+[117.088s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_sport_client" to ""
+[117.088s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_stand_example
+[117.091s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_stand_example" to ""
+[117.092s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_robot_state_client
+[117.096s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_robot_state_client" to ""
+[117.096s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_arm_sdk_dds_example
+[117.100s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_arm_sdk_dds_example" to ""
+[117.100s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_arm_action_example
+[117.105s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_arm_action_example" to ""
+[117.106s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_dex3_example
+[117.109s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_dex3_example" to ""
+[117.109s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_loco_client_example
+[117.115s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_loco_client_example" to ""
+[117.115s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_ankle_swing_example
+[117.120s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_ankle_swing_example" to ""
+[117.120s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_dual_arm_example
+[117.127s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_dual_arm_example" to ""
+[117.127s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_audio_client_example
+[117.132s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_audio_client_example" to ""
+[117.133s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/ament_index/resource_index/package_run_dependencies/unitree_ros2_example
+[117.133s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/ament_index/resource_index/parent_prefix_path/unitree_ros2_example
+[117.133s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/ament_prefix_path.sh
+[117.133s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/ament_prefix_path.dsv
+[117.134s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/path.sh
+[117.134s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/path.dsv
+[117.134s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.bash
+[117.135s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.sh
+[117.135s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.zsh
+[117.135s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.dsv
+[117.135s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/package.dsv
+[117.136s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/ament_index/resource_index/packages/unitree_ros2_example
+[117.137s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/cmake/unitree_ros2_exampleConfig.cmake
+[117.137s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/cmake/unitree_ros2_exampleConfig-version.cmake
+[117.137s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/package.xml
+[117.142s] Invoked command in '/home/unitree/ayapov_ws/build/unitree_ros2_example' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/unitree_ros2_example

@@ -1,0 +1,64 @@
+[0.408s] Invoking command in '/home/unitree/ayapov_ws/build/unitree_ros2_example': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/unitree_hg:/home/unitree/ayapov_ws/install/unitree_go:/home/unitree/ayapov_ws/install/unitree_api:/home/unitree/ayapov_ws/install/unitree_ros2_example:/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rf2o_laser_odometry:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/navigation2:/home/unitree/ayapov_ws/install/go2_interfaces:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/unitree_ros2_example -- -j4 -l4
+[0.607s] [  6%] Built target read_low_state_hg
+[0.607s] [  3%] Built target read_wireless_controller
+[0.613s] [ 11%] Built target low_level_ctrl_hg
+[0.614s] [ 16%] Built target go2_robot_state_client
+[0.680s] [ 26%] Built target read_low_state
+[0.680s] [ 26%] Built target read_motion_state
+[0.680s] [ 27%] Built target b2w_sport_client
+[0.696s] [ 32%] Built target low_level_ctrl
+[0.711s] [35m[1mScanning dependencies of target go2_velocity_control[0m
+[0.758s] [ 37%] Built target b2_stand_example
+[0.758s] [ 42%] Built target go2_sport_client
+[0.786s] [ 47%] Built target go2_stand_example
+[0.807s] [ 49%] [32mBuilding CXX object CMakeFiles/go2_velocity_control.dir/src/go2/go2_velocity_control.cpp.o[0m
+[0.829s] [ 59%] Built target g1_ankle_swing_example
+[0.829s] [ 59%] Built target g1_low_level_example
+[0.861s] [ 63%] Built target g1_arm_sdk_dds_example
+[0.910s] [ 68%] Built target g1_loco_client_example
+[0.919s] [ 73%] Built target g1_dex3_example
+[0.940s] [ 77%] Built target g1_audio_client_example
+[0.991s] [ 81%] Built target b2w_stand_example
+[1.000s] [ 86%] Built target g1_dual_arm_example
+[1.018s] [ 91%] Built target g1_arm_action_example
+[1.064s] [ 96%] Built target b2_sport_client
+[13.866s] [ 98%] [32m[1mLinking CXX executable go2_velocity_control[0m
+[14.724s] [100%] Built target go2_velocity_control
+[14.752s] Invoked command in '/home/unitree/ayapov_ws/build/unitree_ros2_example' returned '0': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/unitree_hg:/home/unitree/ayapov_ws/install/unitree_go:/home/unitree/ayapov_ws/install/unitree_api:/home/unitree/ayapov_ws/install/unitree_ros2_example:/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rf2o_laser_odometry:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/navigation2:/home/unitree/ayapov_ws/install/go2_interfaces:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/unitree_ros2_example -- -j4 -l4
+[14.951s] Invoking command in '/home/unitree/ayapov_ws/build/unitree_ros2_example': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/unitree_hg:/home/unitree/ayapov_ws/install/unitree_go:/home/unitree/ayapov_ws/install/unitree_api:/home/unitree/ayapov_ws/install/unitree_ros2_example:/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rf2o_laser_odometry:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/navigation2:/home/unitree/ayapov_ws/install/go2_interfaces:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/unitree_ros2_example
+[14.973s] -- Install configuration: ""
+[14.973s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/low_level_ctrl
+[14.974s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/low_level_ctrl_hg
+[14.975s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_low_level_example
+[14.976s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_low_state
+[14.977s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_low_state_hg
+[14.978s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_motion_state
+[14.980s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_wireless_controller
+[14.981s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_sport_client
+[14.981s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_velocity_control
+[14.988s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_velocity_control" to ""
+[14.988s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_stand_example
+[14.989s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_robot_state_client
+[14.990s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_arm_sdk_dds_example
+[14.991s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_arm_action_example
+[14.992s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_dex3_example
+[14.993s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_loco_client_example
+[14.994s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_ankle_swing_example
+[14.995s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_dual_arm_example
+[14.996s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_audio_client_example
+[14.996s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/ament_index/resource_index/package_run_dependencies/unitree_ros2_example
+[14.996s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/ament_index/resource_index/parent_prefix_path/unitree_ros2_example
+[14.997s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/ament_prefix_path.sh
+[14.997s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/ament_prefix_path.dsv
+[14.997s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/path.sh
+[14.998s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/path.dsv
+[14.998s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.bash
+[14.998s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.sh
+[14.998s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.zsh
+[14.998s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.dsv
+[14.999s] -- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/package.dsv
+[14.999s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/ament_index/resource_index/packages/unitree_ros2_example
+[14.999s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/cmake/unitree_ros2_exampleConfig.cmake
+[14.999s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/cmake/unitree_ros2_exampleConfig-version.cmake
+[14.999s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/package.xml
+[15.003s] Invoked command in '/home/unitree/ayapov_ws/build/unitree_ros2_example' returned '0': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/unitree_hg:/home/unitree/ayapov_ws/install/unitree_go:/home/unitree/ayapov_ws/install/unitree_api:/home/unitree/ayapov_ws/install/unitree_ros2_example:/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rf2o_laser_odometry:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/navigation2:/home/unitree/ayapov_ws/install/go2_interfaces:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/unitree_ros2_example

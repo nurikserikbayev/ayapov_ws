@@ -1,0 +1,733 @@
+[0.000000] (-) TimerEvent: {}
+[0.000435] (-) JobUnselected: {'identifier': 'costmap_queue'}
+[0.000739] (-) JobUnselected: {'identifier': 'dwb_core'}
+[0.000918] (-) JobUnselected: {'identifier': 'dwb_critics'}
+[0.001316] (-) JobUnselected: {'identifier': 'dwb_msgs'}
+[0.001593] (-) JobUnselected: {'identifier': 'dwb_plugins'}
+[0.001740] (-) JobUnselected: {'identifier': 'go2_navigation'}
+[0.001780] (-) JobUnselected: {'identifier': 'librealsense2'}
+[0.001814] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.001845] (-) JobUnselected: {'identifier': 'nav2_behavior_tree'}
+[0.001875] (-) JobUnselected: {'identifier': 'nav2_bringup'}
+[0.001905] (-) JobUnselected: {'identifier': 'nav2_bt_navigator'}
+[0.001935] (-) JobUnselected: {'identifier': 'nav2_common'}
+[0.001964] (-) JobUnselected: {'identifier': 'nav2_controller'}
+[0.001994] (-) JobUnselected: {'identifier': 'nav2_core'}
+[0.002023] (-) JobUnselected: {'identifier': 'nav2_costmap_2d'}
+[0.002052] (-) JobUnselected: {'identifier': 'nav2_dwb_controller'}
+[0.002081] (-) JobUnselected: {'identifier': 'nav2_gazebo_spawner'}
+[0.002111] (-) JobUnselected: {'identifier': 'nav2_lifecycle_manager'}
+[0.002140] (-) JobUnselected: {'identifier': 'nav2_map_server'}
+[0.002177] (-) JobUnselected: {'identifier': 'nav2_msgs'}
+[0.002208] (-) JobUnselected: {'identifier': 'nav2_navfn_planner'}
+[0.002238] (-) JobUnselected: {'identifier': 'nav2_planner'}
+[0.002267] (-) JobUnselected: {'identifier': 'nav2_recoveries'}
+[0.002296] (-) JobUnselected: {'identifier': 'nav2_regulated_pure_pursuit_controller'}
+[0.002325] (-) JobUnselected: {'identifier': 'nav2_rviz_plugins'}
+[0.002354] (-) JobUnselected: {'identifier': 'nav2_straightline_planner'}
+[0.002394] (-) JobUnselected: {'identifier': 'nav2_system_tests'}
+[0.002430] (-) JobUnselected: {'identifier': 'nav2_util'}
+[0.002467] (-) JobUnselected: {'identifier': 'nav2_voxel_grid'}
+[0.002505] (-) JobUnselected: {'identifier': 'nav2_waypoint_follower'}
+[0.002546] (-) JobUnselected: {'identifier': 'nav_2d_msgs'}
+[0.002584] (-) JobUnselected: {'identifier': 'nav_2d_utils'}
+[0.002623] (-) JobUnselected: {'identifier': 'rslidar_msg'}
+[0.002660] (-) JobUnselected: {'identifier': 'rslidar_sdk'}
+[0.002698] (-) JobUnselected: {'identifier': 'scout_base'}
+[0.002734] (-) JobUnselected: {'identifier': 'scout_bringup'}
+[0.002770] (-) JobUnselected: {'identifier': 'scout_description'}
+[0.002807] (-) JobUnselected: {'identifier': 'scout_msgs'}
+[0.002844] (-) JobUnselected: {'identifier': 'slam_toolbox'}
+[0.002879] (-) JobUnselected: {'identifier': 'smac_planner'}
+[0.002920] (pointcloud_to_laserscan) JobQueued: {'identifier': 'pointcloud_to_laserscan', 'dependencies': OrderedDict()}
+[0.002966] (rf2o_laser_odometry) JobQueued: {'identifier': 'rf2o_laser_odometry', 'dependencies': OrderedDict()}
+[0.003008] (navigation2) JobQueued: {'identifier': 'navigation2', 'dependencies': OrderedDict([('nav2_common', '/home/unitree/ayapov_ws/install/nav2_common'), ('nav_2d_msgs', '/home/unitree/ayapov_ws/install/nav_2d_msgs'), ('dwb_msgs', '/home/unitree/ayapov_ws/install/dwb_msgs'), ('nav2_msgs', '/home/unitree/ayapov_ws/install/nav2_msgs'), ('nav2_voxel_grid', '/home/unitree/ayapov_ws/install/nav2_voxel_grid'), ('nav2_util', '/home/unitree/ayapov_ws/install/nav2_util'), ('nav2_amcl', '/home/unitree/ayapov_ws/install/nav2_amcl'), ('nav2_behavior_tree', '/home/unitree/ayapov_ws/install/nav2_behavior_tree'), ('nav2_lifecycle_manager', '/home/unitree/ayapov_ws/install/nav2_lifecycle_manager'), ('nav2_map_server', '/home/unitree/ayapov_ws/install/nav2_map_server'), ('nav2_waypoint_follower', '/home/unitree/ayapov_ws/install/nav2_waypoint_follower'), ('nav_2d_utils', '/home/unitree/ayapov_ws/install/nav_2d_utils'), ('nav2_bt_navigator', '/home/unitree/ayapov_ws/install/nav2_bt_navigator'), ('nav2_costmap_2d', '/home/unitree/ayapov_ws/install/nav2_costmap_2d'), ('nav2_rviz_plugins', '/home/unitree/ayapov_ws/install/nav2_rviz_plugins'), ('costmap_queue', '/home/unitree/ayapov_ws/install/costmap_queue'), ('nav2_core', '/home/unitree/ayapov_ws/install/nav2_core'), ('dwb_core', '/home/unitree/ayapov_ws/install/dwb_core'), ('nav2_controller', '/home/unitree/ayapov_ws/install/nav2_controller'), ('nav2_navfn_planner', '/home/unitree/ayapov_ws/install/nav2_navfn_planner'), ('nav2_planner', '/home/unitree/ayapov_ws/install/nav2_planner'), ('nav2_recoveries', '/home/unitree/ayapov_ws/install/nav2_recoveries'), ('nav2_regulated_pure_pursuit_controller', '/home/unitree/ayapov_ws/install/nav2_regulated_pure_pursuit_controller'), ('smac_planner', '/home/unitree/ayapov_ws/install/smac_planner'), ('dwb_critics', '/home/unitree/ayapov_ws/install/dwb_critics'), ('dwb_plugins', '/home/unitree/ayapov_ws/install/dwb_plugins'), ('nav2_dwb_controller', '/home/unitree/ayapov_ws/install/nav2_dwb_controller')])}
+[0.003124] (pointcloud_to_laserscan) JobStarted: {'identifier': 'pointcloud_to_laserscan'}
+[0.099630] (-) TimerEvent: {}
+[0.200416] (-) TimerEvent: {}
+[0.301577] (-) TimerEvent: {}
+[0.360174] (rf2o_laser_odometry) JobStarted: {'identifier': 'rf2o_laser_odometry'}
+[0.401849] (-) TimerEvent: {}
+[0.504469] (-) TimerEvent: {}
+[0.604968] (-) TimerEvent: {}
+[0.706143] (-) TimerEvent: {}
+[0.715110] (navigation2) JobStarted: {'identifier': 'navigation2'}
+[0.806262] (-) TimerEvent: {}
+[0.907234] (-) TimerEvent: {}
+[1.008095] (-) TimerEvent: {}
+[1.073440] (pointcloud_to_laserscan) JobProgress: {'identifier': 'pointcloud_to_laserscan', 'progress': 'cmake'}
+[1.075768] (pointcloud_to_laserscan) Command: {'cmd': ['/usr/bin/cmake', '/home/unitree/ayapov_ws/src/pointcloud_to_laserscan', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/pointcloud_to_laserscan'], 'cwd': '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '4773'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '4602'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6282'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:83207'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/4808,unix/ubuntu:/tmp/.ICE-unix/4808'), ('INVOCATION_ID', '8cfe6f699b44415586968309afb8bcae'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:8fc61c31-4f8c-45cb-aaa3-63c861c3ff93'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[1.088209] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'cmake'}
+[1.088700] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '/home/unitree/ayapov_ws/src/rf2o_laser_odometry', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/rf2o_laser_odometry'], 'cwd': '/home/unitree/ayapov_ws/build/rf2o_laser_odometry', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '4773'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '4602'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6282'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:83207'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/4808,unix/ubuntu:/tmp/.ICE-unix/4808'), ('INVOCATION_ID', '8cfe6f699b44415586968309afb8bcae'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:8fc61c31-4f8c-45cb-aaa3-63c861c3ff93'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/rf2o_laser_odometry'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[1.095419] (navigation2) JobProgress: {'identifier': 'navigation2', 'progress': 'cmake'}
+[1.095939] (navigation2) Command: {'cmd': ['/usr/bin/cmake', '/home/unitree/ayapov_ws/src/navigation2/navigation2', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/navigation2'], 'cwd': '/home/unitree/ayapov_ws/build/navigation2', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '4773'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '4602'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6282'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:83207'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/4808,unix/ubuntu:/tmp/.ICE-unix/4808'), ('INVOCATION_ID', '8cfe6f699b44415586968309afb8bcae'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:8fc61c31-4f8c-45cb-aaa3-63c861c3ff93'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/navigation2'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[1.108284] (-) TimerEvent: {}
+[1.137417] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)\n'}
+[1.184576] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.208421] (-) TimerEvent: {}
+[1.274932] (rf2o_laser_odometry) StdoutLine: {'line': b'-- The C compiler identification is GNU 9.4.0\n'}
+[1.275561] (navigation2) StdoutLine: {'line': b'-- The C compiler identification is GNU 9.4.0\n'}
+[1.308557] (-) TimerEvent: {}
+[1.409239] (-) TimerEvent: {}
+[1.423809] (navigation2) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 9.4.0\n'}
+[1.424349] (rf2o_laser_odometry) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 9.4.0\n'}
+[1.432807] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[1.433148] (navigation2) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[1.509378] (-) TimerEvent: {}
+[1.559614] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.576651] (navigation2) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- works\n'}
+[1.577458] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- works\n'}
+[1.579375] (navigation2) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.579730] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.587357] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found laser_geometry: 2.2.0 (/opt/ros/foxy/share/laser_geometry/cmake)\n'}
+[1.601843] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found message_filters: 3.2.7 (/opt/ros/foxy/share/message_filters/cmake)\n'}
+[1.606786] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)\n'}
+[1.609499] (-) TimerEvent: {}
+[1.683475] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.691778] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)\n'}
+[1.709730] (-) TimerEvent: {}
+[1.716324] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.716773] (navigation2) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.733339] (navigation2) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.733709] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.734045] (navigation2) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.734266] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.738999] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++\n'}
+[1.739397] (navigation2) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++\n'}
+[1.809904] (-) TimerEvent: {}
+[1.890093] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ -- works\n'}
+[1.890570] (navigation2) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ -- works\n'}
+[1.891711] (navigation2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.891890] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.910074] (-) TimerEvent: {}
+[1.955169] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.010275] (-) TimerEvent: {}
+[2.047114] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.051862] (navigation2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.061797] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)\n'}
+[2.065847] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.066278] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[2.066613] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.073720] (navigation2) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.074304] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)\n'}
+[2.075079] (navigation2) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.080539] (navigation2) StdoutLine: {'line': b'-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)\n'}
+[2.110426] (-) TimerEvent: {}
+[2.124095] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") \n'}
+[2.124588] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.132670] (navigation2) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") \n'}
+[2.133164] (navigation2) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.210993] (-) TimerEvent: {}
+[2.312353] (-) TimerEvent: {}
+[2.347642] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rclcpp_components: 2.4.3 (/opt/ros/foxy/share/rclcpp_components/cmake)\n'}
+[2.412505] (-) TimerEvent: {}
+[2.448426] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)\n'}
+[2.490115] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[2.507960] (navigation2) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[2.512593] (-) TimerEvent: {}
+[2.544850] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)\n'}
+[2.612768] (-) TimerEvent: {}
+[2.636185] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.645296] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found tf2: 0.13.14 (/opt/ros/foxy/share/tf2/cmake)\n'}
+[2.652405] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)\n'}
+[2.662711] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found tf2_ros: 0.13.14 (/opt/ros/foxy/share/tf2_ros/cmake)\n'}
+[2.679555] (navigation2) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.682898] (navigation2) StdoutLine: {'line': b'-- Generating done\n'}
+[2.684363] (navigation2) StdoutLine: {'line': b'-- Build files have been written to: /home/unitree/ayapov_ws/build/navigation2\n'}
+[2.692105] (navigation2) CommandEnded: {'returncode': 0}
+[2.693516] (navigation2) JobProgress: {'identifier': 'navigation2', 'progress': 'build'}
+[2.695406] (navigation2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/unitree/ayapov_ws/build/navigation2', '--', '-j4', '-l4'], 'cwd': '/home/unitree/ayapov_ws/build/navigation2', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '4773'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '4602'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6282'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:83207'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/4808,unix/ubuntu:/tmp/.ICE-unix/4808'), ('INVOCATION_ID', '8cfe6f699b44415586968309afb8bcae'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:8fc61c31-4f8c-45cb-aaa3-63c861c3ff93'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/navigation2'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[2.713002] (-) TimerEvent: {}
+[2.788101] (navigation2) CommandEnded: {'returncode': 0}
+[2.813214] (-) TimerEvent: {}
+[2.833071] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  \n'}
+[2.836190] (navigation2) JobProgress: {'identifier': 'navigation2', 'progress': 'install'}
+[2.863762] (navigation2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/unitree/ayapov_ws/build/navigation2'], 'cwd': '/home/unitree/ayapov_ws/build/navigation2', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '4773'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '4602'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6282'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:83207'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/4808,unix/ubuntu:/tmp/.ICE-unix/4808'), ('INVOCATION_ID', '8cfe6f699b44415586968309afb8bcae'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:8fc61c31-4f8c-45cb-aaa3-63c861c3ff93'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/navigation2'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[2.887996] (navigation2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.888629] (navigation2) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[2.889434] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/ament_index/resource_index/package_run_dependencies/navigation2\n'}
+[2.891206] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/foxy/include  \n'}
+[2.910061] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/ament_index/resource_index/parent_prefix_path/navigation2\n'}
+[2.914305] (-) TimerEvent: {}
+[2.933637] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/navigation2/environment/ament_prefix_path.sh\n'}
+[2.955104] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/navigation2/environment/ament_prefix_path.dsv\n'}
+[2.975981] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/navigation2/environment/path.sh\n'}
+[2.994874] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/navigation2/environment/path.dsv\n'}
+[3.014507] (-) TimerEvent: {}
+[3.015106] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/navigation2/local_setup.bash\n'}
+[3.035540] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/navigation2/local_setup.sh\n'}
+[3.045572] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.056532] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/navigation2/local_setup.zsh\n'}
+[3.076218] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/navigation2/local_setup.dsv\n'}
+[3.097173] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/navigation2/package.dsv\n'}
+[3.114671] (-) TimerEvent: {}
+[3.117053] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/ament_index/resource_index/packages/navigation2\n'}
+[3.124751] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found tf2_sensor_msgs: 0.13.14 (/opt/ros/foxy/share/tf2_sensor_msgs/cmake)\n'}
+[3.137576] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/navigation2/cmake/navigation2Config.cmake\n'}
+[3.151686] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)\n'}
+[3.154745] (rf2o_laser_odometry) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[3.156622] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[3.158948] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/navigation2/cmake/navigation2Config-version.cmake\n'}
+[3.179496] (navigation2) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/navigation2/share/navigation2/package.xml\n'}
+[3.201361] (navigation2) CommandEnded: {'returncode': 0}
+[3.206369] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)\n'}
+[3.214967] (-) TimerEvent: {}
+[3.309841] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[3.310372] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[3.315259] (-) TimerEvent: {}
+[3.351711] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[3.352683] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/unitree/ayapov_ws/src/pointcloud_to_laserscan/include\n'}
+[3.353590] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[3.357393] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[3.358380] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[3.359339] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[3.360724] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.361794] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the style conventions in PEP 257\n"}
+[3.366712] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[3.367675] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[3.368441] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.376382] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.415531] (-) TimerEvent: {}
+[3.452774] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Generating done\n'}
+[3.457068] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Build files have been written to: /home/unitree/ayapov_ws/build/pointcloud_to_laserscan\n'}
+[3.459528] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed\n'}
+[3.461083] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads\n'}
+[3.480146] (pointcloud_to_laserscan) CommandEnded: {'returncode': 0}
+[3.481899] (pointcloud_to_laserscan) JobProgress: {'identifier': 'pointcloud_to_laserscan', 'progress': 'build'}
+[3.482512] (pointcloud_to_laserscan) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan', '--', '-j4', '-l4'], 'cwd': '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '4773'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '4602'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6282'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:83207'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/4808,unix/ubuntu:/tmp/.ICE-unix/4808'), ('INVOCATION_ID', '8cfe6f699b44415586968309afb8bcae'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:8fc61c31-4f8c-45cb-aaa3-63c861c3ff93'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[3.517727] (-) TimerEvent: {}
+[3.588438] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads - not found\n'}
+[3.589008] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Looking for pthread_create in pthread\n'}
+[3.618089] (-) TimerEvent: {}
+[3.655774] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 10%] \x1b[32m\x1b[1mLinking CXX executable laserscan_to_pointcloud_node\x1b[0m\n'}
+[3.690331] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking CXX executable pointcloud_to_laserscan_node\x1b[0m\n'}
+[3.713320] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 30%] \x1b[32m\x1b[1mLinking CXX shared library liblaserscan_to_pointcloud.so\x1b[0m\n'}
+[3.718349] (-) TimerEvent: {}
+[3.724835] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 40%] \x1b[32m\x1b[1mLinking CXX shared library libpointcloud_to_laserscan.so\x1b[0m\n'}
+[3.780926] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Looking for pthread_create in pthread - found\n'}
+[3.783507] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[3.818792] (-) TimerEvent: {}
+[3.900312] (navigation2) JobEnded: {'identifier': 'navigation2', 'rc': 0}
+[3.919020] (-) TimerEvent: {}
+[4.019827] (-) TimerEvent: {}
+[4.120742] (-) TimerEvent: {}
+[4.178089] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 50%] Built target pointcloud_to_laserscan_node\n'}
+[4.221026] (-) TimerEvent: {}
+[4.230593] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 60%] Built target laserscan_to_pointcloud_node\n'}
+[4.233949] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found geometry_msgs: 2.0.5 (/opt/ros/foxy/share/geometry_msgs/cmake)\n'}
+[4.278452] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX executable dummy_pointcloud_publisher\x1b[0m\n'}
+[4.306626] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.13.14 (/opt/ros/foxy/share/tf2_geometry_msgs/cmake)\n'}
+[4.321239] (-) TimerEvent: {}
+[4.330029] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/foxy/share/eigen3_cmake_module/cmake)\n'}
+[4.339394] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.3.7") \n'}
+[4.421431] (-) TimerEvent: {}
+[4.522240] (-) TimerEvent: {}
+[4.623044] (-) TimerEvent: {}
+[4.694933] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 80%] Built target dummy_pointcloud_publisher\n'}
+[4.723258] (-) TimerEvent: {}
+[4.764284] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 90%] Built target laserscan_to_pointcloud\n'}
+[4.823420] (-) TimerEvent: {}
+[4.862666] (pointcloud_to_laserscan) StdoutLine: {'line': b'[100%] Built target pointcloud_to_laserscan\n'}
+[4.887339] (pointcloud_to_laserscan) CommandEnded: {'returncode': 0}
+[4.923594] (-) TimerEvent: {}
+[4.957115] (pointcloud_to_laserscan) JobProgress: {'identifier': 'pointcloud_to_laserscan', 'progress': 'install'}
+[4.957866] (pointcloud_to_laserscan) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan'], 'cwd': '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '4773'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '4602'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6282'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:83207'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/4808,unix/ubuntu:/tmp/.ICE-unix/4808'), ('INVOCATION_ID', '8cfe6f699b44415586968309afb8bcae'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:8fc61c31-4f8c-45cb-aaa3-63c861c3ff93'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[4.982827] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.983540] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[4.984559] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/laserscan_to_pointcloud_node\n'}
+[5.005392] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/pointcloud_to_laserscan_node\n'}
+[5.023745] (-) TimerEvent: {}
+[5.025810] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/liblaserscan_to_pointcloud.so\n'}
+[5.046046] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/libpointcloud_to_laserscan.so\n'}
+[5.067081] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/dummy_pointcloud_publisher\n'}
+[5.074539] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)\n'}
+[5.087819] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/include/include/pointcloud_to_laserscan/laserscan_to_pointcloud_node.hpp\n'}
+[5.107466] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/include/include/pointcloud_to_laserscan/pointcloud_to_laserscan_node.hpp\n'}
+[5.123907] (-) TimerEvent: {}
+[5.127520] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/include/include/pointcloud_to_laserscan/visibility_control.h\n'}
+[5.148378] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/launch/sample_laserscan_to_pointcloud_launch.py\n'}
+[5.168181] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/launch/sample_pointcloud_to_laserscan_launch.py\n'}
+[5.188192] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/ament_index/resource_index/package_run_dependencies/pointcloud_to_laserscan\n'}
+[5.203262] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found nav_msgs: 2.0.5 (/opt/ros/foxy/share/nav_msgs/cmake)\n'}
+[5.208666] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/ament_index/resource_index/parent_prefix_path/pointcloud_to_laserscan\n'}
+[5.224035] (-) TimerEvent: {}
+[5.228404] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/ament_prefix_path.sh\n'}
+[5.248139] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/ament_prefix_path.dsv\n'}
+[5.268268] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/path.sh\n'}
+[5.288067] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/path.dsv\n'}
+[5.307246] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/local_setup.bash\n'}
+[5.324198] (-) TimerEvent: {}
+[5.326835] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/local_setup.sh\n'}
+[5.345944] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found version "1.71.0")  \n'}
+[5.347150] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/local_setup.zsh\n'}
+[5.367770] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/local_setup.dsv\n'}
+[5.388919] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/package.dsv\n'}
+[5.409937] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/ament_index/resource_index/packages/pointcloud_to_laserscan\n'}
+[5.424310] (-) TimerEvent: {}
+[5.431910] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/ament_index/resource_index/rclcpp_components/pointcloud_to_laserscan\n'}
+[5.452855] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/cmake/pointcloud_to_laserscanConfig.cmake\n'}
+[5.475093] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/cmake/pointcloud_to_laserscanConfig-version.cmake\n'}
+[5.487279] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.495707] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/package.xml\n'}
+[5.518478] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Generating done\n'}
+[5.520036] (pointcloud_to_laserscan) CommandEnded: {'returncode': 0}
+[5.521658] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Build files have been written to: /home/unitree/ayapov_ws/build/rf2o_laser_odometry\n'}
+[5.524710] (-) TimerEvent: {}
+[5.625175] (-) TimerEvent: {}
+[5.726035] (-) TimerEvent: {}
+[5.816618] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[5.818064] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'build'}
+[5.818592] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/unitree/ayapov_ws/build/rf2o_laser_odometry', '--', '-j4', '-l4'], 'cwd': '/home/unitree/ayapov_ws/build/rf2o_laser_odometry', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '4773'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '4602'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6282'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:83207'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/4808,unix/ubuntu:/tmp/.ICE-unix/4808'), ('INVOCATION_ID', '8cfe6f699b44415586968309afb8bcae'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:8fc61c31-4f8c-45cb-aaa3-63c861c3ff93'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/rf2o_laser_odometry'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[5.826178] (-) TimerEvent: {}
+[5.911055] (rf2o_laser_odometry) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rf2o_laser_odometry\x1b[0m\n'}
+[5.911455] (rf2o_laser_odometry) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rf2o_laser_odometry_node\x1b[0m\n'}
+[5.926343] (-) TimerEvent: {}
+[6.027446] (-) TimerEvent: {}
+[6.100084] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry.dir/src/CLaserOdometry2D.cpp.o\x1b[0m\n'}
+[6.128083] (-) TimerEvent: {}
+[6.136803] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o\x1b[0m\n'}
+[6.147284] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2D.cpp.o\x1b[0m\n'}
+[6.268491] (-) TimerEvent: {}
+[6.306026] (pointcloud_to_laserscan) JobEnded: {'identifier': 'pointcloud_to_laserscan', 'rc': 0}
+[6.368683] (-) TimerEvent: {}
+[6.469423] (-) TimerEvent: {}
+[6.570374] (-) TimerEvent: {}
+[6.671351] (-) TimerEvent: {}
+[6.772386] (-) TimerEvent: {}
+[6.873368] (-) TimerEvent: {}
+[6.974355] (-) TimerEvent: {}
+[7.075369] (-) TimerEvent: {}
+[7.176338] (-) TimerEvent: {}
+[7.277384] (-) TimerEvent: {}
+[7.378437] (-) TimerEvent: {}
+[7.479433] (-) TimerEvent: {}
+[7.580467] (-) TimerEvent: {}
+[7.681254] (-) TimerEvent: {}
+[7.782003] (-) TimerEvent: {}
+[7.882987] (-) TimerEvent: {}
+[7.983753] (-) TimerEvent: {}
+[8.084497] (-) TimerEvent: {}
+[8.185295] (-) TimerEvent: {}
+[8.286029] (-) TimerEvent: {}
+[8.386775] (-) TimerEvent: {}
+[8.487572] (-) TimerEvent: {}
+[8.588355] (-) TimerEvent: {}
+[8.689276] (-) TimerEvent: {}
+[8.790360] (-) TimerEvent: {}
+[8.891327] (-) TimerEvent: {}
+[8.992326] (-) TimerEvent: {}
+[9.093324] (-) TimerEvent: {}
+[9.194281] (-) TimerEvent: {}
+[9.295254] (-) TimerEvent: {}
+[9.396241] (-) TimerEvent: {}
+[9.497205] (-) TimerEvent: {}
+[9.598168] (-) TimerEvent: {}
+[9.699138] (-) TimerEvent: {}
+[9.800116] (-) TimerEvent: {}
+[9.901231] (-) TimerEvent: {}
+[10.002224] (-) TimerEvent: {}
+[10.103218] (-) TimerEvent: {}
+[10.204200] (-) TimerEvent: {}
+[10.305261] (-) TimerEvent: {}
+[10.405976] (-) TimerEvent: {}
+[10.506710] (-) TimerEvent: {}
+[10.607441] (-) TimerEvent: {}
+[10.708184] (-) TimerEvent: {}
+[10.808946] (-) TimerEvent: {}
+[10.909643] (-) TimerEvent: {}
+[11.010370] (-) TimerEvent: {}
+[11.111120] (-) TimerEvent: {}
+[11.211888] (-) TimerEvent: {}
+[11.312954] (-) TimerEvent: {}
+[11.413895] (-) TimerEvent: {}
+[11.514868] (-) TimerEvent: {}
+[11.615789] (-) TimerEvent: {}
+[11.716759] (-) TimerEvent: {}
+[11.817773] (-) TimerEvent: {}
+[11.918824] (-) TimerEvent: {}
+[12.019809] (-) TimerEvent: {}
+[12.120814] (-) TimerEvent: {}
+[12.222170] (-) TimerEvent: {}
+[12.323657] (-) TimerEvent: {}
+[12.424645] (-) TimerEvent: {}
+[12.525667] (-) TimerEvent: {}
+[12.626660] (-) TimerEvent: {}
+[12.727663] (-) TimerEvent: {}
+[12.828635] (-) TimerEvent: {}
+[12.929688] (-) TimerEvent: {}
+[13.030469] (-) TimerEvent: {}
+[13.131233] (-) TimerEvent: {}
+[13.231970] (-) TimerEvent: {}
+[13.332744] (-) TimerEvent: {}
+[13.433522] (-) TimerEvent: {}
+[13.534271] (-) TimerEvent: {}
+[13.635069] (-) TimerEvent: {}
+[13.735883] (-) TimerEvent: {}
+[13.837775] (-) TimerEvent: {}
+[13.938507] (-) TimerEvent: {}
+[14.039468] (-) TimerEvent: {}
+[14.140512] (-) TimerEvent: {}
+[14.241455] (-) TimerEvent: {}
+[14.342404] (-) TimerEvent: {}
+[14.443389] (-) TimerEvent: {}
+[14.544371] (-) TimerEvent: {}
+[14.645382] (-) TimerEvent: {}
+[14.746371] (-) TimerEvent: {}
+[14.847247] (-) TimerEvent: {}
+[14.948238] (-) TimerEvent: {}
+[15.049317] (-) TimerEvent: {}
+[15.150283] (-) TimerEvent: {}
+[15.251274] (-) TimerEvent: {}
+[15.352276] (-) TimerEvent: {}
+[15.453222] (-) TimerEvent: {}
+[15.554180] (-) TimerEvent: {}
+[15.655161] (-) TimerEvent: {}
+[15.756146] (-) TimerEvent: {}
+[15.856927] (-) TimerEvent: {}
+[15.957688] (-) TimerEvent: {}
+[16.059548] (-) TimerEvent: {}
+[16.162808] (-) TimerEvent: {}
+[16.263571] (-) TimerEvent: {}
+[16.364369] (-) TimerEvent: {}
+[16.465201] (-) TimerEvent: {}
+[16.565959] (-) TimerEvent: {}
+[16.666931] (-) TimerEvent: {}
+[16.767910] (-) TimerEvent: {}
+[16.868924] (-) TimerEvent: {}
+[16.969894] (-) TimerEvent: {}
+[17.070880] (-) TimerEvent: {}
+[17.171876] (-) TimerEvent: {}
+[17.273037] (-) TimerEvent: {}
+[17.373993] (-) TimerEvent: {}
+[17.474969] (-) TimerEvent: {}
+[17.575695] (-) TimerEvent: {}
+[17.676710] (-) TimerEvent: {}
+[17.780333] (-) TimerEvent: {}
+[17.881526] (-) TimerEvent: {}
+[17.982513] (-) TimerEvent: {}
+[18.083486] (-) TimerEvent: {}
+[18.184526] (-) TimerEvent: {}
+[18.285584] (-) TimerEvent: {}
+[18.386551] (-) TimerEvent: {}
+[18.487552] (-) TimerEvent: {}
+[18.588543] (-) TimerEvent: {}
+[18.689318] (-) TimerEvent: {}
+[18.790056] (-) TimerEvent: {}
+[18.890845] (-) TimerEvent: {}
+[18.991611] (-) TimerEvent: {}
+[19.092359] (-) TimerEvent: {}
+[19.193203] (-) TimerEvent: {}
+[19.293955] (-) TimerEvent: {}
+[19.394747] (-) TimerEvent: {}
+[19.495624] (-) TimerEvent: {}
+[19.596976] (-) TimerEvent: {}
+[19.697927] (-) TimerEvent: {}
+[19.798864] (-) TimerEvent: {}
+[19.899814] (-) TimerEvent: {}
+[20.000766] (-) TimerEvent: {}
+[20.101847] (-) TimerEvent: {}
+[20.202810] (-) TimerEvent: {}
+[20.303789] (-) TimerEvent: {}
+[20.404725] (-) TimerEvent: {}
+[20.505770] (-) TimerEvent: {}
+[20.606722] (-) TimerEvent: {}
+[20.707750] (-) TimerEvent: {}
+[20.808484] (-) TimerEvent: {}
+[20.909516] (-) TimerEvent: {}
+[21.010229] (-) TimerEvent: {}
+[21.111330] (-) TimerEvent: {}
+[21.212070] (-) TimerEvent: {}
+[21.312771] (-) TimerEvent: {}
+[21.413516] (-) TimerEvent: {}
+[21.514457] (-) TimerEvent: {}
+[21.615191] (-) TimerEvent: {}
+[21.715909] (-) TimerEvent: {}
+[21.816635] (-) TimerEvent: {}
+[21.917392] (-) TimerEvent: {}
+[22.018123] (-) TimerEvent: {}
+[22.118841] (-) TimerEvent: {}
+[22.219559] (-) TimerEvent: {}
+[22.320309] (-) TimerEvent: {}
+[22.421336] (-) TimerEvent: {}
+[22.522304] (-) TimerEvent: {}
+[22.623263] (-) TimerEvent: {}
+[22.724242] (-) TimerEvent: {}
+[22.825263] (-) TimerEvent: {}
+[22.926223] (-) TimerEvent: {}
+[23.027171] (-) TimerEvent: {}
+[23.128148] (-) TimerEvent: {}
+[23.229029] (-) TimerEvent: {}
+[23.329969] (-) TimerEvent: {}
+[23.430921] (-) TimerEvent: {}
+[23.531842] (-) TimerEvent: {}
+[23.632744] (-) TimerEvent: {}
+[23.733707] (-) TimerEvent: {}
+[23.834644] (-) TimerEvent: {}
+[23.935593] (-) TimerEvent: {}
+[24.036322] (-) TimerEvent: {}
+[24.137052] (-) TimerEvent: {}
+[24.237771] (-) TimerEvent: {}
+[24.338494] (-) TimerEvent: {}
+[24.439296] (-) TimerEvent: {}
+[24.540043] (-) TimerEvent: {}
+[24.641007] (-) TimerEvent: {}
+[24.741971] (-) TimerEvent: {}
+[24.842932] (-) TimerEvent: {}
+[24.943895] (-) TimerEvent: {}
+[25.044618] (-) TimerEvent: {}
+[25.145642] (-) TimerEvent: {}
+[25.246623] (-) TimerEvent: {}
+[25.347345] (-) TimerEvent: {}
+[25.448138] (-) TimerEvent: {}
+[25.548954] (-) TimerEvent: {}
+[25.649898] (-) TimerEvent: {}
+[25.750926] (-) TimerEvent: {}
+[25.851920] (-) TimerEvent: {}
+[25.952972] (-) TimerEvent: {}
+[26.053925] (-) TimerEvent: {}
+[26.154888] (-) TimerEvent: {}
+[26.255867] (-) TimerEvent: {}
+[26.356840] (-) TimerEvent: {}
+[26.457873] (-) TimerEvent: {}
+[26.558921] (-) TimerEvent: {}
+[26.659911] (-) TimerEvent: {}
+[26.760978] (-) TimerEvent: {}
+[26.861674] (-) TimerEvent: {}
+[26.962406] (-) TimerEvent: {}
+[27.063123] (-) TimerEvent: {}
+[27.163822] (-) TimerEvent: {}
+[27.264527] (-) TimerEvent: {}
+[27.365257] (-) TimerEvent: {}
+[27.465951] (-) TimerEvent: {}
+[27.566659] (-) TimerEvent: {}
+[27.667382] (-) TimerEvent: {}
+[27.768090] (-) TimerEvent: {}
+[27.868800] (-) TimerEvent: {}
+[27.969568] (-) TimerEvent: {}
+[28.070264] (-) TimerEvent: {}
+[28.170958] (-) TimerEvent: {}
+[28.271683] (-) TimerEvent: {}
+[28.372376] (-) TimerEvent: {}
+[28.473107] (-) TimerEvent: {}
+[28.573863] (-) TimerEvent: {}
+[28.674535] (-) TimerEvent: {}
+[28.775232] (-) TimerEvent: {}
+[28.875949] (-) TimerEvent: {}
+[28.976670] (-) TimerEvent: {}
+[29.077400] (-) TimerEvent: {}
+[29.178107] (-) TimerEvent: {}
+[29.278841] (-) TimerEvent: {}
+[29.379767] (-) TimerEvent: {}
+[29.480479] (-) TimerEvent: {}
+[29.581252] (-) TimerEvent: {}
+[29.681944] (-) TimerEvent: {}
+[29.782655] (-) TimerEvent: {}
+[29.883376] (-) TimerEvent: {}
+[29.984069] (-) TimerEvent: {}
+[30.084776] (-) TimerEvent: {}
+[30.185535] (-) TimerEvent: {}
+[30.286235] (-) TimerEvent: {}
+[30.386937] (-) TimerEvent: {}
+[30.487645] (-) TimerEvent: {}
+[30.588377] (-) TimerEvent: {}
+[30.689082] (-) TimerEvent: {}
+[30.789784] (-) TimerEvent: {}
+[30.890482] (-) TimerEvent: {}
+[30.991185] (-) TimerEvent: {}
+[31.091885] (-) TimerEvent: {}
+[31.192577] (-) TimerEvent: {}
+[31.293308] (-) TimerEvent: {}
+[31.394004] (-) TimerEvent: {}
+[31.494720] (-) TimerEvent: {}
+[31.595481] (-) TimerEvent: {}
+[31.696178] (-) TimerEvent: {}
+[31.796889] (-) TimerEvent: {}
+[31.897589] (-) TimerEvent: {}
+[31.998308] (-) TimerEvent: {}
+[32.099000] (-) TimerEvent: {}
+[32.199683] (-) TimerEvent: {}
+[32.300394] (-) TimerEvent: {}
+[32.401169] (-) TimerEvent: {}
+[32.501875] (-) TimerEvent: {}
+[32.602573] (-) TimerEvent: {}
+[32.703310] (-) TimerEvent: {}
+[32.804093] (-) TimerEvent: {}
+[32.904802] (-) TimerEvent: {}
+[33.005536] (-) TimerEvent: {}
+[33.106275] (-) TimerEvent: {}
+[33.207038] (-) TimerEvent: {}
+[33.307760] (-) TimerEvent: {}
+[33.408486] (-) TimerEvent: {}
+[33.509288] (-) TimerEvent: {}
+[33.609982] (-) TimerEvent: {}
+[33.710687] (-) TimerEvent: {}
+[33.811403] (-) TimerEvent: {}
+[33.912339] (-) TimerEvent: {}
+[34.013298] (-) TimerEvent: {}
+[34.113977] (-) TimerEvent: {}
+[34.214632] (-) TimerEvent: {}
+[34.315300] (-) TimerEvent: {}
+[34.415965] (-) TimerEvent: {}
+[34.516649] (-) TimerEvent: {}
+[34.617352] (-) TimerEvent: {}
+[34.718026] (-) TimerEvent: {}
+[34.818716] (-) TimerEvent: {}
+[34.919399] (-) TimerEvent: {}
+[35.020089] (-) TimerEvent: {}
+[35.120753] (-) TimerEvent: {}
+[35.221490] (-) TimerEvent: {}
+[35.322143] (-) TimerEvent: {}
+[35.422812] (-) TimerEvent: {}
+[35.523503] (-) TimerEvent: {}
+[35.624167] (-) TimerEvent: {}
+[35.724831] (-) TimerEvent: {}
+[35.825528] (-) TimerEvent: {}
+[35.926215] (-) TimerEvent: {}
+[36.026897] (-) TimerEvent: {}
+[36.127553] (-) TimerEvent: {}
+[36.228255] (-) TimerEvent: {}
+[36.329179] (-) TimerEvent: {}
+[36.430052] (-) TimerEvent: {}
+[36.530691] (-) TimerEvent: {}
+[36.631354] (-) TimerEvent: {}
+[36.732202] (-) TimerEvent: {}
+[36.832950] (-) TimerEvent: {}
+[36.933610] (-) TimerEvent: {}
+[37.034277] (-) TimerEvent: {}
+[37.134961] (-) TimerEvent: {}
+[37.235643] (-) TimerEvent: {}
+[37.336308] (-) TimerEvent: {}
+[37.437027] (-) TimerEvent: {}
+[37.537722] (-) TimerEvent: {}
+[37.639127] (-) TimerEvent: {}
+[37.739813] (-) TimerEvent: {}
+[37.840489] (-) TimerEvent: {}
+[37.941169] (-) TimerEvent: {}
+[38.041839] (-) TimerEvent: {}
+[38.142503] (-) TimerEvent: {}
+[38.243220] (-) TimerEvent: {}
+[38.343902] (-) TimerEvent: {}
+[38.444591] (-) TimerEvent: {}
+[38.545294] (-) TimerEvent: {}
+[38.646000] (-) TimerEvent: {}
+[38.746742] (-) TimerEvent: {}
+[38.847435] (-) TimerEvent: {}
+[38.948110] (-) TimerEvent: {}
+[39.048787] (-) TimerEvent: {}
+[39.149490] (-) TimerEvent: {}
+[39.250352] (-) TimerEvent: {}
+[39.351101] (-) TimerEvent: {}
+[39.451773] (-) TimerEvent: {}
+[39.552431] (-) TimerEvent: {}
+[39.653097] (-) TimerEvent: {}
+[39.753765] (-) TimerEvent: {}
+[39.854422] (-) TimerEvent: {}
+[39.955081] (-) TimerEvent: {}
+[40.055749] (-) TimerEvent: {}
+[40.156423] (-) TimerEvent: {}
+[40.257111] (-) TimerEvent: {}
+[40.357765] (-) TimerEvent: {}
+[40.458427] (-) TimerEvent: {}
+[40.559088] (-) TimerEvent: {}
+[40.659750] (-) TimerEvent: {}
+[40.760417] (-) TimerEvent: {}
+[40.861149] (-) TimerEvent: {}
+[40.961964] (-) TimerEvent: {}
+[41.062653] (-) TimerEvent: {}
+[41.163611] (-) TimerEvent: {}
+[41.264414] (-) TimerEvent: {}
+[41.365123] (-) TimerEvent: {}
+[41.465794] (-) TimerEvent: {}
+[41.566452] (-) TimerEvent: {}
+[41.667117] (-) TimerEvent: {}
+[41.767786] (-) TimerEvent: {}
+[41.868441] (-) TimerEvent: {}
+[41.969146] (-) TimerEvent: {}
+[42.069823] (-) TimerEvent: {}
+[42.170487] (-) TimerEvent: {}
+[42.271141] (-) TimerEvent: {}
+[42.371819] (-) TimerEvent: {}
+[42.472497] (-) TimerEvent: {}
+[42.573227] (-) TimerEvent: {}
+[42.673890] (-) TimerEvent: {}
+[42.774562] (-) TimerEvent: {}
+[42.875223] (-) TimerEvent: {}
+[42.975904] (-) TimerEvent: {}
+[43.076598] (-) TimerEvent: {}
+[43.177301] (-) TimerEvent: {}
+[43.277976] (-) TimerEvent: {}
+[43.378821] (-) TimerEvent: {}
+[43.479518] (-) TimerEvent: {}
+[43.580395] (-) TimerEvent: {}
+[43.681206] (-) TimerEvent: {}
+[43.781902] (-) TimerEvent: {}
+[43.882572] (-) TimerEvent: {}
+[43.983270] (-) TimerEvent: {}
+[44.083995] (-) TimerEvent: {}
+[44.184672] (-) TimerEvent: {}
+[44.285364] (-) TimerEvent: {}
+[44.386114] (-) TimerEvent: {}
+[44.486836] (-) TimerEvent: {}
+[44.587556] (-) TimerEvent: {}
+[44.634679] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX static library librf2o_laser_odometry.a\x1b[0m\n'}
+[44.687742] (-) TimerEvent: {}
+[44.788422] (-) TimerEvent: {}
+[44.889174] (-) TimerEvent: {}
+[44.963658] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 80%] Built target rf2o_laser_odometry\n'}
+[44.989344] (-) TimerEvent: {}
+[45.027661] (rf2o_laser_odometry) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable rf2o_laser_odometry_node\x1b[0m\n'}
+[45.089522] (-) TimerEvent: {}
+[45.190195] (-) TimerEvent: {}
+[45.290876] (-) TimerEvent: {}
+[45.391567] (-) TimerEvent: {}
+[45.492275] (-) TimerEvent: {}
+[45.593035] (-) TimerEvent: {}
+[45.693801] (-) TimerEvent: {}
+[45.794566] (-) TimerEvent: {}
+[45.895284] (-) TimerEvent: {}
+[45.996019] (-) TimerEvent: {}
+[46.096734] (-) TimerEvent: {}
+[46.197410] (-) TimerEvent: {}
+[46.298019] (-) TimerEvent: {}
+[46.398670] (-) TimerEvent: {}
+[46.499335] (-) TimerEvent: {}
+[46.600039] (-) TimerEvent: {}
+[46.700747] (-) TimerEvent: {}
+[46.801423] (-) TimerEvent: {}
+[46.902089] (-) TimerEvent: {}
+[46.935842] (rf2o_laser_odometry) StdoutLine: {'line': b'[100%] Built target rf2o_laser_odometry_node\n'}
+[46.959870] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[47.002259] (-) TimerEvent: {}
+[47.010792] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'install'}
+[47.011525] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/unitree/ayapov_ws/build/rf2o_laser_odometry'], 'cwd': '/home/unitree/ayapov_ws/build/rf2o_laser_odometry', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '4773'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '4602'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6282'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:83207'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/4808,unix/ubuntu:/tmp/.ICE-unix/4808'), ('INVOCATION_ID', '8cfe6f699b44415586968309afb8bcae'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:8fc61c31-4f8c-45cb-aaa3-63c861c3ff93'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/rf2o_laser_odometry'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[47.036514] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[47.037205] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[47.038083] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node\n'}
+[47.058685] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py\n'}
+[47.077891] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/package_run_dependencies/rf2o_laser_odometry\n'}
+[47.096989] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/parent_prefix_path/rf2o_laser_odometry\n'}
+[47.102316] (-) TimerEvent: {}
+[47.117121] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.sh\n'}
+[47.137543] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.dsv\n'}
+[47.158459] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.sh\n'}
+[47.179436] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.dsv\n'}
+[47.198989] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.bash\n'}
+[47.202407] (-) TimerEvent: {}
+[47.218922] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.sh\n'}
+[47.239464] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.zsh\n'}
+[47.260508] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.dsv\n'}
+[47.280971] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv\n'}
+[47.301053] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/packages/rf2o_laser_odometry\n'}
+[47.302523] (-) TimerEvent: {}
+[47.320999] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig.cmake\n'}
+[47.342201] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig-version.cmake\n'}
+[47.362730] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.xml\n'}
+[47.385910] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[47.403305] (-) TimerEvent: {}
+[47.504708] (-) TimerEvent: {}
+[47.605324] (-) TimerEvent: {}
+[47.706426] (-) TimerEvent: {}
+[47.807630] (-) TimerEvent: {}
+[47.908521] (-) TimerEvent: {}
+[47.961669] (rf2o_laser_odometry) JobEnded: {'identifier': 'rf2o_laser_odometry', 'rc': 0}
+[47.963208] (-) EventReactorShutdown: {}

@@ -1,0 +1,64 @@
+[2.344s] Invoking command in '/home/unitree/ayapov_ws/build/go2_robot_sdk': AMENT_PREFIX_PATH=/home/unitree/ayapov_ws/install/go2_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/navigation2:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/go2_interfaces:/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rf2o_laser_odometry:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/home/unitree/ayapov_ws/install/go2_interfaces/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib PYTHONPATH=/home/unitree/ayapov_ws/build/go2_robot_sdk/prefix_override:/home/unitree/ayapov_ws/install/go2_robot_sdk/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages /usr/bin/python3 setup.py develop --editable --build-directory /home/unitree/ayapov_ws/build/go2_robot_sdk/build --no-deps install_data
+[2.794s] running develop
+[3.053s] running egg_info
+[3.054s] creating go2_robot_sdk.egg-info
+[3.054s] writing go2_robot_sdk.egg-info/PKG-INFO
+[3.054s] writing dependency_links to go2_robot_sdk.egg-info/dependency_links.txt
+[3.055s] writing entry points to go2_robot_sdk.egg-info/entry_points.txt
+[3.055s] writing requirements to go2_robot_sdk.egg-info/requires.txt
+[3.055s] writing top-level names to go2_robot_sdk.egg-info/top_level.txt
+[3.063s] writing manifest file 'go2_robot_sdk.egg-info/SOURCES.txt'
+[3.126s] reading manifest file 'go2_robot_sdk.egg-info/SOURCES.txt'
+[3.128s] writing manifest file 'go2_robot_sdk.egg-info/SOURCES.txt'
+[3.195s] running build_ext
+[3.195s] Creating /home/unitree/ayapov_ws/install/go2_robot_sdk/lib/python3.8/site-packages/site.py
+[3.199s] Creating /home/unitree/ayapov_ws/install/go2_robot_sdk/lib/python3.8/site-packages/go2-robot-sdk.egg-link (link to .)
+[3.201s] Installing go2_driver_node script to /home/unitree/ayapov_ws/install/go2_robot_sdk/lib/go2_robot_sdk
+[3.202s] 
+[3.202s] Installed /home/unitree/ayapov_ws/build/go2_robot_sdk
+[3.202s] running install_data
+[3.202s] creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/ament_index
+[3.202s] creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/ament_index/resource_index
+[3.202s] creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/ament_index/resource_index/packages
+[3.202s] copying resource/go2_robot_sdk -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/ament_index/resource_index/packages
+[3.203s] copying package.xml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk
+[3.203s] creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/launch
+[3.203s] copying launch/navigation.launch.py -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/launch
+[3.203s] copying launch/mapping.launch.py -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/launch
+[3.203s] copying launch/robot.launch.py -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/launch
+[3.203s] copying launch/webrtc_web.launch.py -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/launch
+[3.204s] copying launch/robot_cpp.launch.py -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/launch
+[3.204s] creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/urdf
+[3.204s] copying urdf/go2.urdf -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/urdf
+[3.204s] copying urdf/multi_go2.urdf -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/urdf
+[3.205s] copying urdf/go2_with_realsense.urdf -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/urdf
+[3.205s] copying urdf/go2_on_steroids.urdf -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/urdf
+[3.205s] creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+[3.205s] copying dae/calf.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+[3.207s] copying dae/hip.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+[3.215s] copying dae/thigh_mirror.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+[3.222s] copying dae/foot.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+[3.222s] copying dae/calf_mirror.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+[3.224s] copying dae/thigh.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+[3.230s] copying dae/base.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+[3.246s] creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/meshes
+[3.246s] copying meshes/right_d_camera.STL -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/meshes
+[3.246s] copying meshes/lidar_link.STL -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/meshes
+[3.247s] copying meshes/left_d_camera.STL -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/meshes
+[3.247s] copying meshes/front_d_camera.STL -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/meshes
+[3.247s] copying meshes/base.STL -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/meshes
+[3.263s] creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+[3.264s] copying config/nav2_params.yaml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+[3.268s] copying config/single_robot_conf.rviz -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+[3.268s] copying config/multi_robot_conf.rviz -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+[3.268s] copying config/mapper_params_online_async.yaml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+[3.268s] copying config/cyclonedds_config.rviz -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+[3.268s] copying config/joystick.yaml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+[3.268s] copying config/twist_mux.yaml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+[3.269s] creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/calibration
+[3.269s] copying calibration/front_camera_720.yaml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/calibration
+[3.269s] copying calibration/front_camera_1080.yaml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/calibration
+[3.269s] creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/external_lib
+[3.269s] copying external_lib/libvoxel.wasm -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/external_lib
+[3.269s] creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/external_lib/aioice
+[3.371s] Invoked command in '/home/unitree/ayapov_ws/build/go2_robot_sdk' returned '0': AMENT_PREFIX_PATH=/home/unitree/ayapov_ws/install/go2_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/navigation2:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/go2_interfaces:/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rf2o_laser_odometry:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/home/unitree/ayapov_ws/install/go2_interfaces/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib PYTHONPATH=/home/unitree/ayapov_ws/build/go2_robot_sdk/prefix_override:/home/unitree/ayapov_ws/install/go2_robot_sdk/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages /usr/bin/python3 setup.py develop --editable --build-directory /home/unitree/ayapov_ws/build/go2_robot_sdk/build --no-deps install_data

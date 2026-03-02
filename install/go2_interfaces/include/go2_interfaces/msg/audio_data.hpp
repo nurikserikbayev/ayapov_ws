@@ -1,0 +1,1 @@
+/home/unitree/ayapov_ws/build/go2_interfaces/rosidl_generator_cpp/go2_interfaces/msg/audio_data.hpp

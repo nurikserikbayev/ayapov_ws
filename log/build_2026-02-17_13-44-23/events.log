@@ -1,0 +1,77 @@
+[0.000000] (-) TimerEvent: {}
+[0.001138] (-) JobUnselected: {'identifier': 'coco_detector'}
+[0.001673] (-) JobUnselected: {'identifier': 'costmap_queue'}
+[0.002070] (-) JobUnselected: {'identifier': 'dwb_core'}
+[0.002249] (-) JobUnselected: {'identifier': 'dwb_critics'}
+[0.002293] (-) JobUnselected: {'identifier': 'dwb_msgs'}
+[0.002329] (-) JobUnselected: {'identifier': 'dwb_plugins'}
+[0.002361] (-) JobUnselected: {'identifier': 'go2_interfaces'}
+[0.002391] (-) JobUnselected: {'identifier': 'go2_navigation'}
+[0.002421] (-) JobUnselected: {'identifier': 'go2_robot_sdk'}
+[0.002470] (-) JobUnselected: {'identifier': 'go2_vision'}
+[0.002505] (-) JobUnselected: {'identifier': 'librealsense2'}
+[0.002535] (-) JobUnselected: {'identifier': 'lidar_processor'}
+[0.002565] (-) JobUnselected: {'identifier': 'lidar_processor_cpp'}
+[0.002594] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.002623] (-) JobUnselected: {'identifier': 'nav2_behavior_tree'}
+[0.002652] (-) JobUnselected: {'identifier': 'nav2_bringup'}
+[0.002680] (-) JobUnselected: {'identifier': 'nav2_bt_navigator'}
+[0.002709] (-) JobUnselected: {'identifier': 'nav2_common'}
+[0.002738] (-) JobUnselected: {'identifier': 'nav2_controller'}
+[0.002769] (-) JobUnselected: {'identifier': 'nav2_core'}
+[0.002798] (-) JobUnselected: {'identifier': 'nav2_costmap_2d'}
+[0.002827] (-) JobUnselected: {'identifier': 'nav2_dwb_controller'}
+[0.002857] (-) JobUnselected: {'identifier': 'nav2_gazebo_spawner'}
+[0.002885] (-) JobUnselected: {'identifier': 'nav2_lifecycle_manager'}
+[0.002914] (-) JobUnselected: {'identifier': 'nav2_map_server'}
+[0.002942] (-) JobUnselected: {'identifier': 'nav2_msgs'}
+[0.002978] (-) JobUnselected: {'identifier': 'nav2_navfn_planner'}
+[0.003014] (-) JobUnselected: {'identifier': 'nav2_planner'}
+[0.003053] (-) JobUnselected: {'identifier': 'nav2_recoveries'}
+[0.003091] (-) JobUnselected: {'identifier': 'nav2_regulated_pure_pursuit_controller'}
+[0.003128] (-) JobUnselected: {'identifier': 'nav2_rviz_plugins'}
+[0.003164] (-) JobUnselected: {'identifier': 'nav2_straightline_planner'}
+[0.003206] (-) JobUnselected: {'identifier': 'nav2_system_tests'}
+[0.003242] (-) JobUnselected: {'identifier': 'nav2_util'}
+[0.003279] (-) JobUnselected: {'identifier': 'nav2_voxel_grid'}
+[0.003317] (-) JobUnselected: {'identifier': 'nav2_waypoint_follower'}
+[0.003356] (-) JobUnselected: {'identifier': 'nav_2d_msgs'}
+[0.003394] (-) JobUnselected: {'identifier': 'nav_2d_utils'}
+[0.003429] (-) JobUnselected: {'identifier': 'navigation2'}
+[0.003467] (-) JobUnselected: {'identifier': 'pointcloud_to_laserscan'}
+[0.003503] (-) JobUnselected: {'identifier': 'rf2o_laser_odometry'}
+[0.003541] (-) JobUnselected: {'identifier': 'rslidar_msg'}
+[0.003580] (-) JobUnselected: {'identifier': 'rslidar_sdk'}
+[0.003616] (-) JobUnselected: {'identifier': 'scout_base'}
+[0.003654] (-) JobUnselected: {'identifier': 'scout_bringup'}
+[0.003692] (-) JobUnselected: {'identifier': 'scout_description'}
+[0.003723] (-) JobUnselected: {'identifier': 'scout_msgs'}
+[0.003754] (-) JobUnselected: {'identifier': 'slam_toolbox'}
+[0.003782] (-) JobUnselected: {'identifier': 'smac_planner'}
+[0.003812] (-) JobUnselected: {'identifier': 'speech_processor'}
+[0.003841] (-) JobUnselected: {'identifier': 'unitree_api'}
+[0.003869] (-) JobUnselected: {'identifier': 'unitree_go'}
+[0.003898] (-) JobUnselected: {'identifier': 'unitree_hg'}
+[0.003927] (-) JobUnselected: {'identifier': 'unitree_ros2_example'}
+[0.003964] (go2_yolo) JobQueued: {'identifier': 'go2_yolo', 'dependencies': OrderedDict()}
+[0.004006] (go2_yolo) JobStarted: {'identifier': 'go2_yolo'}
+[0.095239] (-) TimerEvent: {}
+[0.196226] (-) TimerEvent: {}
+[0.297049] (-) TimerEvent: {}
+[0.399235] (-) TimerEvent: {}
+[0.499990] (-) TimerEvent: {}
+[0.613102] (-) TimerEvent: {}
+[0.713761] (-) TimerEvent: {}
+[0.814420] (-) TimerEvent: {}
+[0.915207] (-) TimerEvent: {}
+[1.017149] (-) TimerEvent: {}
+[1.117758] (-) TimerEvent: {}
+[1.219304] (-) TimerEvent: {}
+[1.320125] (-) TimerEvent: {}
+[1.420943] (-) TimerEvent: {}
+[1.522239] (-) TimerEvent: {}
+[1.625856] (-) TimerEvent: {}
+[1.726899] (-) TimerEvent: {}
+[1.794181] (go2_yolo) StderrLine: {'line': b'Traceback (most recent call last):\n  File "/usr/lib/python3/dist-packages/colcon_core/executor/__init__.py", line 91, in __call__\n    rc = await self.task(*args, **kwargs)\n  File "/usr/lib/python3/dist-packages/colcon_core/task/__init__.py", line 93, in __call__\n    return await task_method(*args, **kwargs)\n  File "/usr/lib/python3/dist-packages/colcon_ros/task/ament_python/build.py", line 102, in build\n    return await extension.build(additional_hooks=additional_hooks)\n  File "/usr/lib/python3/dist-packages/colcon_core/task/python/build.py", line 85, in build\n    available_commands = await self._get_available_commands(\n  File "/usr/lib/python3/dist-packages/colcon_core/task/python/build.py", line 175, in _get_available_commands\n    output = await check_output(\n  File "/usr/lib/python3/dist-packages/colcon_core/subprocess.py", line 129, in check_output\n    assert not rc, f\'Expected {args} to pass: {stderr_data}\'\nAssertionError: Expected [\'/usr/bin/python3\', \'setup.py\', \'--help-commands\'] to pass: Traceback (most recent call last):\n  File "setup.py", line 1, in <module>\n    from setuptools import setup\n  File "/home/unitree/.local/lib/python3.8/site-packages/setuptools/__init__.py", line 27, in <module>\n    from .dist import Distribution\n  File "/home/unitree/.local/lib/python3.8/site-packages/setuptools/dist.py", line 30, in <module>\n    from . import (\n  File "/home/unitree/.local/lib/python3.8/site-packages/setuptools/_entry_points.py", line 45, in <module>\n    def validate(eps: metadata.EntryPoints):\nAttributeError: module \'importlib_metadata\' has no attribute \'EntryPoints\'\n\n'}
+[1.795531] (go2_yolo) JobEnded: {'identifier': 'go2_yolo', 'rc': 1}
+[1.807880] (-) EventReactorShutdown: {}

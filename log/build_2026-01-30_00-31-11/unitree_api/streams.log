@@ -1,0 +1,425 @@
+[1.169s] Invoking command in '/home/unitree/ayapov_ws/build/unitree_api': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/unitree_ros2/cyclonedds_ws/src/unitree/unitree_api -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/unitree_api
+[1.289s] -- The C compiler identification is GNU 9.4.0
+[1.394s] -- The CXX compiler identification is GNU 9.4.0
+[1.404s] -- Check for working C compiler: /usr/bin/cc
+[1.559s] -- Check for working C compiler: /usr/bin/cc -- works
+[1.561s] -- Detecting C compiler ABI info
+[1.705s] -- Detecting C compiler ABI info - done
+[1.722s] -- Detecting C compile features
+[1.723s] -- Detecting C compile features - done
+[1.727s] -- Check for working CXX compiler: /usr/bin/c++
+[1.891s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.893s] -- Detecting CXX compiler ABI info
+[2.056s] -- Detecting CXX compiler ABI info - done
+[2.074s] -- Detecting CXX compile features
+[2.075s] -- Detecting CXX compile features - done
+[2.082s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[2.147s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[2.147s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.592s] -- Found geometry_msgs: 2.0.5 (/opt/ros/foxy/share/geometry_msgs/cmake)
+[2.661s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.677s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[2.867s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[2.928s] -- Found FastRTPS: /opt/ros/foxy/include  
+[3.088s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.246s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[3.271s] -- Found rosidl_generator_dds_idl: 0.7.1 (/opt/ros/foxy/share/rosidl_generator_dds_idl/cmake)
+[3.335s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[3.734s] -- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+[4.403s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.590s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.655s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+[4.661s] -- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+[4.731s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+[4.731s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[4.731s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+[4.731s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so
+[4.792s] -- Found PythonExtra: .so  
+[5.014s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[5.073s] -- Added test 'copyright' to check source files copyright and LICENSE
+[5.077s] -- Added test 'lint_cmake' to check CMake code style
+[5.080s] -- Added test 'xmllint' to check XML markup files
+[5.092s] -- Configuring done
+[5.224s] -- Generating done
+[5.230s] -- Build files have been written to: /home/unitree/ayapov_ws/build/unitree_api
+[5.264s] Invoked command in '/home/unitree/ayapov_ws/build/unitree_api' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/unitree_ros2/cyclonedds_ws/src/unitree/unitree_api -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/unitree_api
+[5.267s] Invoking command in '/home/unitree/ayapov_ws/build/unitree_api': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/unitree_api -- -j4 -l4
+[5.402s] [35m[1mScanning dependencies of target unitree_api__cpp[0m
+[5.415s] [35m[1mScanning dependencies of target unitree_api__dds_connext_idl[0m
+[5.435s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[5.470s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.489s] [  3%] [34m[1mGenerating DDS interfaces[0m
+[6.916s] [  3%] Built target unitree_api__dds_connext_idl
+[8.432s] [  3%] Built target unitree_api__cpp
+[8.543s] [  4%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[8.666s] [  5%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[8.732s] [35m[1mScanning dependencies of target unitree_api__rosidl_generator_c[0m
+[8.775s] [  6%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[8.831s] [  7%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/request__functions.c.o[0m
+[9.149s] [  9%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/request_header__functions.c.o[0m
+[9.519s] [ 10%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/request_identity__functions.c.o[0m
+[9.924s] [ 11%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/request_lease__functions.c.o[0m
+[10.374s] [ 12%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/request_policy__functions.c.o[0m
+[10.815s] [ 13%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/response__functions.c.o[0m
+[11.099s] [35m[1mScanning dependencies of target unitree_api__rosidl_typesupport_cpp[0m
+[11.160s] [ 14%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/response_header__functions.c.o[0m
+[11.239s] [ 15%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/request__type_support.cpp.o[0m
+[11.251s] [35m[1mScanning dependencies of target unitree_api__rosidl_typesupport_introspection_cpp[0m
+[11.399s] [ 17%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/request__type_support.cpp.o[0m
+[11.439s] [ 18%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/response_status__functions.c.o[0m
+[11.761s] [ 19%] [32m[1mLinking C shared library libunitree_api__rosidl_generator_c.so[0m
+[12.073s] [ 19%] Built target unitree_api__rosidl_generator_c
+[12.136s] [ 20%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/request_header__type_support.cpp.o[0m
+[12.198s] [35m[1mScanning dependencies of target unitree_api__rosidl_typesupport_fastrtps_cpp[0m
+[12.339s] [ 21%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/request__type_support.cpp.o[0m
+[12.544s] [ 22%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/request_header__type_support.cpp.o[0m
+[13.671s] [ 23%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/request_identity__type_support.cpp.o[0m
+[13.752s] [ 25%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/request_header__type_support.cpp.o[0m
+[14.176s] [ 26%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/request_identity__type_support.cpp.o[0m
+[14.957s] [ 27%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/request_lease__type_support.cpp.o[0m
+[15.615s] [ 28%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/request_lease__type_support.cpp.o[0m
+[15.976s] [ 29%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/request_policy__type_support.cpp.o[0m
+[16.732s] [ 30%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/request_identity__type_support.cpp.o[0m
+[16.876s] [ 31%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/response__type_support.cpp.o[0m
+[17.958s] [ 32%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/request_policy__type_support.cpp.o[0m
+[18.398s] [ 34%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/response__type_support.cpp.o[0m
+[19.048s] [ 35%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/response_header__type_support.cpp.o[0m
+[19.633s] [ 36%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/request_lease__type_support.cpp.o[0m
+[19.794s] [ 37%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/request_policy__type_support.cpp.o[0m
+[20.645s] [ 38%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/response_header__type_support.cpp.o[0m
+[21.192s] [ 39%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/response_status__type_support.cpp.o[0m
+[22.106s] [ 40%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/response_status__type_support.cpp.o[0m
+[22.338s] [ 42%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/response__type_support.cpp.o[0m
+[22.765s] [ 43%] [32m[1mLinking CXX shared library libunitree_api__rosidl_typesupport_cpp.so[0m
+[22.987s] [ 43%] Built target unitree_api__rosidl_typesupport_cpp
+[23.604s] [ 44%] [32m[1mLinking CXX shared library libunitree_api__rosidl_typesupport_introspection_cpp.so[0m
+[24.026s] [ 44%] Built target unitree_api__rosidl_typesupport_introspection_cpp
+[24.452s] [ 45%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/response_status__type_support.cpp.o[0m
+[25.900s] [ 46%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/response_header__type_support.cpp.o[0m
+[27.394s] [ 47%] [32m[1mLinking CXX shared library libunitree_api__rosidl_typesupport_fastrtps_cpp.so[0m
+[27.766s] [ 47%] Built target unitree_api__rosidl_typesupport_fastrtps_cpp
+[27.818s] [ 48%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[30.068s] [35m[1mScanning dependencies of target unitree_api__rosidl_typesupport_introspection_c[0m
+[30.163s] [ 50%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/request__type_support.c.o[0m
+[30.321s] [ 51%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/request_header__type_support.c.o[0m
+[30.404s] [ 52%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/request_identity__type_support.c.o[0m
+[30.577s] [ 53%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/request_lease__type_support.c.o[0m
+[30.754s] [ 54%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/request_policy__type_support.c.o[0m
+[30.916s] [ 55%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/response__type_support.c.o[0m
+[30.997s] [ 56%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/response_header__type_support.c.o[0m
+[31.070s] [ 57%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/response_status__type_support.c.o[0m
+[31.147s] [ 59%] [32m[1mLinking C shared library libunitree_api__rosidl_typesupport_introspection_c.so[0m
+[31.258s] [ 59%] Built target unitree_api__rosidl_typesupport_introspection_c
+[31.338s] [ 60%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[32.615s] [35m[1mScanning dependencies of target unitree_api__rosidl_typesupport_fastrtps_c[0m
+[32.663s] [ 61%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/request__type_support_c.cpp.o[0m
+[33.487s] [ 62%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/request_identity__type_support_c.cpp.o[0m
+[34.265s] [ 63%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/request_lease__type_support_c.cpp.o[0m
+[35.096s] [ 64%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/request_policy__type_support_c.cpp.o[0m
+[35.875s] [ 65%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/response__type_support_c.cpp.o[0m
+[36.838s] [ 67%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/response_header__type_support_c.cpp.o[0m
+[37.697s] [ 68%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/response_status__type_support_c.cpp.o[0m
+[38.473s] [ 69%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/request_header__type_support_c.cpp.o[0m
+[39.260s] [ 70%] [32m[1mLinking CXX shared library libunitree_api__rosidl_typesupport_fastrtps_c.so[0m
+[39.577s] [ 70%] Built target unitree_api__rosidl_typesupport_fastrtps_c
+[39.614s] [ 71%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[40.440s] [35m[1mScanning dependencies of target unitree_api__rosidl_typesupport_c[0m
+[40.479s] [ 72%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/request__type_support.cpp.o[0m
+[40.558s] [ 73%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/request_lease__type_support.cpp.o[0m
+[40.628s] [ 75%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/request_policy__type_support.cpp.o[0m
+[40.699s] [ 76%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/response__type_support.cpp.o[0m
+[40.774s] [ 77%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/response_header__type_support.cpp.o[0m
+[40.844s] [ 78%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/response_status__type_support.cpp.o[0m
+[40.919s] [ 79%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/request_identity__type_support.cpp.o[0m
+[40.991s] [ 80%] [32mBuilding CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/request_header__type_support.cpp.o[0m
+[41.061s] [ 81%] [32m[1mLinking CXX shared library libunitree_api__rosidl_typesupport_c.so[0m
+[41.153s] [ 81%] Built target unitree_api__rosidl_typesupport_c
+[41.180s] [35m[1mScanning dependencies of target unitree_api[0m
+[41.207s] [ 81%] Built target unitree_api
+[41.235s] [35m[1mScanning dependencies of target unitree_api__py[0m
+[41.268s] [ 82%] [34m[1mGenerating Python code for ROS interfaces[0m
+[43.475s] [ 82%] Built target unitree_api__py
+[43.500s] [35m[1mScanning dependencies of target unitree_api__python[0m
+[43.562s] [ 84%] [32mBuilding C object CMakeFiles/unitree_api__python.dir/rosidl_generator_py/unitree_api/msg/_request_s.c.o[0m
+[43.758s] [ 85%] [32mBuilding C object CMakeFiles/unitree_api__python.dir/rosidl_generator_py/unitree_api/msg/_request_lease_s.c.o[0m
+[43.935s] [ 86%] [32mBuilding C object CMakeFiles/unitree_api__python.dir/rosidl_generator_py/unitree_api/msg/_request_policy_s.c.o[0m
+[44.115s] [ 87%] [32mBuilding C object CMakeFiles/unitree_api__python.dir/rosidl_generator_py/unitree_api/msg/_response_s.c.o[0m
+[44.316s] [ 88%] [32mBuilding C object CMakeFiles/unitree_api__python.dir/rosidl_generator_py/unitree_api/msg/_response_header_s.c.o[0m
+[44.495s] [ 89%] [32mBuilding C object CMakeFiles/unitree_api__python.dir/rosidl_generator_py/unitree_api/msg/_response_status_s.c.o[0m
+[44.668s] [ 90%] [32mBuilding C object CMakeFiles/unitree_api__python.dir/rosidl_generator_py/unitree_api/msg/_request_identity_s.c.o[0m
+[44.900s] [ 92%] [32mBuilding C object CMakeFiles/unitree_api__python.dir/rosidl_generator_py/unitree_api/msg/_request_header_s.c.o[0m
+[45.088s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/unitree_api/libunitree_api__python.so[0m
+[45.187s] [ 93%] Built target unitree_api__python
+[45.213s] [35m[1mScanning dependencies of target unitree_api__rosidl_typesupport_introspection_c__pyext[0m
+[45.253s] [ 94%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/unitree_api/_unitree_api_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[45.461s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/unitree_api/unitree_api_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so[0m
+[45.549s] [ 95%] Built target unitree_api__rosidl_typesupport_introspection_c__pyext
+[45.575s] [35m[1mScanning dependencies of target unitree_api__rosidl_typesupport_fastrtps_c__pyext[0m
+[45.620s] [ 96%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/unitree_api/_unitree_api_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[45.835s] [ 97%] [32m[1mLinking CXX shared library rosidl_generator_py/unitree_api/unitree_api_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so[0m
+[45.977s] [ 97%] Built target unitree_api__rosidl_typesupport_fastrtps_c__pyext
+[46.002s] [35m[1mScanning dependencies of target unitree_api__rosidl_typesupport_c__pyext[0m
+[46.048s] [ 98%] [32mBuilding C object CMakeFiles/unitree_api__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/unitree_api/_unitree_api_s.ep.rosidl_typesupport_c.c.o[0m
+[46.255s] [100%] [32m[1mLinking C shared library rosidl_generator_py/unitree_api/unitree_api_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so[0m
+[46.343s] [100%] Built target unitree_api__rosidl_typesupport_c__pyext
+[46.382s] Invoked command in '/home/unitree/ayapov_ws/build/unitree_api' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/unitree_api -- -j4 -l4
+[46.771s] Invoking command in '/home/unitree/ayapov_ws/build/unitree_api': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/unitree_api
+[46.800s] -- Install configuration: ""
+[46.801s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/ament_index/resource_index/rosidl_interfaces/unitree_api
+[46.801s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api
+[46.801s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg
+[46.802s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/request_header.h
+[46.802s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/rosidl_generator_c__visibility_control.h
+[46.802s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/request_lease.h
+[46.802s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/response_status.h
+[46.802s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/request_identity.h
+[46.802s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/request.h
+[46.803s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/request_policy.h
+[46.803s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/response_header.h
+[46.803s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/response.h
+[46.803s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail
+[46.803s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__struct.h
+[46.803s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__functions.h
+[46.804s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__functions.c
+[46.804s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__functions.h
+[46.804s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__struct.h
+[46.804s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__type_support.h
+[46.805s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__type_support.h
+[46.805s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__functions.c
+[46.805s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__type_support.h
+[46.805s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__struct.h
+[46.805s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__functions.h
+[46.806s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__struct.h
+[46.806s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__type_support.h
+[46.806s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__functions.c
+[46.806s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__type_support.h
+[46.807s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__functions.h
+[46.807s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__type_support.h
+[46.807s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__functions.c
+[46.807s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__functions.c
+[46.807s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__functions.h
+[46.808s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__functions.c
+[46.808s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__type_support.h
+[46.808s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__struct.h
+[46.808s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__struct.h
+[46.808s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__functions.h
+[46.809s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__functions.h
+[46.809s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__functions.h
+[46.809s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__struct.h
+[46.810s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__type_support.h
+[46.810s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__functions.c
+[46.810s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__functions.c
+[46.810s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__struct.h
+[46.811s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/environment/library_path.sh
+[46.811s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/environment/library_path.dsv
+[46.811s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_generator_c.so
+[46.813s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_generator_c.so" to ""
+[46.814s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api
+[46.814s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg
+[46.814s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[46.814s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail
+[46.814s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__rosidl_typesupport_fastrtps_c.h
+[46.815s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__rosidl_typesupport_fastrtps_c.h
+[46.815s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__rosidl_typesupport_fastrtps_c.h
+[46.815s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__rosidl_typesupport_fastrtps_c.h
+[46.815s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__rosidl_typesupport_fastrtps_c.h
+[46.815s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__rosidl_typesupport_fastrtps_c.h
+[46.815s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__rosidl_typesupport_fastrtps_c.h
+[46.815s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__rosidl_typesupport_fastrtps_c.h
+[46.816s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_fastrtps_c.so
+[46.816s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_fastrtps_c.so" to ""
+[46.816s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api
+[46.817s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg
+[46.817s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[46.817s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail
+[46.817s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__rosidl_typesupport_fastrtps_cpp.hpp
+[46.817s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__rosidl_typesupport_fastrtps_cpp.hpp
+[46.818s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__rosidl_typesupport_fastrtps_cpp.hpp
+[46.818s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__rosidl_typesupport_fastrtps_cpp.hpp
+[46.818s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__rosidl_typesupport_fastrtps_cpp.hpp
+[46.818s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__rosidl_typesupport_fastrtps_cpp.hpp
+[46.818s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__rosidl_typesupport_fastrtps_cpp.hpp
+[46.819s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__rosidl_typesupport_fastrtps_cpp.hpp
+[46.819s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/dds_fastrtps
+[46.819s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_fastrtps_cpp.so
+[46.820s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_fastrtps_cpp.so" to ""
+[46.820s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api
+[46.820s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg
+[46.821s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[46.821s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail
+[46.821s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__rosidl_typesupport_introspection_c.h
+[46.821s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__rosidl_typesupport_introspection_c.h
+[46.821s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__type_support.c
+[46.822s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__type_support.c
+[46.822s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__rosidl_typesupport_introspection_c.h
+[46.822s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__type_support.c
+[46.822s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__rosidl_typesupport_introspection_c.h
+[46.822s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__type_support.c
+[46.823s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__rosidl_typesupport_introspection_c.h
+[46.823s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__type_support.c
+[46.823s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__type_support.c
+[46.823s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__type_support.c
+[46.823s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__rosidl_typesupport_introspection_c.h
+[46.823s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__rosidl_typesupport_introspection_c.h
+[46.824s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__rosidl_typesupport_introspection_c.h
+[46.824s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__type_support.c
+[46.824s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_introspection_c.so
+[46.825s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_introspection_c.so" to ""
+[46.825s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_c.so
+[46.826s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_c.so" to ""
+[46.826s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api
+[46.826s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg
+[46.826s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/request_header.hpp
+[46.826s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/response_header.hpp
+[46.827s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/request_identity.hpp
+[46.827s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/request.hpp
+[46.827s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/request_lease.hpp
+[46.827s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/response.hpp
+[46.827s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/request_policy.hpp
+[46.827s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/response_status.hpp
+[46.828s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail
+[46.828s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__builder.hpp
+[46.828s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__builder.hpp
+[46.828s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__struct.hpp
+[46.828s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__type_support.hpp
+[46.828s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__traits.hpp
+[46.829s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__traits.hpp
+[46.829s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__traits.hpp
+[46.829s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__builder.hpp
+[46.830s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__traits.hpp
+[46.831s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__type_support.hpp
+[46.831s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__builder.hpp
+[46.831s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__type_support.hpp
+[46.831s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__struct.hpp
+[46.831s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__struct.hpp
+[46.832s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__builder.hpp
+[46.832s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__struct.hpp
+[46.832s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__traits.hpp
+[46.832s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__builder.hpp
+[46.833s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__struct.hpp
+[46.833s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__struct.hpp
+[46.833s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__traits.hpp
+[46.833s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__traits.hpp
+[46.834s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__type_support.hpp
+[46.834s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__struct.hpp
+[46.834s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__type_support.hpp
+[46.834s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__builder.hpp
+[46.834s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__builder.hpp
+[46.834s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__traits.hpp
+[46.835s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__type_support.hpp
+[46.835s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__type_support.hpp
+[46.835s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__struct.hpp
+[46.835s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__type_support.hpp
+[46.835s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/rosidl_generator_cpp__visibility_control.hpp
+[46.835s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api
+[46.836s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg
+[46.836s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail
+[46.836s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__rosidl_typesupport_introspection_cpp.hpp
+[46.836s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__type_support.cpp
+[46.836s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__type_support.cpp
+[46.836s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_policy__type_support.cpp
+[46.837s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__rosidl_typesupport_introspection_cpp.hpp
+[46.837s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__rosidl_typesupport_introspection_cpp.hpp
+[46.837s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_status__rosidl_typesupport_introspection_cpp.hpp
+[46.837s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__rosidl_typesupport_introspection_cpp.hpp
+[46.837s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__rosidl_typesupport_introspection_cpp.hpp
+[46.837s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_identity__rosidl_typesupport_introspection_cpp.hpp
+[46.838s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_header__type_support.cpp
+[46.838s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__type_support.cpp
+[46.838s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response__rosidl_typesupport_introspection_cpp.hpp
+[46.838s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request__type_support.cpp
+[46.838s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/request_lease__type_support.cpp
+[46.839s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/include/unitree_api/msg/detail/response_header__type_support.cpp
+[46.839s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_introspection_cpp.so
+[46.840s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_introspection_cpp.so" to ""
+[46.840s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_cpp.so
+[46.841s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_cpp.so" to ""
+[46.841s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/environment/pythonpath.sh
+[46.841s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/environment/pythonpath.dsv
+[46.842s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/__init__.py
+[46.912s] Compiling '/home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/__init__.py'...
+[46.924s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg
+[46.925s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_response_header.py
+[46.925s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_response_status_s.c
+[46.925s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_request_s.c
+[46.925s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_request_identity_s.c
+[46.925s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_request.py
+[46.926s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_request_policy.py
+[46.926s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_response.py
+[46.926s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_request_policy_s.c
+[46.926s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_response_status.py
+[46.926s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_request_header.py
+[46.927s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/__init__.py
+[46.927s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_request_lease_s.c
+[46.927s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_request_identity.py
+[46.927s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_response_header_s.c
+[46.927s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_response_s.c
+[46.928s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_request_lease.py
+[46.928s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/msg/_request_header_s.c
+[46.929s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/unitree_api_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so
+[46.931s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/unitree_api_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so" to ""
+[46.931s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/unitree_api_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so
+[46.932s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/unitree_api_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so" to ""
+[46.933s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/unitree_api_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so
+[46.934s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages/unitree_api/unitree_api_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so" to ""
+[46.934s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__python.so
+[46.935s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_api/lib/libunitree_api__python.so" to ""
+[46.935s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/Request.idl
+[46.935s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/RequestHeader.idl
+[46.936s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/RequestIdentity.idl
+[46.936s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/RequestLease.idl
+[46.936s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/RequestPolicy.idl
+[46.937s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/Response.idl
+[46.937s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/ResponseHeader.idl
+[46.937s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/ResponseStatus.idl
+[46.938s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/Request.msg
+[46.938s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/RequestHeader.msg
+[46.938s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/RequestIdentity.msg
+[46.938s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/RequestLease.msg
+[46.939s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/RequestPolicy.msg
+[46.939s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/Response.msg
+[46.939s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/ResponseHeader.msg
+[46.940s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/ResponseStatus.msg
+[46.940s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/dds_connext
+[46.940s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/dds_connext/Request_.idl
+[46.940s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/dds_connext/RequestLease_.idl
+[46.940s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/dds_connext/RequestHeader_.idl
+[46.941s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/dds_connext/Response_.idl
+[46.941s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/dds_connext/ResponseHeader_.idl
+[46.941s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/dds_connext/ResponseStatus_.idl
+[46.941s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/dds_connext/RequestIdentity_.idl
+[46.941s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/msg/dds_connext/RequestPolicy_.idl
+[46.942s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/ament_index/resource_index/package_run_dependencies/unitree_api
+[46.942s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/ament_index/resource_index/parent_prefix_path/unitree_api
+[46.943s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/environment/ament_prefix_path.sh
+[46.943s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/environment/ament_prefix_path.dsv
+[46.943s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/environment/path.sh
+[46.944s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/environment/path.dsv
+[46.944s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/local_setup.bash
+[46.944s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/local_setup.sh
+[46.944s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/local_setup.zsh
+[46.945s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/local_setup.dsv
+[46.945s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/package.dsv
+[46.945s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/ament_index/resource_index/packages/unitree_api
+[46.947s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_generator_cExport.cmake
+[46.947s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_generator_cExport-noconfig.cmake
+[46.948s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_introspection_cExport.cmake
+[46.948s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[46.948s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_cExport.cmake
+[46.949s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_cExport-noconfig.cmake
+[46.949s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_generator_cppExport.cmake
+[46.949s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_introspection_cppExport.cmake
+[46.950s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[46.950s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_cppExport.cmake
+[46.951s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_cppExport-noconfig.cmake
+[46.951s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/rosidl_cmake-extras.cmake
+[46.951s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/ament_cmake_export_dependencies-extras.cmake
+[46.951s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/ament_cmake_export_libraries-extras.cmake
+[46.952s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/ament_cmake_export_targets-extras.cmake
+[46.952s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/ament_cmake_export_include_directories-extras.cmake
+[46.952s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[46.953s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[46.953s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_apiConfig.cmake
+[46.953s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake/unitree_apiConfig-version.cmake
+[46.954s] -- Installing: /home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/package.xml
+[46.981s] Invoked command in '/home/unitree/ayapov_ws/build/unitree_api' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/unitree_api

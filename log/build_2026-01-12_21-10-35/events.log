@@ -1,0 +1,834 @@
+[0.000000] (-) TimerEvent: {}
+[0.000645] (rslidar_msg) JobQueued: {'identifier': 'rslidar_msg', 'dependencies': OrderedDict()}
+[0.000851] (rslidar_sdk) JobQueued: {'identifier': 'rslidar_sdk', 'dependencies': OrderedDict([('rslidar_msg', '/home/unitree/ayapov_ws/install/rslidar_msg')])}
+[0.001258] (rslidar_msg) JobStarted: {'identifier': 'rslidar_msg'}
+[0.100102] (-) TimerEvent: {}
+[0.200813] (-) TimerEvent: {}
+[0.302028] (-) TimerEvent: {}
+[0.361128] (rslidar_msg) JobProgress: {'identifier': 'rslidar_msg', 'progress': 'cmake'}
+[0.361679] (rslidar_msg) Command: {'cmd': ['/usr/bin/cmake', '/home/unitree/ayapov_ws/src/rslidar_msg', '-DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/rslidar_msg'], 'cwd': '/home/unitree/ayapov_ws/build/rslidar_msg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3130'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2961'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0e1ab2e3f2c0758fba9f13426964e9cf'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:68538'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3214,unix/ubuntu:/tmp/.ICE-unix/3214'), ('INVOCATION_ID', '20ac539dde59493e985ab5b813bea0d0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/331defb6_9d26_4aab_a03b_a7c152752598'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.115'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/rslidar_msg'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0e1ab2e3f2c0758fba9f13426964e9cf'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[0.402226] (-) TimerEvent: {}
+[0.469948] (rslidar_msg) StdoutLine: {'line': b'-- The C compiler identification is GNU 9.4.0\n'}
+[0.502395] (-) TimerEvent: {}
+[0.562102] (rslidar_msg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 9.4.0\n'}
+[0.569719] (rslidar_msg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[0.602548] (-) TimerEvent: {}
+[0.699474] (rslidar_msg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- works\n'}
+[0.701028] (rslidar_msg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.702607] (-) TimerEvent: {}
+[0.803113] (-) TimerEvent: {}
+[0.835096] (rslidar_msg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.865123] (rslidar_msg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.865835] (rslidar_msg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.870792] (rslidar_msg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++\n'}
+[0.903273] (-) TimerEvent: {}
+[1.003907] (-) TimerEvent: {}
+[1.015067] (rslidar_msg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ -- works\n'}
+[1.018205] (rslidar_msg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.104075] (-) TimerEvent: {}
+[1.171933] (rslidar_msg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.200648] (rslidar_msg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.201765] (rslidar_msg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.204137] (-) TimerEvent: {}
+[1.207016] (rslidar_msg) StdoutLine: {'line': b'-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)\n'}
+[1.250457] (rslidar_msg) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") \n'}
+[1.250958] (rslidar_msg) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.304307] (-) TimerEvent: {}
+[1.404862] (-) TimerEvent: {}
+[1.505416] (-) TimerEvent: {}
+[1.606022] (-) TimerEvent: {}
+[1.621663] (rslidar_msg) StdoutLine: {'line': b'-- Found std_msgs: 2.0.5 (/opt/ros/foxy/share/std_msgs/cmake)\n'}
+[1.670802] (rslidar_msg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.681801] (rslidar_msg) StdoutLine: {'line': b'-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)\n'}
+[1.706167] (-) TimerEvent: {}
+[1.806749] (-) TimerEvent: {}
+[1.831978] (rslidar_msg) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  \n'}
+[1.885158] (rslidar_msg) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/foxy/include  \n'}
+[1.906839] (-) TimerEvent: {}
+[2.007381] (-) TimerEvent: {}
+[2.022717] (rslidar_msg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.100112] (rslidar_msg) StdoutLine: {'line': b'-- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)\n'}
+[2.107437] (-) TimerEvent: {}
+[2.173398] (rslidar_msg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)\n'}
+[2.175904] (rslidar_msg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[2.177500] (rslidar_msg) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[2.207618] (-) TimerEvent: {}
+[2.308261] (-) TimerEvent: {}
+[2.313973] (rslidar_msg) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[2.314458] (rslidar_msg) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[2.408424] (-) TimerEvent: {}
+[2.449000] (rslidar_msg) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed\n'}
+[2.449504] (rslidar_msg) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads\n'}
+[2.508595] (-) TimerEvent: {}
+[2.566662] (rslidar_msg) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads - not found\n'}
+[2.567462] (rslidar_msg) StdoutLine: {'line': b'-- Looking for pthread_create in pthread\n'}
+[2.608771] (-) TimerEvent: {}
+[2.707284] (rslidar_msg) StdoutLine: {'line': b'-- Looking for pthread_create in pthread - found\n'}
+[2.708857] (-) TimerEvent: {}
+[2.711127] (rslidar_msg) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[2.809046] (-) TimerEvent: {}
+[2.909651] (-) TimerEvent: {}
+[2.968088] (rslidar_msg) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)\n'}
+[3.009774] (-) TimerEvent: {}
+[3.026018] (rslidar_msg) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") \n'}
+[3.109918] (-) TimerEvent: {}
+[3.210465] (-) TimerEvent: {}
+[3.304499] (rslidar_msg) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)\n'}
+[3.310532] (-) TimerEvent: {}
+[3.411001] (-) TimerEvent: {}
+[3.511714] (-) TimerEvent: {}
+[3.612362] (-) TimerEvent: {}
+[3.618488] (rslidar_msg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.712520] (-) TimerEvent: {}
+[3.719451] (rslidar_msg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.763673] (rslidar_msg) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[3.766309] (rslidar_msg) StdoutLine: {'line': b'-- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)\n'}
+[3.812667] (-) TimerEvent: {}
+[3.815291] (rslidar_msg) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[3.815739] (rslidar_msg) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[3.815893] (rslidar_msg) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8\n'}
+[3.816022] (rslidar_msg) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so\n'}
+[3.854422] (rslidar_msg) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[3.912817] (-) TimerEvent: {}
+[3.961313] (rslidar_msg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)\n'}
+[3.998132] (rslidar_msg) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[4.012884] (-) TimerEvent: {}
+[4.025299] (rslidar_msg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[4.039681] (rslidar_msg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[4.051075] (rslidar_msg) StdoutLine: {'line': b'-- Configuring done\n'}
+[4.113077] (-) TimerEvent: {}
+[4.122042] (rslidar_msg) StdoutLine: {'line': b'-- Generating done\n'}
+[4.127434] (rslidar_msg) StdoutLine: {'line': b'-- Build files have been written to: /home/unitree/ayapov_ws/build/rslidar_msg\n'}
+[4.154124] (rslidar_msg) CommandEnded: {'returncode': 0}
+[4.155978] (rslidar_msg) JobProgress: {'identifier': 'rslidar_msg', 'progress': 'build'}
+[4.157435] (rslidar_msg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/unitree/ayapov_ws/build/rslidar_msg', '--', '-j4', '-l4'], 'cwd': '/home/unitree/ayapov_ws/build/rslidar_msg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3130'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2961'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0e1ab2e3f2c0758fba9f13426964e9cf'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:68538'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3214,unix/ubuntu:/tmp/.ICE-unix/3214'), ('INVOCATION_ID', '20ac539dde59493e985ab5b813bea0d0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/331defb6_9d26_4aab_a03b_a7c152752598'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.115'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/rslidar_msg'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0e1ab2e3f2c0758fba9f13426964e9cf'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[4.213330] (-) TimerEvent: {}
+[4.246802] (rslidar_msg) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[4.247420] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__cpp\x1b[0m\n'}
+[4.270519] (rslidar_msg) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[4.313445] (-) TimerEvent: {}
+[4.414093] (-) TimerEvent: {}
+[4.514702] (-) TimerEvent: {}
+[4.615328] (-) TimerEvent: {}
+[4.690558] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__rosidl_generator_c\x1b[0m\n'}
+[4.702801] (rslidar_msg) StdoutLine: {'line': b'[  6%] Built target rslidar_msg__cpp\n'}
+[4.715514] (-) TimerEvent: {}
+[4.718648] (rslidar_msg) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/rslidar_msg__rosidl_generator_c.dir/rosidl_generator_c/rslidar_msg/msg/detail/rslidar_packet__functions.c.o\x1b[0m\n'}
+[4.723041] (rslidar_msg) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[4.723461] (rslidar_msg) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[4.738891] (rslidar_msg) StdoutLine: {'line': b'[ 19%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[4.815671] (-) TimerEvent: {}
+[4.835080] (rslidar_msg) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking C shared library librslidar_msg__rosidl_generator_c.so\x1b[0m\n'}
+[4.911128] (rslidar_msg) StdoutLine: {'line': b'[ 22%] Built target rslidar_msg__rosidl_generator_c\n'}
+[4.915814] (-) TimerEvent: {}
+[4.936708] (rslidar_msg) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[5.015985] (-) TimerEvent: {}
+[5.116603] (-) TimerEvent: {}
+[5.141094] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[5.152261] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[5.171409] (rslidar_msg) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/rslidar_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rslidar_msg/msg/detail/rslidar_packet__type_support.cpp.o\x1b[0m\n'}
+[5.189812] (rslidar_msg) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/rslidar_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rslidar_msg/msg/detail/dds_fastrtps/rslidar_packet__type_support.cpp.o\x1b[0m\n'}
+[5.203131] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__rosidl_typesupport_cpp\x1b[0m\n'}
+[5.216808] (-) TimerEvent: {}
+[5.233578] (rslidar_msg) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/rslidar_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rslidar_msg/msg/rslidar_packet__type_support.cpp.o\x1b[0m\n'}
+[5.317058] (-) TimerEvent: {}
+[5.368872] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[5.400069] (rslidar_msg) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object CMakeFiles/rslidar_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rslidar_msg/msg/detail/rslidar_packet__type_support.c.o\x1b[0m\n'}
+[5.417306] (-) TimerEvent: {}
+[5.478920] (rslidar_msg) StdoutLine: {'line': b'[ 41%] \x1b[32m\x1b[1mLinking C shared library librslidar_msg__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[5.517877] (-) TimerEvent: {}
+[5.548444] (rslidar_msg) StdoutLine: {'line': b'[ 41%] Built target rslidar_msg__rosidl_typesupport_introspection_c\n'}
+[5.573656] (rslidar_msg) StdoutLine: {'line': b'[ 45%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[5.617804] (-) TimerEvent: {}
+[5.718812] (-) TimerEvent: {}
+[5.819474] (-) TimerEvent: {}
+[5.880565] (rslidar_msg) StdoutLine: {'line': b'[ 48%] \x1b[32m\x1b[1mLinking CXX shared library librslidar_msg__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[5.919764] (-) TimerEvent: {}
+[5.946803] (rslidar_msg) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library librslidar_msg__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[5.999529] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__rosidl_typesupport_c\x1b[0m\n'}
+[6.019966] (-) TimerEvent: {}
+[6.030812] (rslidar_msg) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/rslidar_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/rslidar_msg/msg/rslidar_packet__type_support.cpp.o\x1b[0m\n'}
+[6.035695] (rslidar_msg) StdoutLine: {'line': b'[ 54%] Built target rslidar_msg__rosidl_typesupport_introspection_cpp\n'}
+[6.046307] (rslidar_msg) StdoutLine: {'line': b'[ 54%] Built target rslidar_msg__rosidl_typesupport_cpp\n'}
+[6.096752] (rslidar_msg) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX shared library librslidar_msg__rosidl_typesupport_c.so\x1b[0m\n'}
+[6.120147] (-) TimerEvent: {}
+[6.167816] (rslidar_msg) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library librslidar_msg__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[6.168449] (rslidar_msg) StdoutLine: {'line': b'[ 61%] Built target rslidar_msg__rosidl_typesupport_c\n'}
+[6.220323] (-) TimerEvent: {}
+[6.319970] (rslidar_msg) StdoutLine: {'line': b'[ 61%] Built target rslidar_msg__rosidl_typesupport_fastrtps_cpp\n'}
+[6.320485] (-) TimerEvent: {}
+[6.341474] (rslidar_msg) StdoutLine: {'line': b'[ 64%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.420665] (-) TimerEvent: {}
+[6.521302] (-) TimerEvent: {}
+[6.621882] (-) TimerEvent: {}
+[6.722473] (-) TimerEvent: {}
+[6.723268] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[6.753128] (rslidar_msg) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/rslidar_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rslidar_msg/msg/detail/rslidar_packet__type_support_c.cpp.o\x1b[0m\n'}
+[6.822641] (-) TimerEvent: {}
+[6.923306] (-) TimerEvent: {}
+[7.023990] (-) TimerEvent: {}
+[7.124660] (-) TimerEvent: {}
+[7.225326] (-) TimerEvent: {}
+[7.326016] (-) TimerEvent: {}
+[7.426688] (-) TimerEvent: {}
+[7.476440] (rslidar_msg) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library librslidar_msg__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[7.526870] (-) TimerEvent: {}
+[7.627536] (-) TimerEvent: {}
+[7.632745] (rslidar_msg) StdoutLine: {'line': b'[ 70%] Built target rslidar_msg__rosidl_typesupport_fastrtps_c\n'}
+[7.653755] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg\x1b[0m\n'}
+[7.675583] (rslidar_msg) StdoutLine: {'line': b'[ 70%] Built target rslidar_msg\n'}
+[7.695991] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__py\x1b[0m\n'}
+[7.717849] (rslidar_msg) StdoutLine: {'line': b'[ 74%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[7.727625] (-) TimerEvent: {}
+[7.828145] (-) TimerEvent: {}
+[7.928716] (-) TimerEvent: {}
+[8.029355] (-) TimerEvent: {}
+[8.129979] (-) TimerEvent: {}
+[8.230530] (-) TimerEvent: {}
+[8.331097] (-) TimerEvent: {}
+[8.431584] (-) TimerEvent: {}
+[8.532064] (-) TimerEvent: {}
+[8.632647] (-) TimerEvent: {}
+[8.733340] (-) TimerEvent: {}
+[8.735873] (rslidar_msg) StdoutLine: {'line': b'[ 74%] Built target rslidar_msg__py\n'}
+[8.756374] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__python\x1b[0m\n'}
+[8.792129] (rslidar_msg) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/rslidar_msg__python.dir/rosidl_generator_py/rslidar_msg/msg/_rslidar_packet_s.c.o\x1b[0m\n'}
+[8.833509] (-) TimerEvent: {}
+[8.934189] (-) TimerEvent: {}
+[8.974580] (rslidar_msg) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/rslidar_msg/librslidar_msg__python.so\x1b[0m\n'}
+[9.034432] (-) TimerEvent: {}
+[9.050821] (rslidar_msg) StdoutLine: {'line': b'[ 80%] Built target rslidar_msg__python\n'}
+[9.071619] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[9.072087] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[9.072240] (rslidar_msg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_msg__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[9.106035] (rslidar_msg) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/rslidar_msg__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/rslidar_msg/_rslidar_msg_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[9.111293] (rslidar_msg) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/rslidar_msg__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/rslidar_msg/_rslidar_msg_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[9.111824] (rslidar_msg) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/rslidar_msg__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/rslidar_msg/_rslidar_msg_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[9.134599] (-) TimerEvent: {}
+[9.235286] (-) TimerEvent: {}
+[9.254063] (rslidar_msg) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/rslidar_msg/rslidar_msg_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so\x1b[0m\n'}
+[9.260442] (rslidar_msg) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/rslidar_msg/rslidar_msg_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so\x1b[0m\n'}
+[9.271635] (rslidar_msg) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library rosidl_generator_py/rslidar_msg/rslidar_msg_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so\x1b[0m\n'}
+[9.330221] (rslidar_msg) StdoutLine: {'line': b'[100%] Built target rslidar_msg__rosidl_typesupport_introspection_c__pyext\n'}
+[9.332473] (rslidar_msg) StdoutLine: {'line': b'[100%] Built target rslidar_msg__rosidl_typesupport_c__pyext\n'}
+[9.335377] (-) TimerEvent: {}
+[9.390009] (rslidar_msg) StdoutLine: {'line': b'[100%] Built target rslidar_msg__rosidl_typesupport_fastrtps_c__pyext\n'}
+[9.414160] (rslidar_msg) CommandEnded: {'returncode': 0}
+[9.435587] (-) TimerEvent: {}
+[9.502348] (rslidar_msg) JobProgress: {'identifier': 'rslidar_msg', 'progress': 'install'}
+[9.526836] (rslidar_msg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/unitree/ayapov_ws/build/rslidar_msg'], 'cwd': '/home/unitree/ayapov_ws/build/rslidar_msg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3130'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2961'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0e1ab2e3f2c0758fba9f13426964e9cf'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:68538'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3214,unix/ubuntu:/tmp/.ICE-unix/3214'), ('INVOCATION_ID', '20ac539dde59493e985ab5b813bea0d0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/331defb6_9d26_4aab_a03b_a7c152752598'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.115'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/rslidar_msg'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0e1ab2e3f2c0758fba9f13426964e9cf'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[9.535768] (-) TimerEvent: {}
+[9.552433] (rslidar_msg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.552899] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/ament_index/resource_index/rosidl_interfaces/rslidar_msg\n'}
+[9.553114] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg\n'}
+[9.553303] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg\n'}
+[9.553466] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/rosidl_generator_c__visibility_control.h\n'}
+[9.553633] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/rslidar_packet.h\n'}
+[9.553877] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail\n'}
+[9.554034] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__functions.h\n'}
+[9.554214] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__type_support.h\n'}
+[9.554397] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__functions.c\n'}
+[9.554591] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__struct.h\n'}
+[9.554997] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/environment/library_path.sh\n'}
+[9.555264] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/environment/library_path.dsv\n'}
+[9.555670] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_generator_c.so\n'}
+[9.556314] (rslidar_msg) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_generator_c.so" to ""\n'}
+[9.556456] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg\n'}
+[9.556631] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg\n'}
+[9.556749] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[9.556920] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail\n'}
+[9.557037] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__rosidl_typesupport_fastrtps_c.h\n'}
+[9.557217] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_typesupport_fastrtps_c.so\n'}
+[9.557831] (rslidar_msg) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[9.557986] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg\n'}
+[9.558156] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg\n'}
+[9.558295] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[9.558438] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail\n'}
+[9.558579] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/dds_fastrtps\n'}
+[9.558692] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[9.558829] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_typesupport_fastrtps_cpp.so\n'}
+[9.559472] (rslidar_msg) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[9.559616] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg\n'}
+[9.559810] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg\n'}
+[9.559963] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[9.560134] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail\n'}
+[9.560282] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__type_support.c\n'}
+[9.560400] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__rosidl_typesupport_introspection_c.h\n'}
+[9.560562] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_typesupport_introspection_c.so\n'}
+[9.561115] (rslidar_msg) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_typesupport_introspection_c.so" to ""\n'}
+[9.561333] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_typesupport_c.so\n'}
+[9.562204] (rslidar_msg) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_typesupport_c.so" to ""\n'}
+[9.562467] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg\n'}
+[9.562739] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg\n'}
+[9.562920] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/rslidar_packet.hpp\n'}
+[9.563148] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail\n'}
+[9.563343] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__builder.hpp\n'}
+[9.563554] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__traits.hpp\n'}
+[9.563678] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__struct.hpp\n'}
+[9.563820] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__type_support.hpp\n'}
+[9.563939] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[9.564151] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg\n'}
+[9.564299] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg\n'}
+[9.564414] (rslidar_msg) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail\n'}
+[9.564575] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__rosidl_typesupport_introspection_cpp.hpp\n'}
+[9.564693] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/include/rslidar_msg/msg/detail/rslidar_packet__type_support.cpp\n'}
+[9.565127] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_typesupport_introspection_cpp.so\n'}
+[9.566007] (rslidar_msg) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[9.566264] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_typesupport_cpp.so\n'}
+[9.566717] (rslidar_msg) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__rosidl_typesupport_cpp.so" to ""\n'}
+[9.566889] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/environment/pythonpath.sh\n'}
+[9.567133] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/environment/pythonpath.dsv\n'}
+[9.567569] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages/rslidar_msg/__init__.py\n'}
+[9.620440] (rslidar_msg) StdoutLine: {'line': b"Compiling '/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages/rslidar_msg/__init__.py'...\n"}
+[9.629617] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages/rslidar_msg/msg\n'}
+[9.630012] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages/rslidar_msg/msg/_rslidar_packet.py\n'}
+[9.630210] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages/rslidar_msg/msg/_rslidar_packet_s.c\n'}
+[9.630373] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages/rslidar_msg/msg/__init__.py\n'}
+[9.630919] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages/rslidar_msg/rslidar_msg_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so\n'}
+[9.631750] (rslidar_msg) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages/rslidar_msg/rslidar_msg_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so" to ""\n'}
+[9.632170] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages/rslidar_msg/rslidar_msg_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so\n'}
+[9.632997] (rslidar_msg) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages/rslidar_msg/rslidar_msg_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so" to ""\n'}
+[9.633360] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages/rslidar_msg/rslidar_msg_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so\n'}
+[9.634138] (rslidar_msg) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages/rslidar_msg/rslidar_msg_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so" to ""\n'}
+[9.634367] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__python.so\n'}
+[9.634909] (rslidar_msg) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_msg/lib/librslidar_msg__python.so" to ""\n'}
+[9.635147] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/msg/RslidarPacket.idl\n'}
+[9.635410] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/msg/RslidarPacket.msg\n'}
+[9.635767] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/ament_index/resource_index/package_run_dependencies/rslidar_msg\n'}
+[9.635886] (-) TimerEvent: {}
+[9.636145] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/ament_index/resource_index/parent_prefix_path/rslidar_msg\n'}
+[9.636436] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/environment/ament_prefix_path.sh\n'}
+[9.636687] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/environment/ament_prefix_path.dsv\n'}
+[9.636937] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/environment/path.sh\n'}
+[9.637183] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/environment/path.dsv\n'}
+[9.637473] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/local_setup.bash\n'}
+[9.637728] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/local_setup.sh\n'}
+[9.637962] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/local_setup.zsh\n'}
+[9.638203] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/local_setup.dsv\n'}
+[9.638544] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/package.dsv\n'}
+[9.638821] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/ament_index/resource_index/packages/rslidar_msg\n'}
+[9.639212] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msg__rosidl_generator_cExport.cmake\n'}
+[9.639484] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msg__rosidl_generator_cExport-noconfig.cmake\n'}
+[9.639823] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msg__rosidl_typesupport_introspection_cExport.cmake\n'}
+[9.640098] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msg__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[9.640460] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msg__rosidl_typesupport_cExport.cmake\n'}
+[9.640732] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msg__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[9.641063] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msg__rosidl_generator_cppExport.cmake\n'}
+[9.641423] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msg__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[9.641801] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msg__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[9.642105] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msg__rosidl_typesupport_cppExport.cmake\n'}
+[9.642366] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msg__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[9.642647] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rosidl_cmake-extras.cmake\n'}
+[9.642897] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[9.643163] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[9.643422] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[9.643701] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[9.643954] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[9.644198] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[9.644455] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msgConfig.cmake\n'}
+[9.644639] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake/rslidar_msgConfig-version.cmake\n'}
+[9.644880] (rslidar_msg) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/package.xml\n'}
+[9.650008] (rslidar_msg) CommandEnded: {'returncode': 0}
+[9.736174] (-) TimerEvent: {}
+[9.837068] (-) TimerEvent: {}
+[9.937621] (-) TimerEvent: {}
+[10.038565] (-) TimerEvent: {}
+[10.139584] (-) TimerEvent: {}
+[10.240251] (-) TimerEvent: {}
+[10.341151] (-) TimerEvent: {}
+[10.442173] (-) TimerEvent: {}
+[10.543045] (-) TimerEvent: {}
+[10.572319] (rslidar_msg) JobEnded: {'identifier': 'rslidar_msg', 'rc': 0}
+[10.573430] (rslidar_sdk) JobStarted: {'identifier': 'rslidar_sdk'}
+[10.643159] (-) TimerEvent: {}
+[10.743684] (-) TimerEvent: {}
+[10.845002] (-) TimerEvent: {}
+[10.931010] (rslidar_sdk) JobProgress: {'identifier': 'rslidar_sdk', 'progress': 'cmake'}
+[10.931566] (rslidar_sdk) Command: {'cmd': ['/usr/bin/cmake', '/home/unitree/ayapov_ws/src/rslidar_sdk', '-DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/rslidar_sdk'], 'cwd': '/home/unitree/ayapov_ws/build/rslidar_sdk', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3130'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2961'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0e1ab2e3f2c0758fba9f13426964e9cf'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:68538'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3214,unix/ubuntu:/tmp/.ICE-unix/3214'), ('INVOCATION_ID', '20ac539dde59493e985ab5b813bea0d0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/331defb6_9d26_4aab_a03b_a7c152752598'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.115'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/rslidar_sdk'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0e1ab2e3f2c0758fba9f13426964e9cf'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[10.945130] (-) TimerEvent: {}
+[11.034578] (rslidar_sdk) StdoutLine: {'line': b'-- The C compiler identification is GNU 9.4.0\n'}
+[11.045244] (-) TimerEvent: {}
+[11.124814] (rslidar_sdk) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 9.4.0\n'}
+[11.132386] (rslidar_sdk) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[11.145380] (-) TimerEvent: {}
+[11.246017] (-) TimerEvent: {}
+[11.262642] (rslidar_sdk) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- works\n'}
+[11.264581] (rslidar_sdk) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[11.346191] (-) TimerEvent: {}
+[11.400831] (rslidar_sdk) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[11.427955] (rslidar_sdk) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[11.428608] (rslidar_sdk) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[11.433468] (rslidar_sdk) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++\n'}
+[11.446312] (-) TimerEvent: {}
+[11.546877] (-) TimerEvent: {}
+[11.578046] (rslidar_sdk) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ -- works\n'}
+[11.581009] (rslidar_sdk) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[11.647058] (-) TimerEvent: {}
+[11.730157] (rslidar_sdk) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[11.747153] (-) TimerEvent: {}
+[11.762296] (rslidar_sdk) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[11.763338] (rslidar_sdk) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[11.765124] (rslidar_sdk) StderrLine: {'line': b'=============================================================\n'}
+[11.765445] (rslidar_sdk) StderrLine: {'line': b'-- POINT_TYPE is XYZI\n'}
+[11.765628] (rslidar_sdk) StderrLine: {'line': b'=============================================================\n'}
+[11.786691] (rslidar_sdk) StderrLine: {'line': b'=============================================================\n'}
+[11.787041] (rslidar_sdk) StderrLine: {'line': b'-- ROS Not Found. ROS Support is turned Off.\n'}
+[11.787184] (rslidar_sdk) StderrLine: {'line': b'=============================================================\n'}
+[11.830139] (rslidar_sdk) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") \n'}
+[11.830583] (rslidar_sdk) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[11.847281] (-) TimerEvent: {}
+[11.947849] (-) TimerEvent: {}
+[12.048454] (-) TimerEvent: {}
+[12.149107] (-) TimerEvent: {}
+[12.249823] (-) TimerEvent: {}
+[12.284529] (rslidar_sdk) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[12.296207] (rslidar_sdk) StdoutLine: {'line': b'-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)\n'}
+[12.349964] (-) TimerEvent: {}
+[12.448822] (rslidar_sdk) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  \n'}
+[12.450030] (-) TimerEvent: {}
+[12.502411] (rslidar_sdk) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/foxy/include  \n'}
+[12.550201] (-) TimerEvent: {}
+[12.641457] (rslidar_sdk) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[12.650269] (-) TimerEvent: {}
+[12.737331] (rslidar_sdk) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)\n'}
+[12.739837] (rslidar_sdk) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[12.741436] (rslidar_sdk) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[12.750351] (-) TimerEvent: {}
+[12.850822] (-) TimerEvent: {}
+[12.876338] (rslidar_sdk) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[12.876938] (rslidar_sdk) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[12.950995] (-) TimerEvent: {}
+[13.013286] (rslidar_sdk) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed\n'}
+[13.014088] (rslidar_sdk) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads\n'}
+[13.051169] (-) TimerEvent: {}
+[13.131918] (rslidar_sdk) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads - not found\n'}
+[13.132715] (rslidar_sdk) StdoutLine: {'line': b'-- Looking for pthread_create in pthread\n'}
+[13.151304] (-) TimerEvent: {}
+[13.251916] (-) TimerEvent: {}
+[13.269840] (rslidar_sdk) StdoutLine: {'line': b'-- Looking for pthread_create in pthread - found\n'}
+[13.273000] (rslidar_sdk) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[13.352059] (-) TimerEvent: {}
+[13.452647] (-) TimerEvent: {}
+[13.531477] (rslidar_sdk) StderrLine: {'line': b'=============================================================\n'}
+[13.531938] (rslidar_sdk) StderrLine: {'line': b'-- ROS2 Found. ROS2 Support is turned On.\n'}
+[13.532078] (rslidar_sdk) StderrLine: {'line': b'=============================================================\n'}
+[13.534239] (rslidar_sdk) StdoutLine: {'line': b'-- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)\n'}
+[13.552726] (-) TimerEvent: {}
+[13.653206] (-) TimerEvent: {}
+[13.722517] (rslidar_sdk) StdoutLine: {'line': b'-- Found rslidar_msg: 0.0.0 (/home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake)\n'}
+[13.753304] (-) TimerEvent: {}
+[13.781903] (rslidar_sdk) StderrLine: {'line': b'=============================================================\n'}
+[13.782298] (rslidar_sdk) StderrLine: {'line': b'-- CMake run for UNIX GNU Compiler\n'}
+[13.782451] (rslidar_sdk) StderrLine: {'line': b'=============================================================\n'}
+[13.782861] (rslidar_sdk) StderrLine: {'line': b'=============================================================\n'}
+[13.783035] (rslidar_sdk) StderrLine: {'line': b'-- rs_driver Version : v1.5.18\n'}
+[13.783153] (rslidar_sdk) StderrLine: {'line': b'=============================================================\n'}
+[13.853481] (-) TimerEvent: {}
+[13.901435] (rslidar_sdk) StdoutLine: {'line': b'-- Configuring done\n'}
+[13.918703] (rslidar_sdk) StdoutLine: {'line': b'-- Generating done\n'}
+[13.921475] (rslidar_sdk) StdoutLine: {'line': b'-- Build files have been written to: /home/unitree/ayapov_ws/build/rslidar_sdk\n'}
+[13.938077] (rslidar_sdk) CommandEnded: {'returncode': 0}
+[13.939429] (rslidar_sdk) JobProgress: {'identifier': 'rslidar_sdk', 'progress': 'build'}
+[13.940006] (rslidar_sdk) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/unitree/ayapov_ws/build/rslidar_sdk', '--', '-j4', '-l4'], 'cwd': '/home/unitree/ayapov_ws/build/rslidar_sdk', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3130'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2961'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0e1ab2e3f2c0758fba9f13426964e9cf'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:68538'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3214,unix/ubuntu:/tmp/.ICE-unix/3214'), ('INVOCATION_ID', '20ac539dde59493e985ab5b813bea0d0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/331defb6_9d26_4aab_a03b_a7c152752598'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.115'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/rslidar_sdk'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0e1ab2e3f2c0758fba9f13426964e9cf'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[13.953607] (-) TimerEvent: {}
+[14.029043] (rslidar_sdk) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target rslidar_sdk_node\x1b[0m\n'}
+[14.053746] (-) TimerEvent: {}
+[14.110219] (rslidar_sdk) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/rslidar_sdk_node.dir/node/rslidar_sdk_node.cpp.o\x1b[0m\n'}
+[14.110722] (rslidar_sdk) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/rslidar_sdk_node.dir/src/manager/node_manager.cpp.o\x1b[0m\n'}
+[14.153946] (-) TimerEvent: {}
+[14.254635] (-) TimerEvent: {}
+[14.355365] (-) TimerEvent: {}
+[14.456011] (-) TimerEvent: {}
+[14.556659] (-) TimerEvent: {}
+[14.657348] (-) TimerEvent: {}
+[14.758043] (-) TimerEvent: {}
+[14.858732] (-) TimerEvent: {}
+[14.959434] (-) TimerEvent: {}
+[15.060126] (-) TimerEvent: {}
+[15.160823] (-) TimerEvent: {}
+[15.261536] (-) TimerEvent: {}
+[15.362273] (-) TimerEvent: {}
+[15.462935] (-) TimerEvent: {}
+[15.563756] (-) TimerEvent: {}
+[15.664464] (-) TimerEvent: {}
+[15.765163] (-) TimerEvent: {}
+[15.865853] (-) TimerEvent: {}
+[15.966542] (-) TimerEvent: {}
+[16.067397] (-) TimerEvent: {}
+[16.168096] (-) TimerEvent: {}
+[16.268799] (-) TimerEvent: {}
+[16.369489] (-) TimerEvent: {}
+[16.470209] (-) TimerEvent: {}
+[16.570922] (-) TimerEvent: {}
+[16.671618] (-) TimerEvent: {}
+[16.772310] (-) TimerEvent: {}
+[16.873040] (-) TimerEvent: {}
+[16.973758] (-) TimerEvent: {}
+[17.074525] (-) TimerEvent: {}
+[17.175243] (-) TimerEvent: {}
+[17.275944] (-) TimerEvent: {}
+[17.376669] (-) TimerEvent: {}
+[17.477442] (-) TimerEvent: {}
+[17.578225] (-) TimerEvent: {}
+[17.678948] (-) TimerEvent: {}
+[17.779829] (-) TimerEvent: {}
+[17.880590] (-) TimerEvent: {}
+[17.981439] (-) TimerEvent: {}
+[18.082429] (-) TimerEvent: {}
+[18.183158] (-) TimerEvent: {}
+[18.283848] (-) TimerEvent: {}
+[18.384607] (-) TimerEvent: {}
+[18.485331] (-) TimerEvent: {}
+[18.586095] (-) TimerEvent: {}
+[18.686832] (-) TimerEvent: {}
+[18.787555] (-) TimerEvent: {}
+[18.888248] (-) TimerEvent: {}
+[18.988931] (-) TimerEvent: {}
+[19.089727] (-) TimerEvent: {}
+[19.190455] (-) TimerEvent: {}
+[19.291148] (-) TimerEvent: {}
+[19.391853] (-) TimerEvent: {}
+[19.492545] (-) TimerEvent: {}
+[19.593320] (-) TimerEvent: {}
+[19.694033] (-) TimerEvent: {}
+[19.794768] (-) TimerEvent: {}
+[19.895455] (-) TimerEvent: {}
+[19.996158] (-) TimerEvent: {}
+[20.096845] (-) TimerEvent: {}
+[20.197528] (-) TimerEvent: {}
+[20.298235] (-) TimerEvent: {}
+[20.398920] (-) TimerEvent: {}
+[20.499607] (-) TimerEvent: {}
+[20.600284] (-) TimerEvent: {}
+[20.700960] (-) TimerEvent: {}
+[20.801632] (-) TimerEvent: {}
+[20.902321] (-) TimerEvent: {}
+[21.002986] (-) TimerEvent: {}
+[21.103667] (-) TimerEvent: {}
+[21.204363] (-) TimerEvent: {}
+[21.305045] (-) TimerEvent: {}
+[21.405748] (-) TimerEvent: {}
+[21.506413] (-) TimerEvent: {}
+[21.607085] (-) TimerEvent: {}
+[21.707779] (-) TimerEvent: {}
+[21.808449] (-) TimerEvent: {}
+[21.909126] (-) TimerEvent: {}
+[22.009811] (-) TimerEvent: {}
+[22.110504] (-) TimerEvent: {}
+[22.211207] (-) TimerEvent: {}
+[22.311883] (-) TimerEvent: {}
+[22.412572] (-) TimerEvent: {}
+[22.513279] (-) TimerEvent: {}
+[22.614007] (-) TimerEvent: {}
+[22.714756] (-) TimerEvent: {}
+[22.815434] (-) TimerEvent: {}
+[22.916124] (-) TimerEvent: {}
+[23.016808] (-) TimerEvent: {}
+[23.117479] (-) TimerEvent: {}
+[23.218222] (-) TimerEvent: {}
+[23.318895] (-) TimerEvent: {}
+[23.419558] (-) TimerEvent: {}
+[23.520229] (-) TimerEvent: {}
+[23.620908] (-) TimerEvent: {}
+[23.721594] (-) TimerEvent: {}
+[23.822307] (-) TimerEvent: {}
+[23.922972] (-) TimerEvent: {}
+[24.023672] (-) TimerEvent: {}
+[24.124353] (-) TimerEvent: {}
+[24.225026] (-) TimerEvent: {}
+[24.325727] (-) TimerEvent: {}
+[24.426400] (-) TimerEvent: {}
+[24.527069] (-) TimerEvent: {}
+[24.627739] (-) TimerEvent: {}
+[24.728422] (-) TimerEvent: {}
+[24.829105] (-) TimerEvent: {}
+[24.929838] (-) TimerEvent: {}
+[25.030519] (-) TimerEvent: {}
+[25.131216] (-) TimerEvent: {}
+[25.231909] (-) TimerEvent: {}
+[25.332589] (-) TimerEvent: {}
+[25.433285] (-) TimerEvent: {}
+[25.533981] (-) TimerEvent: {}
+[25.634673] (-) TimerEvent: {}
+[25.735369] (-) TimerEvent: {}
+[25.836049] (-) TimerEvent: {}
+[25.936723] (-) TimerEvent: {}
+[26.037390] (-) TimerEvent: {}
+[26.138101] (-) TimerEvent: {}
+[26.238776] (-) TimerEvent: {}
+[26.339454] (-) TimerEvent: {}
+[26.440127] (-) TimerEvent: {}
+[26.540823] (-) TimerEvent: {}
+[26.641517] (-) TimerEvent: {}
+[26.742206] (-) TimerEvent: {}
+[26.842887] (-) TimerEvent: {}
+[26.943547] (-) TimerEvent: {}
+[27.044211] (-) TimerEvent: {}
+[27.144885] (-) TimerEvent: {}
+[27.245554] (-) TimerEvent: {}
+[27.346243] (-) TimerEvent: {}
+[27.446929] (-) TimerEvent: {}
+[27.547597] (-) TimerEvent: {}
+[27.648273] (-) TimerEvent: {}
+[27.748943] (-) TimerEvent: {}
+[27.849631] (-) TimerEvent: {}
+[27.950323] (-) TimerEvent: {}
+[28.050995] (-) TimerEvent: {}
+[28.151683] (-) TimerEvent: {}
+[28.252358] (-) TimerEvent: {}
+[28.353031] (-) TimerEvent: {}
+[28.453718] (-) TimerEvent: {}
+[28.554374] (-) TimerEvent: {}
+[28.655039] (-) TimerEvent: {}
+[28.755702] (-) TimerEvent: {}
+[28.856379] (-) TimerEvent: {}
+[28.957197] (-) TimerEvent: {}
+[29.057860] (-) TimerEvent: {}
+[29.158520] (-) TimerEvent: {}
+[29.259190] (-) TimerEvent: {}
+[29.359870] (-) TimerEvent: {}
+[29.460534] (-) TimerEvent: {}
+[29.561215] (-) TimerEvent: {}
+[29.661919] (-) TimerEvent: {}
+[29.762600] (-) TimerEvent: {}
+[29.863305] (-) TimerEvent: {}
+[29.963983] (-) TimerEvent: {}
+[30.064682] (-) TimerEvent: {}
+[30.165358] (-) TimerEvent: {}
+[30.266071] (-) TimerEvent: {}
+[30.366768] (-) TimerEvent: {}
+[30.467455] (-) TimerEvent: {}
+[30.568130] (-) TimerEvent: {}
+[30.668835] (-) TimerEvent: {}
+[30.769508] (-) TimerEvent: {}
+[30.870167] (-) TimerEvent: {}
+[30.970821] (-) TimerEvent: {}
+[31.071466] (-) TimerEvent: {}
+[31.172132] (-) TimerEvent: {}
+[31.272772] (-) TimerEvent: {}
+[31.373437] (-) TimerEvent: {}
+[31.474119] (-) TimerEvent: {}
+[31.574783] (-) TimerEvent: {}
+[31.675451] (-) TimerEvent: {}
+[31.776124] (-) TimerEvent: {}
+[31.876782] (-) TimerEvent: {}
+[31.977443] (-) TimerEvent: {}
+[32.078135] (-) TimerEvent: {}
+[32.178783] (-) TimerEvent: {}
+[32.279440] (-) TimerEvent: {}
+[32.380085] (-) TimerEvent: {}
+[32.480771] (-) TimerEvent: {}
+[32.581415] (-) TimerEvent: {}
+[32.682069] (-) TimerEvent: {}
+[32.782689] (-) TimerEvent: {}
+[32.883348] (-) TimerEvent: {}
+[32.984043] (-) TimerEvent: {}
+[33.084719] (-) TimerEvent: {}
+[33.185369] (-) TimerEvent: {}
+[33.286066] (-) TimerEvent: {}
+[33.386742] (-) TimerEvent: {}
+[33.487429] (-) TimerEvent: {}
+[33.588086] (-) TimerEvent: {}
+[33.688726] (-) TimerEvent: {}
+[33.789414] (-) TimerEvent: {}
+[33.890128] (-) TimerEvent: {}
+[33.990781] (-) TimerEvent: {}
+[34.091450] (-) TimerEvent: {}
+[34.192131] (-) TimerEvent: {}
+[34.292833] (-) TimerEvent: {}
+[34.393500] (-) TimerEvent: {}
+[34.494191] (-) TimerEvent: {}
+[34.594929] (-) TimerEvent: {}
+[34.695601] (-) TimerEvent: {}
+[34.796269] (-) TimerEvent: {}
+[34.896947] (-) TimerEvent: {}
+[34.997671] (-) TimerEvent: {}
+[35.098394] (-) TimerEvent: {}
+[35.199086] (-) TimerEvent: {}
+[35.299742] (-) TimerEvent: {}
+[35.400437] (-) TimerEvent: {}
+[35.501106] (-) TimerEvent: {}
+[35.601820] (-) TimerEvent: {}
+[35.702475] (-) TimerEvent: {}
+[35.803141] (-) TimerEvent: {}
+[35.903858] (-) TimerEvent: {}
+[36.004665] (-) TimerEvent: {}
+[36.105317] (-) TimerEvent: {}
+[36.206032] (-) TimerEvent: {}
+[36.306761] (-) TimerEvent: {}
+[36.407415] (-) TimerEvent: {}
+[36.508051] (-) TimerEvent: {}
+[36.608707] (-) TimerEvent: {}
+[36.709385] (-) TimerEvent: {}
+[36.810075] (-) TimerEvent: {}
+[36.910737] (-) TimerEvent: {}
+[37.011401] (-) TimerEvent: {}
+[37.112071] (-) TimerEvent: {}
+[37.212717] (-) TimerEvent: {}
+[37.313483] (-) TimerEvent: {}
+[37.414197] (-) TimerEvent: {}
+[37.514835] (-) TimerEvent: {}
+[37.615482] (-) TimerEvent: {}
+[37.716151] (-) TimerEvent: {}
+[37.816870] (-) TimerEvent: {}
+[37.917538] (-) TimerEvent: {}
+[38.018192] (-) TimerEvent: {}
+[38.118946] (-) TimerEvent: {}
+[38.219597] (-) TimerEvent: {}
+[38.320259] (-) TimerEvent: {}
+[38.420928] (-) TimerEvent: {}
+[38.521634] (-) TimerEvent: {}
+[38.622355] (-) TimerEvent: {}
+[38.723015] (-) TimerEvent: {}
+[38.823711] (-) TimerEvent: {}
+[38.924391] (-) TimerEvent: {}
+[39.025063] (-) TimerEvent: {}
+[39.125746] (-) TimerEvent: {}
+[39.226455] (-) TimerEvent: {}
+[39.327168] (-) TimerEvent: {}
+[39.427818] (-) TimerEvent: {}
+[39.528475] (-) TimerEvent: {}
+[39.629120] (-) TimerEvent: {}
+[39.729827] (-) TimerEvent: {}
+[39.830476] (-) TimerEvent: {}
+[39.931133] (-) TimerEvent: {}
+[40.031805] (-) TimerEvent: {}
+[40.132501] (-) TimerEvent: {}
+[40.233182] (-) TimerEvent: {}
+[40.333845] (-) TimerEvent: {}
+[40.434517] (-) TimerEvent: {}
+[40.535206] (-) TimerEvent: {}
+[40.635925] (-) TimerEvent: {}
+[40.736697] (-) TimerEvent: {}
+[40.837388] (-) TimerEvent: {}
+[40.938125] (-) TimerEvent: {}
+[41.038850] (-) TimerEvent: {}
+[41.139503] (-) TimerEvent: {}
+[41.240193] (-) TimerEvent: {}
+[41.340928] (-) TimerEvent: {}
+[41.441591] (-) TimerEvent: {}
+[41.542314] (-) TimerEvent: {}
+[41.643036] (-) TimerEvent: {}
+[41.743714] (-) TimerEvent: {}
+[41.844392] (-) TimerEvent: {}
+[41.945113] (-) TimerEvent: {}
+[42.045847] (-) TimerEvent: {}
+[42.146531] (-) TimerEvent: {}
+[42.247242] (-) TimerEvent: {}
+[42.347948] (-) TimerEvent: {}
+[42.448675] (-) TimerEvent: {}
+[42.549358] (-) TimerEvent: {}
+[42.650017] (-) TimerEvent: {}
+[42.750667] (-) TimerEvent: {}
+[42.851394] (-) TimerEvent: {}
+[42.952083] (-) TimerEvent: {}
+[43.052754] (-) TimerEvent: {}
+[43.153421] (-) TimerEvent: {}
+[43.254128] (-) TimerEvent: {}
+[43.354847] (-) TimerEvent: {}
+[43.455508] (-) TimerEvent: {}
+[43.556198] (-) TimerEvent: {}
+[43.656918] (-) TimerEvent: {}
+[43.757601] (-) TimerEvent: {}
+[43.858293] (-) TimerEvent: {}
+[43.958982] (-) TimerEvent: {}
+[44.059640] (-) TimerEvent: {}
+[44.160320] (-) TimerEvent: {}
+[44.260974] (-) TimerEvent: {}
+[44.361657] (-) TimerEvent: {}
+[44.462340] (-) TimerEvent: {}
+[44.563040] (-) TimerEvent: {}
+[44.663733] (-) TimerEvent: {}
+[44.764379] (-) TimerEvent: {}
+[44.865049] (-) TimerEvent: {}
+[44.965765] (-) TimerEvent: {}
+[45.066468] (-) TimerEvent: {}
+[45.167132] (-) TimerEvent: {}
+[45.267840] (-) TimerEvent: {}
+[45.368531] (-) TimerEvent: {}
+[45.469254] (-) TimerEvent: {}
+[45.569960] (-) TimerEvent: {}
+[45.670633] (-) TimerEvent: {}
+[45.771266] (-) TimerEvent: {}
+[45.871929] (-) TimerEvent: {}
+[45.972578] (-) TimerEvent: {}
+[46.073257] (-) TimerEvent: {}
+[46.173960] (-) TimerEvent: {}
+[46.274634] (-) TimerEvent: {}
+[46.375308] (-) TimerEvent: {}
+[46.475988] (-) TimerEvent: {}
+[46.576686] (-) TimerEvent: {}
+[46.677348] (-) TimerEvent: {}
+[46.778039] (-) TimerEvent: {}
+[46.878725] (-) TimerEvent: {}
+[46.979427] (-) TimerEvent: {}
+[47.080109] (-) TimerEvent: {}
+[47.180782] (-) TimerEvent: {}
+[47.281443] (-) TimerEvent: {}
+[47.382142] (-) TimerEvent: {}
+[47.482814] (-) TimerEvent: {}
+[47.583479] (-) TimerEvent: {}
+[47.684154] (-) TimerEvent: {}
+[47.784822] (-) TimerEvent: {}
+[47.885492] (-) TimerEvent: {}
+[47.986192] (-) TimerEvent: {}
+[48.086854] (-) TimerEvent: {}
+[48.187509] (-) TimerEvent: {}
+[48.288168] (-) TimerEvent: {}
+[48.388848] (-) TimerEvent: {}
+[48.489519] (-) TimerEvent: {}
+[48.590190] (-) TimerEvent: {}
+[48.690868] (-) TimerEvent: {}
+[48.791536] (-) TimerEvent: {}
+[48.892215] (-) TimerEvent: {}
+[48.992912] (-) TimerEvent: {}
+[49.093602] (-) TimerEvent: {}
+[49.194273] (-) TimerEvent: {}
+[49.294936] (-) TimerEvent: {}
+[49.395605] (-) TimerEvent: {}
+[49.496259] (-) TimerEvent: {}
+[49.596913] (-) TimerEvent: {}
+[49.652117] (rslidar_sdk) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable rslidar_sdk_node\x1b[0m\n'}
+[49.697093] (-) TimerEvent: {}
+[49.797802] (-) TimerEvent: {}
+[49.898484] (-) TimerEvent: {}
+[49.965953] (rslidar_sdk) StdoutLine: {'line': b'[100%] Built target rslidar_sdk_node\n'}
+[49.989557] (rslidar_sdk) CommandEnded: {'returncode': 0}
+[49.998606] (-) TimerEvent: {}
+[50.040802] (rslidar_sdk) JobProgress: {'identifier': 'rslidar_sdk', 'progress': 'install'}
+[50.041899] (rslidar_sdk) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/unitree/ayapov_ws/build/rslidar_sdk'], 'cwd': '/home/unitree/ayapov_ws/build/rslidar_sdk', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3130'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2961'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0e1ab2e3f2c0758fba9f13426964e9cf'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:68538'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3214,unix/ubuntu:/tmp/.ICE-unix/3214'), ('INVOCATION_ID', '20ac539dde59493e985ab5b813bea0d0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/331defb6_9d26_4aab_a03b_a7c152752598'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.115'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/rslidar_sdk'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0e1ab2e3f2c0758fba9f13426964e9cf'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[50.066690] (rslidar_sdk) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[50.067201] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/lib/rslidar_sdk/rslidar_sdk_node\n'}
+[50.069343] (rslidar_sdk) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_sdk/lib/rslidar_sdk/rslidar_sdk_node" to ""\n'}
+[50.069563] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/launch\n'}
+[50.069763] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/launch/start.py\n'}
+[50.069998] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/launch/humble_start.py\n'}
+[50.070165] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/launch/start.launch\n'}
+[50.070329] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/launch/elequent_start.py\n'}
+[50.070858] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/rviz\n'}
+[50.071052] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/rviz/rviz2.rviz\n'}
+[50.071215] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/rviz/rviz.rviz\n'}
+[50.071356] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/ament_index/resource_index/package_run_dependencies/rslidar_sdk\n'}
+[50.071529] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/ament_index/resource_index/parent_prefix_path/rslidar_sdk\n'}
+[50.071914] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/environment/ament_prefix_path.sh\n'}
+[50.072163] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/environment/ament_prefix_path.dsv\n'}
+[50.072398] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/environment/path.sh\n'}
+[50.072659] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/environment/path.dsv\n'}
+[50.072910] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/local_setup.bash\n'}
+[50.073205] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/local_setup.sh\n'}
+[50.073464] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/local_setup.zsh\n'}
+[50.073740] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/local_setup.dsv\n'}
+[50.074234] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/package.dsv\n'}
+[50.074563] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/ament_index/resource_index/packages/rslidar_sdk\n'}
+[50.074864] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/cmake/rslidar_sdkConfig.cmake\n'}
+[50.075053] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/cmake/rslidar_sdkConfig-version.cmake\n'}
+[50.075282] (rslidar_sdk) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/package.xml\n'}
+[50.079393] (rslidar_sdk) CommandEnded: {'returncode': 0}
+[50.098833] (-) TimerEvent: {}
+[50.199734] (-) TimerEvent: {}
+[50.300659] (-) TimerEvent: {}
+[50.401558] (-) TimerEvent: {}
+[50.502672] (-) TimerEvent: {}
+[50.603511] (-) TimerEvent: {}
+[50.652192] (rslidar_sdk) JobEnded: {'identifier': 'rslidar_sdk', 'rc': 0}
+[50.653762] (-) EventReactorShutdown: {}

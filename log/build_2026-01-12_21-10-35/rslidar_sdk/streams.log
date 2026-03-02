@@ -1,0 +1,89 @@
+[0.363s] Invoking command in '/home/unitree/ayapov_ws/build/rslidar_sdk': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/rslidar_sdk -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/rslidar_sdk
+[0.461s] -- The C compiler identification is GNU 9.4.0
+[0.552s] -- The CXX compiler identification is GNU 9.4.0
+[0.559s] -- Check for working C compiler: /usr/bin/cc
+[0.690s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.691s] -- Detecting C compiler ABI info
+[0.828s] -- Detecting C compiler ABI info - done
+[0.855s] -- Detecting C compile features
+[0.855s] -- Detecting C compile features - done
+[0.860s] -- Check for working CXX compiler: /usr/bin/c++
+[1.005s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.008s] -- Detecting CXX compiler ABI info
+[1.157s] -- Detecting CXX compiler ABI info - done
+[1.189s] -- Detecting CXX compile features
+[1.190s] -- Detecting CXX compile features - done
+[1.192s] =============================================================
+[1.192s] -- POINT_TYPE is XYZI
+[1.192s] =============================================================
+[1.213s] =============================================================
+[1.214s] -- ROS Not Found. ROS Support is turned Off.
+[1.214s] =============================================================
+[1.257s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.257s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.711s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.723s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.876s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[1.929s] -- Found FastRTPS: /opt/ros/foxy/include  
+[2.068s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.164s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[2.167s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[2.168s] -- Looking for pthread.h
+[2.303s] -- Looking for pthread.h - found
+[2.304s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.440s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[2.441s] -- Looking for pthread_create in pthreads
+[2.559s] -- Looking for pthread_create in pthreads - not found
+[2.559s] -- Looking for pthread_create in pthread
+[2.697s] -- Looking for pthread_create in pthread - found
+[2.700s] -- Found Threads: TRUE  
+[2.958s] =============================================================
+[2.959s] -- ROS2 Found. ROS2 Support is turned On.
+[2.959s] =============================================================
+[2.961s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[3.149s] -- Found rslidar_msg: 0.0.0 (/home/unitree/ayapov_ws/install/rslidar_msg/share/rslidar_msg/cmake)
+[3.209s] =============================================================
+[3.209s] -- CMake run for UNIX GNU Compiler
+[3.209s] =============================================================
+[3.210s] =============================================================
+[3.210s] -- rs_driver Version : v1.5.18
+[3.210s] =============================================================
+[3.328s] -- Configuring done
+[3.345s] -- Generating done
+[3.348s] -- Build files have been written to: /home/unitree/ayapov_ws/build/rslidar_sdk
+[3.365s] Invoked command in '/home/unitree/ayapov_ws/build/rslidar_sdk' returned '0': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/rslidar_sdk -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/rslidar_sdk
+[3.371s] Invoking command in '/home/unitree/ayapov_ws/build/rslidar_sdk': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/rslidar_sdk -- -j4 -l4
+[3.456s] [35m[1mScanning dependencies of target rslidar_sdk_node[0m
+[3.537s] [ 66%] [32mBuilding CXX object CMakeFiles/rslidar_sdk_node.dir/node/rslidar_sdk_node.cpp.o[0m
+[3.537s] [ 66%] [32mBuilding CXX object CMakeFiles/rslidar_sdk_node.dir/src/manager/node_manager.cpp.o[0m
+[39.079s] [100%] [32m[1mLinking CXX executable rslidar_sdk_node[0m
+[39.393s] [100%] Built target rslidar_sdk_node
+[39.417s] Invoked command in '/home/unitree/ayapov_ws/build/rslidar_sdk' returned '0': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/rslidar_sdk -- -j4 -l4
+[39.474s] Invoking command in '/home/unitree/ayapov_ws/build/rslidar_sdk': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/rslidar_sdk
+[39.494s] -- Install configuration: "Release"
+[39.494s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/lib/rslidar_sdk/rslidar_sdk_node
+[39.496s] -- Set runtime path of "/home/unitree/ayapov_ws/install/rslidar_sdk/lib/rslidar_sdk/rslidar_sdk_node" to ""
+[39.496s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/launch
+[39.496s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/launch/start.py
+[39.497s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/launch/humble_start.py
+[39.497s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/launch/start.launch
+[39.497s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/launch/elequent_start.py
+[39.498s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/rviz
+[39.498s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/rviz/rviz2.rviz
+[39.498s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/rviz/rviz.rviz
+[39.498s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/ament_index/resource_index/package_run_dependencies/rslidar_sdk
+[39.498s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/ament_index/resource_index/parent_prefix_path/rslidar_sdk
+[39.499s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/environment/ament_prefix_path.sh
+[39.499s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/environment/ament_prefix_path.dsv
+[39.499s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/environment/path.sh
+[39.499s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/environment/path.dsv
+[39.500s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/local_setup.bash
+[39.500s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/local_setup.sh
+[39.500s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/local_setup.zsh
+[39.500s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/local_setup.dsv
+[39.501s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/package.dsv
+[39.501s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/ament_index/resource_index/packages/rslidar_sdk
+[39.501s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/cmake/rslidar_sdkConfig.cmake
+[39.502s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/cmake/rslidar_sdkConfig-version.cmake
+[39.502s] -- Installing: /home/unitree/ayapov_ws/install/rslidar_sdk/share/rslidar_sdk/package.xml
+[39.507s] Invoked command in '/home/unitree/ayapov_ws/build/rslidar_sdk' returned '0': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/rslidar_sdk

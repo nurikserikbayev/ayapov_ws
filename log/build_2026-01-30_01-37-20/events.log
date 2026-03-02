@@ -1,0 +1,198 @@
+[0.000000] (-) TimerEvent: {}
+[0.000648] (-) JobUnselected: {'identifier': 'coco_detector'}
+[0.000849] (-) JobUnselected: {'identifier': 'costmap_queue'}
+[0.001222] (-) JobUnselected: {'identifier': 'dwb_core'}
+[0.001507] (-) JobUnselected: {'identifier': 'dwb_critics'}
+[0.001654] (-) JobUnselected: {'identifier': 'dwb_msgs'}
+[0.001694] (-) JobUnselected: {'identifier': 'dwb_plugins'}
+[0.001727] (-) JobUnselected: {'identifier': 'go2_interfaces'}
+[0.001757] (-) JobUnselected: {'identifier': 'go2_navigation'}
+[0.001787] (-) JobUnselected: {'identifier': 'go2_robot_sdk'}
+[0.001816] (-) JobUnselected: {'identifier': 'librealsense2'}
+[0.001845] (-) JobUnselected: {'identifier': 'lidar_processor'}
+[0.001874] (-) JobUnselected: {'identifier': 'lidar_processor_cpp'}
+[0.001903] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.001932] (-) JobUnselected: {'identifier': 'nav2_behavior_tree'}
+[0.001961] (-) JobUnselected: {'identifier': 'nav2_bringup'}
+[0.001991] (-) JobUnselected: {'identifier': 'nav2_bt_navigator'}
+[0.002020] (-) JobUnselected: {'identifier': 'nav2_common'}
+[0.002049] (-) JobUnselected: {'identifier': 'nav2_controller'}
+[0.002079] (-) JobUnselected: {'identifier': 'nav2_core'}
+[0.002110] (-) JobUnselected: {'identifier': 'nav2_costmap_2d'}
+[0.002140] (-) JobUnselected: {'identifier': 'nav2_dwb_controller'}
+[0.002170] (-) JobUnselected: {'identifier': 'nav2_gazebo_spawner'}
+[0.002232] (-) JobUnselected: {'identifier': 'nav2_lifecycle_manager'}
+[0.002268] (-) JobUnselected: {'identifier': 'nav2_map_server'}
+[0.002298] (-) JobUnselected: {'identifier': 'nav2_msgs'}
+[0.002328] (-) JobUnselected: {'identifier': 'nav2_navfn_planner'}
+[0.002372] (-) JobUnselected: {'identifier': 'nav2_planner'}
+[0.002402] (-) JobUnselected: {'identifier': 'nav2_recoveries'}
+[0.002431] (-) JobUnselected: {'identifier': 'nav2_regulated_pure_pursuit_controller'}
+[0.002467] (-) JobUnselected: {'identifier': 'nav2_rviz_plugins'}
+[0.002521] (-) JobUnselected: {'identifier': 'nav2_straightline_planner'}
+[0.002562] (-) JobUnselected: {'identifier': 'nav2_system_tests'}
+[0.002601] (-) JobUnselected: {'identifier': 'nav2_util'}
+[0.002639] (-) JobUnselected: {'identifier': 'nav2_voxel_grid'}
+[0.002676] (-) JobUnselected: {'identifier': 'nav2_waypoint_follower'}
+[0.002714] (-) JobUnselected: {'identifier': 'nav_2d_msgs'}
+[0.002748] (-) JobUnselected: {'identifier': 'nav_2d_utils'}
+[0.002783] (-) JobUnselected: {'identifier': 'navigation2'}
+[0.002817] (-) JobUnselected: {'identifier': 'pointcloud_to_laserscan'}
+[0.002855] (-) JobUnselected: {'identifier': 'rf2o_laser_odometry'}
+[0.002890] (-) JobUnselected: {'identifier': 'rslidar_msg'}
+[0.002927] (-) JobUnselected: {'identifier': 'rslidar_sdk'}
+[0.002963] (-) JobUnselected: {'identifier': 'scout_base'}
+[0.003002] (-) JobUnselected: {'identifier': 'scout_bringup'}
+[0.003038] (-) JobUnselected: {'identifier': 'scout_description'}
+[0.003073] (-) JobUnselected: {'identifier': 'scout_msgs'}
+[0.003109] (-) JobUnselected: {'identifier': 'slam_toolbox'}
+[0.003145] (-) JobUnselected: {'identifier': 'smac_planner'}
+[0.003180] (-) JobUnselected: {'identifier': 'speech_processor'}
+[0.003215] (-) JobUnselected: {'identifier': 'unitree_api'}
+[0.003269] (-) JobUnselected: {'identifier': 'unitree_go'}
+[0.003308] (-) JobUnselected: {'identifier': 'unitree_hg'}
+[0.003352] (unitree_ros2_example) JobQueued: {'identifier': 'unitree_ros2_example', 'dependencies': OrderedDict([('unitree_api', '/home/unitree/ayapov_ws/install/unitree_api'), ('unitree_go', '/home/unitree/ayapov_ws/install/unitree_go'), ('unitree_hg', '/home/unitree/ayapov_ws/install/unitree_hg')])}
+[0.003415] (unitree_ros2_example) JobStarted: {'identifier': 'unitree_ros2_example'}
+[0.099434] (-) TimerEvent: {}
+[0.200325] (-) TimerEvent: {}
+[0.301334] (-) TimerEvent: {}
+[0.402986] (-) TimerEvent: {}
+[0.406011] (unitree_ros2_example) JobProgress: {'identifier': 'unitree_ros2_example', 'progress': 'cmake'}
+[0.407446] (unitree_ros2_example) JobProgress: {'identifier': 'unitree_ros2_example', 'progress': 'build'}
+[0.408675] (unitree_ros2_example) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/unitree/ayapov_ws/build/unitree_ros2_example', '--', '-j4', '-l4'], 'cwd': '/home/unitree/ayapov_ws/build/unitree_ros2_example', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3334'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/unitree_hg/lib:/home/unitree/ayapov_ws/install/unitree_go/lib:/home/unitree/ayapov_ws/install/unitree_api/lib:/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/home/unitree/ayapov_ws/install/go2_interfaces/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '3006'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:71037'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/unitree/ayapov_ws/install/unitree_ros2_example/bin:/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/home/unitree/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3369,unix/ubuntu:/tmp/.ICE-unix/3369'), ('INVOCATION_ID', 'ab832cf5ff6445c793fc7a3dad41d559'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8282cbcb_9665_4a84_a193_2a9f6e85749b'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/unitree_ros2_example:/home/unitree/ayapov_ws/install/unitree_hg:/home/unitree/ayapov_ws/install/unitree_go:/home/unitree/ayapov_ws/install/unitree_api:/home/unitree/ayapov_ws/install/go2_robot_sdk:/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rf2o_laser_odometry:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/navigation2:/home/unitree/ayapov_ws/install/go2_interfaces:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/unitree_ros2_example'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/unitree_go/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages:/home/unitree/ayapov_ws/build/go2_robot_sdk:/home/unitree/ayapov_ws/install/go2_robot_sdk/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/unitree_hg:/home/unitree/ayapov_ws/install/unitree_go:/home/unitree/ayapov_ws/install/unitree_api:/home/unitree/ayapov_ws/install/unitree_ros2_example:/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rf2o_laser_odometry:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/navigation2:/home/unitree/ayapov_ws/install/go2_interfaces:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy')]), 'shell': False}
+[0.476499] (unitree_ros2_example) StdoutLine: {'line': b'-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)\n'}
+[0.503125] (-) TimerEvent: {}
+[0.532324] (unitree_ros2_example) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[0.603276] (-) TimerEvent: {}
+[0.703873] (-) TimerEvent: {}
+[0.804433] (-) TimerEvent: {}
+[0.897355] (unitree_ros2_example) StdoutLine: {'line': b'-- Found unitree_go: 0.0.0 (/home/unitree/ayapov_ws/install/unitree_go/share/unitree_go/cmake)\n'}
+[0.904538] (-) TimerEvent: {}
+[0.937891] (unitree_ros2_example) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.943227] (unitree_ros2_example) StdoutLine: {'line': b'-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)\n'}
+[1.004705] (-) TimerEvent: {}
+[1.105313] (-) TimerEvent: {}
+[1.168573] (unitree_ros2_example) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.205462] (-) TimerEvent: {}
+[1.306092] (-) TimerEvent: {}
+[1.406762] (-) TimerEvent: {}
+[1.411170] (unitree_ros2_example) StdoutLine: {'line': b'-- Found unitree_hg: 0.0.0 (/home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake)\n'}
+[1.503903] (unitree_ros2_example) StdoutLine: {'line': b'-- Found unitree_api: 0.0.0 (/home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake)\n'}
+[1.506816] (-) TimerEvent: {}
+[1.596499] (unitree_ros2_example) StdoutLine: {'line': b'-- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)\n'}
+[1.606938] (-) TimerEvent: {}
+[1.655778] (unitree_ros2_example) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)\n'}
+[1.659027] (unitree_ros2_example) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[1.707091] (-) TimerEvent: {}
+[1.807666] (-) TimerEvent: {}
+[1.875549] (unitree_ros2_example) StdoutLine: {'line': b'-- Found rosbag2_cpp: 0.3.11 (/opt/ros/foxy/share/rosbag2_cpp/cmake)\n'}
+[1.907828] (-) TimerEvent: {}
+[1.928436] (unitree_ros2_example) StdoutLine: {'line': b"-- Setting yaml-cpp_DIR to: '/opt/ros/foxy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/lib/cmake/yaml-cpp'\n"}
+[2.007983] (-) TimerEvent: {}
+[2.031557] (unitree_ros2_example) StdoutLine: {'line': b'-- Found yaml-cpp version 0.6.2\n'}
+[2.036963] (unitree_ros2_example) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)\n'}
+[2.108132] (-) TimerEvent: {}
+[2.168762] (unitree_ros2_example) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[2.177610] (unitree_ros2_example) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.183056] (unitree_ros2_example) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/unitree/ayapov_ws/src/unitree_ros2/example/src/include;/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common;/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/nlohmann\n'}
+[2.183269] (unitree_ros2_example) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.191561] (unitree_ros2_example) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[2.191798] (unitree_ros2_example) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[2.195232] (unitree_ros2_example) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.204915] (unitree_ros2_example) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.205176] (unitree_ros2_example) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.206474] (unitree_ros2_example) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.208182] (-) TimerEvent: {}
+[2.212833] (unitree_ros2_example) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.308379] (-) TimerEvent: {}
+[2.409022] (-) TimerEvent: {}
+[2.463742] (unitree_ros2_example) StdoutLine: {'line': b'-- Generating done\n'}
+[2.471394] (unitree_ros2_example) StdoutLine: {'line': b'-- Build files have been written to: /home/unitree/ayapov_ws/build/unitree_ros2_example\n'}
+[2.509192] (-) TimerEvent: {}
+[2.583717] (unitree_ros2_example) StdoutLine: {'line': b'[  6%] Built target read_low_state_hg\n'}
+[2.584306] (unitree_ros2_example) StdoutLine: {'line': b'[  6%] Built target read_wireless_controller\n'}
+[2.586707] (unitree_ros2_example) StdoutLine: {'line': b'[ 14%] Built target go2_robot_state_client\n'}
+[2.587199] (unitree_ros2_example) StdoutLine: {'line': b'[ 16%] Built target low_level_ctrl_hg\n'}
+[2.609381] (-) TimerEvent: {}
+[2.653325] (unitree_ros2_example) StdoutLine: {'line': b'[ 22%] Built target read_low_state\n'}
+[2.653920] (unitree_ros2_example) StdoutLine: {'line': b'[ 22%] Built target read_motion_state\n'}
+[2.657298] (unitree_ros2_example) StdoutLine: {'line': b'[ 32%] Built target low_level_ctrl\n'}
+[2.657813] (unitree_ros2_example) StdoutLine: {'line': b'[ 32%] Built target b2w_sport_client\n'}
+[2.709557] (-) TimerEvent: {}
+[2.726280] (unitree_ros2_example) StdoutLine: {'line': b'[ 37%] \x1b[32m\x1b[1mLinking CXX executable go2_velocity_control\x1b[0m\n'}
+[2.726891] (unitree_ros2_example) StdoutLine: {'line': b'[ 39%] Built target go2_sport_client\n'}
+[2.731433] (unitree_ros2_example) StdoutLine: {'line': b'[ 49%] Built target b2_stand_example\n'}
+[2.731861] (unitree_ros2_example) StdoutLine: {'line': b'[ 49%] Built target go2_stand_example\n'}
+[2.801322] (unitree_ros2_example) StdoutLine: {'line': b'[ 59%] Built target g1_low_level_example\n'}
+[2.802016] (unitree_ros2_example) StdoutLine: {'line': b'[ 59%] Built target g1_arm_sdk_dds_example\n'}
+[2.809728] (-) TimerEvent: {}
+[2.823942] (unitree_ros2_example) StdoutLine: {'line': b'[ 63%] Built target g1_ankle_swing_example\n'}
+[2.886873] (unitree_ros2_example) StdoutLine: {'line': b'[ 68%] Built target g1_loco_client_example\n'}
+[2.889165] (unitree_ros2_example) StdoutLine: {'line': b'[ 73%] Built target g1_dex3_example\n'}
+[2.909944] (-) TimerEvent: {}
+[2.933339] (unitree_ros2_example) StdoutLine: {'line': b'[ 77%] Built target g1_audio_client_example\n'}
+[2.972863] (unitree_ros2_example) StdoutLine: {'line': b'[ 86%] Built target b2w_stand_example\n'}
+[2.973564] (unitree_ros2_example) StdoutLine: {'line': b'[ 86%] Built target g1_dual_arm_example\n'}
+[3.010149] (-) TimerEvent: {}
+[3.027737] (unitree_ros2_example) StdoutLine: {'line': b'[ 91%] Built target g1_arm_action_example\n'}
+[3.062843] (unitree_ros2_example) StdoutLine: {'line': b'[ 96%] Built target b2_sport_client\n'}
+[3.110340] (-) TimerEvent: {}
+[3.211093] (-) TimerEvent: {}
+[3.311797] (-) TimerEvent: {}
+[3.412497] (-) TimerEvent: {}
+[3.513227] (-) TimerEvent: {}
+[3.557742] (unitree_ros2_example) StdoutLine: {'line': b'[100%] Built target go2_velocity_control\n'}
+[3.584812] (unitree_ros2_example) CommandEnded: {'returncode': 0}
+[3.613457] (-) TimerEvent: {}
+[3.714218] (-) TimerEvent: {}
+[3.762642] (unitree_ros2_example) JobProgress: {'identifier': 'unitree_ros2_example', 'progress': 'install'}
+[3.789439] (unitree_ros2_example) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/unitree/ayapov_ws/build/unitree_ros2_example'], 'cwd': '/home/unitree/ayapov_ws/build/unitree_ros2_example', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3334'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/unitree_hg/lib:/home/unitree/ayapov_ws/install/unitree_go/lib:/home/unitree/ayapov_ws/install/unitree_api/lib:/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/home/unitree/ayapov_ws/install/go2_interfaces/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '3006'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:71037'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/unitree/ayapov_ws/install/unitree_ros2_example/bin:/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/home/unitree/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3369,unix/ubuntu:/tmp/.ICE-unix/3369'), ('INVOCATION_ID', 'ab832cf5ff6445c793fc7a3dad41d559'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8282cbcb_9665_4a84_a193_2a9f6e85749b'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/unitree_ros2_example:/home/unitree/ayapov_ws/install/unitree_hg:/home/unitree/ayapov_ws/install/unitree_go:/home/unitree/ayapov_ws/install/unitree_api:/home/unitree/ayapov_ws/install/go2_robot_sdk:/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rf2o_laser_odometry:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/navigation2:/home/unitree/ayapov_ws/install/go2_interfaces:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/unitree_ros2_example'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/unitree_go/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages:/home/unitree/ayapov_ws/build/go2_robot_sdk:/home/unitree/ayapov_ws/install/go2_robot_sdk/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/unitree_hg:/home/unitree/ayapov_ws/install/unitree_go:/home/unitree/ayapov_ws/install/unitree_api:/home/unitree/ayapov_ws/install/unitree_ros2_example:/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rf2o_laser_odometry:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/navigation2:/home/unitree/ayapov_ws/install/go2_interfaces:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy')]), 'shell': False}
+[3.814394] (-) TimerEvent: {}
+[3.817751] (unitree_ros2_example) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.818255] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/low_level_ctrl\n'}
+[3.818688] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/low_level_ctrl_hg\n'}
+[3.819242] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_low_level_example\n'}
+[3.819730] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_low_state\n'}
+[3.820229] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_low_state_hg\n'}
+[3.820743] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_motion_state\n'}
+[3.821257] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_wireless_controller\n'}
+[3.821770] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_sport_client\n'}
+[3.822115] (unitree_ros2_example) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_velocity_control\n'}
+[3.828688] (unitree_ros2_example) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_velocity_control" to ""\n'}
+[3.828957] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_stand_example\n'}
+[3.829476] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_robot_state_client\n'}
+[3.830014] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_arm_sdk_dds_example\n'}
+[3.830581] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_arm_action_example\n'}
+[3.831083] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_dex3_example\n'}
+[3.831586] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_loco_client_example\n'}
+[3.832094] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_ankle_swing_example\n'}
+[3.832610] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_dual_arm_example\n'}
+[3.833141] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_audio_client_example\n'}
+[3.833483] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/ament_index/resource_index/package_run_dependencies/unitree_ros2_example\n'}
+[3.833668] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/ament_index/resource_index/parent_prefix_path/unitree_ros2_example\n'}
+[3.833835] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/ament_prefix_path.sh\n'}
+[3.833985] (unitree_ros2_example) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/ament_prefix_path.dsv\n'}
+[3.834325] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/path.sh\n'}
+[3.834555] (unitree_ros2_example) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/path.dsv\n'}
+[3.834764] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.bash\n'}
+[3.834973] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.sh\n'}
+[3.835136] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.zsh\n'}
+[3.835252] (unitree_ros2_example) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.dsv\n'}
+[3.835406] (unitree_ros2_example) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/package.dsv\n'}
+[3.835675] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/ament_index/resource_index/packages/unitree_ros2_example\n'}
+[3.835910] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/cmake/unitree_ros2_exampleConfig.cmake\n'}
+[3.836076] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/cmake/unitree_ros2_exampleConfig-version.cmake\n'}
+[3.836200] (unitree_ros2_example) StdoutLine: {'line': b'-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/package.xml\n'}
+[3.840046] (unitree_ros2_example) CommandEnded: {'returncode': 0}
+[3.942108] (-) TimerEvent: {}
+[4.043382] (-) TimerEvent: {}
+[4.144060] (-) TimerEvent: {}
+[4.245207] (-) TimerEvent: {}
+[4.345996] (-) TimerEvent: {}
+[4.446778] (-) TimerEvent: {}
+[4.547518] (-) TimerEvent: {}
+[4.648261] (-) TimerEvent: {}
+[4.749334] (-) TimerEvent: {}
+[4.851047] (-) TimerEvent: {}
+[4.934334] (unitree_ros2_example) JobEnded: {'identifier': 'unitree_ros2_example', 'rc': 0}
+[4.936055] (-) EventReactorShutdown: {}

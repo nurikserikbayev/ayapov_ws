@@ -1,0 +1,62 @@
+running develop
+running egg_info
+creating go2_robot_sdk.egg-info
+writing go2_robot_sdk.egg-info/PKG-INFO
+writing dependency_links to go2_robot_sdk.egg-info/dependency_links.txt
+writing entry points to go2_robot_sdk.egg-info/entry_points.txt
+writing requirements to go2_robot_sdk.egg-info/requires.txt
+writing top-level names to go2_robot_sdk.egg-info/top_level.txt
+writing manifest file 'go2_robot_sdk.egg-info/SOURCES.txt'
+reading manifest file 'go2_robot_sdk.egg-info/SOURCES.txt'
+writing manifest file 'go2_robot_sdk.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/unitree/ayapov_ws/install/go2_robot_sdk/lib/python3.8/site-packages/site.py
+Creating /home/unitree/ayapov_ws/install/go2_robot_sdk/lib/python3.8/site-packages/go2-robot-sdk.egg-link (link to .)
+Installing go2_driver_node script to /home/unitree/ayapov_ws/install/go2_robot_sdk/lib/go2_robot_sdk
+
+Installed /home/unitree/ayapov_ws/build/go2_robot_sdk
+running install_data
+creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/ament_index
+creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/ament_index/resource_index
+creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/ament_index/resource_index/packages
+copying resource/go2_robot_sdk -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/ament_index/resource_index/packages
+copying package.xml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk
+creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/launch
+copying launch/navigation.launch.py -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/launch
+copying launch/mapping.launch.py -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/launch
+copying launch/robot.launch.py -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/launch
+copying launch/webrtc_web.launch.py -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/launch
+copying launch/robot_cpp.launch.py -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/launch
+creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/urdf
+copying urdf/go2.urdf -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/urdf
+copying urdf/multi_go2.urdf -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/urdf
+copying urdf/go2_with_realsense.urdf -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/urdf
+copying urdf/go2_on_steroids.urdf -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/urdf
+creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+copying dae/calf.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+copying dae/hip.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+copying dae/thigh_mirror.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+copying dae/foot.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+copying dae/calf_mirror.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+copying dae/thigh.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+copying dae/base.dae -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/dae
+creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/meshes
+copying meshes/right_d_camera.STL -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/meshes
+copying meshes/lidar_link.STL -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/meshes
+copying meshes/left_d_camera.STL -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/meshes
+copying meshes/front_d_camera.STL -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/meshes
+copying meshes/base.STL -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/meshes
+creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+copying config/nav2_params.yaml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+copying config/single_robot_conf.rviz -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+copying config/multi_robot_conf.rviz -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+copying config/mapper_params_online_async.yaml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+copying config/cyclonedds_config.rviz -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+copying config/joystick.yaml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+copying config/twist_mux.yaml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/config
+creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/calibration
+copying calibration/front_camera_720.yaml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/calibration
+copying calibration/front_camera_1080.yaml -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/calibration
+creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/external_lib
+copying external_lib/libvoxel.wasm -> /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/external_lib
+creating /home/unitree/ayapov_ws/install/go2_robot_sdk/share/go2_robot_sdk/external_lib/aioice

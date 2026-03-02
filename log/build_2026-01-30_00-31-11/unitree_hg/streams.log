@@ -1,0 +1,512 @@
+[0.410s] Invoking command in '/home/unitree/ayapov_ws/build/unitree_hg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/unitree_ros2/cyclonedds_ws/src/unitree/unitree_hg -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/unitree_hg
+[0.526s] -- The C compiler identification is GNU 9.4.0
+[0.638s] -- The CXX compiler identification is GNU 9.4.0
+[0.642s] -- Check for working C compiler: /usr/bin/cc
+[0.819s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.820s] -- Detecting C compiler ABI info
+[0.965s] -- Detecting C compiler ABI info - done
+[0.984s] -- Detecting C compile features
+[0.984s] -- Detecting C compile features - done
+[0.989s] -- Check for working CXX compiler: /usr/bin/c++
+[1.149s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.150s] -- Detecting CXX compiler ABI info
+[1.310s] -- Detecting CXX compiler ABI info - done
+[1.328s] -- Detecting CXX compile features
+[1.329s] -- Detecting CXX compile features - done
+[1.336s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.401s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.402s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.844s] -- Found geometry_msgs: 2.0.5 (/opt/ros/foxy/share/geometry_msgs/cmake)
+[1.914s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.929s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[2.113s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[2.178s] -- Found FastRTPS: /opt/ros/foxy/include  
+[2.340s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.489s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[2.515s] -- Found rosidl_generator_dds_idl: 0.7.1 (/opt/ros/foxy/share/rosidl_generator_dds_idl/cmake)
+[2.586s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[3.036s] -- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+[3.680s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.870s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.939s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+[3.942s] -- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+[4.015s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+[4.015s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[4.015s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+[4.015s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so
+[4.075s] -- Found PythonExtra: .so  
+[4.299s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[4.349s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.353s] -- Added test 'lint_cmake' to check CMake code style
+[4.355s] -- Added test 'xmllint' to check XML markup files
+[4.367s] -- Configuring done
+[4.501s] -- Generating done
+[4.508s] -- Build files have been written to: /home/unitree/ayapov_ws/build/unitree_hg
+[4.550s] Invoked command in '/home/unitree/ayapov_ws/build/unitree_hg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/unitree_ros2/cyclonedds_ws/src/unitree/unitree_hg -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/unitree_hg
+[4.552s] Invoking command in '/home/unitree/ayapov_ws/build/unitree_hg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/unitree_hg -- -j4 -l4
+[4.767s] [35m[1mScanning dependencies of target unitree_hg__dds_connext_idl[0m
+[4.786s] [35m[1mScanning dependencies of target unitree_hg__cpp[0m
+[4.823s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.871s] [  2%] [34m[1mGenerating DDS interfaces[0m
+[4.902s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[7.329s] [  2%] Built target unitree_hg__dds_connext_idl
+[10.072s] [  2%] Built target unitree_hg__cpp
+[10.141s] [  3%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[10.205s] [  4%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[10.512s] [  5%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[11.555s] [35m[1mScanning dependencies of target unitree_hg__rosidl_generator_c[0m
+[11.675s] [  6%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_generator_c.dir/rosidl_generator_c/unitree_hg/msg/detail/bms_cmd__functions.c.o[0m
+[12.016s] [  7%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_generator_c.dir/rosidl_generator_c/unitree_hg/msg/detail/bms_state__functions.c.o[0m
+[12.356s] [  7%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_generator_c.dir/rosidl_generator_c/unitree_hg/msg/detail/hand_cmd__functions.c.o[0m
+[12.704s] [  8%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_generator_c.dir/rosidl_generator_c/unitree_hg/msg/detail/hand_state__functions.c.o[0m
+[12.994s] [  9%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_generator_c.dir/rosidl_generator_c/unitree_hg/msg/detail/imu_state__functions.c.o[0m
+[13.323s] [ 10%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_generator_c.dir/rosidl_generator_c/unitree_hg/msg/detail/low_cmd__functions.c.o[0m
+[13.414s] [35m[1mScanning dependencies of target unitree_hg__rosidl_typesupport_cpp[0m
+[13.561s] [ 11%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_hg/msg/bms_cmd__type_support.cpp.o[0m
+[13.744s] [ 12%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_generator_c.dir/rosidl_generator_c/unitree_hg/msg/detail/low_state__functions.c.o[0m
+[14.111s] [ 13%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_generator_c.dir/rosidl_generator_c/unitree_hg/msg/detail/main_board_state__functions.c.o[0m
+[14.412s] [ 14%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_generator_c.dir/rosidl_generator_c/unitree_hg/msg/detail/motor_cmd__functions.c.o[0m
+[14.748s] [ 15%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_generator_c.dir/rosidl_generator_c/unitree_hg/msg/detail/motor_state__functions.c.o[0m
+[15.074s] [ 16%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_generator_c.dir/rosidl_generator_c/unitree_hg/msg/detail/press_sensor_state__functions.c.o[0m
+[15.403s] [ 17%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_hg/msg/bms_state__type_support.cpp.o[0m
+[15.422s] [ 18%] [32m[1mLinking C shared library libunitree_hg__rosidl_generator_c.so[0m
+[15.717s] [35m[1mScanning dependencies of target unitree_hg__rosidl_typesupport_introspection_cpp[0m
+[15.773s] [ 18%] Built target unitree_hg__rosidl_generator_c
+[15.847s] [ 18%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_hg/msg/hand_cmd__type_support.cpp.o[0m
+[15.887s] [ 19%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_hg/msg/detail/bms_cmd__type_support.cpp.o[0m
+[15.890s] [35m[1mScanning dependencies of target unitree_hg__rosidl_typesupport_fastrtps_cpp[0m
+[16.118s] [ 20%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_hg/msg/detail/dds_fastrtps/bms_cmd__type_support.cpp.o[0m
+[17.655s] [ 21%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_hg/msg/detail/bms_state__type_support.cpp.o[0m
+[18.114s] [ 21%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_hg/msg/detail/hand_cmd__type_support.cpp.o[0m
+[18.171s] [ 22%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_hg/msg/hand_state__type_support.cpp.o[0m
+[19.003s] [ 23%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_hg/msg/detail/dds_fastrtps/bms_state__type_support.cpp.o[0m
+[19.709s] [ 24%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_hg/msg/detail/hand_state__type_support.cpp.o[0m
+[20.235s] [ 25%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_hg/msg/imu_state__type_support.cpp.o[0m
+[21.714s] [ 25%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_hg/msg/detail/dds_fastrtps/hand_cmd__type_support.cpp.o[0m
+[21.912s] [ 26%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_hg/msg/low_cmd__type_support.cpp.o[0m
+[22.236s] [ 27%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_hg/msg/detail/imu_state__type_support.cpp.o[0m
+[23.155s] [ 28%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_hg/msg/low_state__type_support.cpp.o[0m
+[23.370s] [ 29%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_hg/msg/detail/low_cmd__type_support.cpp.o[0m
+[23.970s] [ 30%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_hg/msg/detail/dds_fastrtps/hand_state__type_support.cpp.o[0m
+[24.376s] [ 31%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_hg/msg/main_board_state__type_support.cpp.o[0m
+[24.414s] [ 32%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_hg/msg/detail/low_state__type_support.cpp.o[0m
+[25.660s] [ 33%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_hg/msg/detail/main_board_state__type_support.cpp.o[0m
+[25.813s] [ 34%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_hg/msg/motor_cmd__type_support.cpp.o[0m
+[26.063s] [ 35%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_hg/msg/detail/dds_fastrtps/imu_state__type_support.cpp.o[0m
+[26.683s] [ 36%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_hg/msg/detail/motor_cmd__type_support.cpp.o[0m
+[27.182s] [ 37%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_hg/msg/motor_state__type_support.cpp.o[0m
+[27.634s] [ 38%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_hg/msg/detail/motor_state__type_support.cpp.o[0m
+[27.656s] [ 39%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_hg/msg/detail/dds_fastrtps/low_cmd__type_support.cpp.o[0m
+[28.425s] [ 40%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_hg/msg/press_sensor_state__type_support.cpp.o[0m
+[28.574s] [ 41%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_hg/msg/detail/press_sensor_state__type_support.cpp.o[0m
+[29.432s] [ 42%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_hg/msg/detail/dds_fastrtps/low_state__type_support.cpp.o[0m
+[29.490s] [ 43%] [32m[1mLinking CXX shared library libunitree_hg__rosidl_typesupport_cpp.so[0m
+[29.696s] [ 43%] Built target unitree_hg__rosidl_typesupport_cpp
+[29.768s] [ 44%] [32m[1mLinking CXX shared library libunitree_hg__rosidl_typesupport_introspection_cpp.so[0m
+[30.103s] [ 44%] Built target unitree_hg__rosidl_typesupport_introspection_cpp
+[30.786s] [ 45%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_hg/msg/detail/dds_fastrtps/main_board_state__type_support.cpp.o[0m
+[31.717s] [ 46%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_hg/msg/detail/dds_fastrtps/motor_cmd__type_support.cpp.o[0m
+[32.636s] [ 47%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_hg/msg/detail/dds_fastrtps/motor_state__type_support.cpp.o[0m
+[33.579s] [ 48%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_hg/msg/detail/dds_fastrtps/press_sensor_state__type_support.cpp.o[0m
+[34.504s] [ 49%] [32m[1mLinking CXX shared library libunitree_hg__rosidl_typesupport_fastrtps_cpp.so[0m
+[34.709s] [ 49%] Built target unitree_hg__rosidl_typesupport_fastrtps_cpp
+[34.739s] [ 49%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[36.592s] [35m[1mScanning dependencies of target unitree_hg__rosidl_typesupport_introspection_c[0m
+[36.633s] [ 50%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_hg/msg/detail/bms_cmd__type_support.c.o[0m
+[36.716s] [ 51%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_hg/msg/detail/bms_state__type_support.c.o[0m
+[36.796s] [ 52%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_hg/msg/detail/hand_cmd__type_support.c.o[0m
+[36.876s] [ 53%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_hg/msg/detail/hand_state__type_support.c.o[0m
+[36.961s] [ 54%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_hg/msg/detail/imu_state__type_support.c.o[0m
+[37.041s] [ 55%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_hg/msg/detail/low_cmd__type_support.c.o[0m
+[37.125s] [ 56%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_hg/msg/detail/low_state__type_support.c.o[0m
+[37.209s] [ 57%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_hg/msg/detail/main_board_state__type_support.c.o[0m
+[37.289s] [ 57%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_hg/msg/detail/motor_cmd__type_support.c.o[0m
+[37.371s] [ 58%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_hg/msg/detail/motor_state__type_support.c.o[0m
+[37.453s] [ 59%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_hg/msg/detail/press_sensor_state__type_support.c.o[0m
+[37.533s] [ 60%] [32m[1mLinking C shared library libunitree_hg__rosidl_typesupport_introspection_c.so[0m
+[37.618s] [ 60%] Built target unitree_hg__rosidl_typesupport_introspection_c
+[37.649s] [ 60%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[39.570s] [35m[1mScanning dependencies of target unitree_hg__rosidl_typesupport_fastrtps_c[0m
+[39.626s] [ 61%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_hg/msg/detail/bms_cmd__type_support_c.cpp.o[0m
+[40.434s] [ 62%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_hg/msg/detail/hand_cmd__type_support_c.cpp.o[0m
+[41.256s] [ 63%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_hg/msg/detail/hand_state__type_support_c.cpp.o[0m
+[42.062s] [ 64%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_hg/msg/detail/imu_state__type_support_c.cpp.o[0m
+[42.818s] [ 65%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_hg/msg/detail/low_cmd__type_support_c.cpp.o[0m
+[43.568s] [ 66%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_hg/msg/detail/low_state__type_support_c.cpp.o[0m
+[44.348s] [ 67%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_hg/msg/detail/main_board_state__type_support_c.cpp.o[0m
+[45.101s] [ 67%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_hg/msg/detail/motor_cmd__type_support_c.cpp.o[0m
+[45.876s] [ 68%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_hg/msg/detail/motor_state__type_support_c.cpp.o[0m
+[46.646s] [ 69%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_hg/msg/detail/press_sensor_state__type_support_c.cpp.o[0m
+[47.402s] [ 70%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_hg/msg/detail/bms_state__type_support_c.cpp.o[0m
+[48.146s] [ 71%] [32m[1mLinking CXX shared library libunitree_hg__rosidl_typesupport_fastrtps_c.so[0m
+[48.330s] [ 71%] Built target unitree_hg__rosidl_typesupport_fastrtps_c
+[48.355s] [ 71%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[49.487s] [35m[1mScanning dependencies of target unitree_hg__rosidl_typesupport_c[0m
+[49.519s] [ 72%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_hg/msg/bms_cmd__type_support.cpp.o[0m
+[49.583s] [ 73%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_hg/msg/hand_state__type_support.cpp.o[0m
+[49.647s] [ 74%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_hg/msg/imu_state__type_support.cpp.o[0m
+[49.710s] [ 75%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_hg/msg/low_cmd__type_support.cpp.o[0m
+[49.774s] [ 76%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_hg/msg/low_state__type_support.cpp.o[0m
+[49.841s] [ 77%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_hg/msg/main_board_state__type_support.cpp.o[0m
+[49.905s] [ 77%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_hg/msg/motor_cmd__type_support.cpp.o[0m
+[49.968s] [ 78%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_hg/msg/motor_state__type_support.cpp.o[0m
+[50.032s] [ 79%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_hg/msg/press_sensor_state__type_support.cpp.o[0m
+[50.096s] [ 80%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_hg/msg/hand_cmd__type_support.cpp.o[0m
+[50.160s] [ 81%] [32mBuilding CXX object CMakeFiles/unitree_hg__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_hg/msg/bms_state__type_support.cpp.o[0m
+[50.224s] [ 82%] [32m[1mLinking CXX shared library libunitree_hg__rosidl_typesupport_c.so[0m
+[50.308s] [ 82%] Built target unitree_hg__rosidl_typesupport_c
+[50.332s] [35m[1mScanning dependencies of target unitree_hg[0m
+[50.357s] [ 82%] Built target unitree_hg
+[50.382s] [35m[1mScanning dependencies of target unitree_hg__py[0m
+[50.407s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[53.548s] [ 83%] Built target unitree_hg__py
+[53.570s] [35m[1mScanning dependencies of target unitree_hg__python[0m
+[53.639s] [ 84%] [32mBuilding C object CMakeFiles/unitree_hg__python.dir/rosidl_generator_py/unitree_hg/msg/_bms_cmd_s.c.o[0m
+[53.816s] [ 85%] [32mBuilding C object CMakeFiles/unitree_hg__python.dir/rosidl_generator_py/unitree_hg/msg/_hand_state_s.c.o[0m
+[54.025s] [ 86%] [32mBuilding C object CMakeFiles/unitree_hg__python.dir/rosidl_generator_py/unitree_hg/msg/_imu_state_s.c.o[0m
+[54.224s] [ 87%] [32mBuilding C object CMakeFiles/unitree_hg__python.dir/rosidl_generator_py/unitree_hg/msg/_low_cmd_s.c.o[0m
+[54.413s] [ 87%] [32mBuilding C object CMakeFiles/unitree_hg__python.dir/rosidl_generator_py/unitree_hg/msg/_low_state_s.c.o[0m
+[54.618s] [ 88%] [32mBuilding C object CMakeFiles/unitree_hg__python.dir/rosidl_generator_py/unitree_hg/msg/_main_board_state_s.c.o[0m
+[54.813s] [ 89%] [32mBuilding C object CMakeFiles/unitree_hg__python.dir/rosidl_generator_py/unitree_hg/msg/_motor_cmd_s.c.o[0m
+[54.987s] [ 90%] [32mBuilding C object CMakeFiles/unitree_hg__python.dir/rosidl_generator_py/unitree_hg/msg/_motor_state_s.c.o[0m
+[55.184s] [ 91%] [32mBuilding C object CMakeFiles/unitree_hg__python.dir/rosidl_generator_py/unitree_hg/msg/_press_sensor_state_s.c.o[0m
+[55.368s] [ 92%] [32mBuilding C object CMakeFiles/unitree_hg__python.dir/rosidl_generator_py/unitree_hg/msg/_hand_cmd_s.c.o[0m
+[55.553s] [ 93%] [32mBuilding C object CMakeFiles/unitree_hg__python.dir/rosidl_generator_py/unitree_hg/msg/_bms_state_s.c.o[0m
+[55.766s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/unitree_hg/libunitree_hg__python.so[0m
+[55.861s] [ 94%] Built target unitree_hg__python
+[55.884s] [35m[1mScanning dependencies of target unitree_hg__rosidl_typesupport_c__pyext[0m
+[55.920s] [ 95%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/unitree_hg/_unitree_hg_s.ep.rosidl_typesupport_c.c.o[0m
+[56.128s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/unitree_hg/unitree_hg_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so[0m
+[56.210s] [ 96%] Built target unitree_hg__rosidl_typesupport_c__pyext
+[56.235s] [35m[1mScanning dependencies of target unitree_hg__rosidl_typesupport_fastrtps_c__pyext[0m
+[56.278s] [ 97%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/unitree_hg/_unitree_hg_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[56.493s] [ 98%] [32m[1mLinking CXX shared library rosidl_generator_py/unitree_hg/unitree_hg_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so[0m
+[56.619s] [ 98%] Built target unitree_hg__rosidl_typesupport_fastrtps_c__pyext
+[56.642s] [35m[1mScanning dependencies of target unitree_hg__rosidl_typesupport_introspection_c__pyext[0m
+[56.680s] [ 99%] [32mBuilding C object CMakeFiles/unitree_hg__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/unitree_hg/_unitree_hg_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[56.890s] [100%] [32m[1mLinking C shared library rosidl_generator_py/unitree_hg/unitree_hg_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so[0m
+[56.970s] [100%] Built target unitree_hg__rosidl_typesupport_introspection_c__pyext
+[56.998s] Invoked command in '/home/unitree/ayapov_ws/build/unitree_hg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/unitree_hg -- -j4 -l4
+[57.382s] Invoking command in '/home/unitree/ayapov_ws/build/unitree_hg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/unitree_hg
+[57.403s] -- Install configuration: ""
+[57.404s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/ament_index/resource_index/rosidl_interfaces/unitree_hg
+[57.404s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg
+[57.404s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg
+[57.404s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/rosidl_generator_c__visibility_control.h
+[57.404s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/imu_state.h
+[57.405s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/motor_cmd.h
+[57.405s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/bms_state.h
+[57.405s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/press_sensor_state.h
+[57.405s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/hand_cmd.h
+[57.405s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/bms_cmd.h
+[57.405s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/main_board_state.h
+[57.406s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/motor_state.h
+[57.406s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/hand_state.h
+[57.406s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail
+[57.406s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__functions.h
+[57.406s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__functions.c
+[57.406s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__type_support.h
+[57.407s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__struct.h
+[57.407s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__struct.h
+[57.407s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__struct.h
+[57.407s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__functions.c
+[57.407s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__type_support.h
+[57.408s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__functions.c
+[57.408s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__functions.c
+[57.408s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__type_support.h
+[57.408s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__functions.h
+[57.408s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__functions.c
+[57.409s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__struct.h
+[57.409s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__type_support.h
+[57.409s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__functions.h
+[57.410s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__functions.c
+[57.410s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__functions.h
+[57.410s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__struct.h
+[57.411s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__struct.h
+[57.411s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__struct.h
+[57.411s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__type_support.h
+[57.411s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__functions.h
+[57.411s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__struct.h
+[57.411s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__struct.h
+[57.411s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__type_support.h
+[57.412s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__type_support.h
+[57.412s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__type_support.h
+[57.412s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__functions.c
+[57.412s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__functions.h
+[57.412s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__type_support.h
+[57.412s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__functions.c
+[57.412s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__type_support.h
+[57.413s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__type_support.h
+[57.413s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__functions.h
+[57.413s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__functions.c
+[57.413s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__struct.h
+[57.413s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__struct.h
+[57.413s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__functions.c
+[57.413s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__functions.h
+[57.414s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__functions.h
+[57.414s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__functions.h
+[57.414s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__functions.h
+[57.415s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__functions.c
+[57.415s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/low_state.h
+[57.415s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/low_cmd.h
+[57.415s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/environment/library_path.sh
+[57.415s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/environment/library_path.dsv
+[57.416s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_generator_c.so
+[57.416s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_generator_c.so" to ""
+[57.417s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg
+[57.417s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg
+[57.417s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[57.417s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail
+[57.417s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__rosidl_typesupport_fastrtps_c.h
+[57.417s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__rosidl_typesupport_fastrtps_c.h
+[57.418s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__rosidl_typesupport_fastrtps_c.h
+[57.418s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__rosidl_typesupport_fastrtps_c.h
+[57.418s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__rosidl_typesupport_fastrtps_c.h
+[57.418s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__rosidl_typesupport_fastrtps_c.h
+[57.418s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__rosidl_typesupport_fastrtps_c.h
+[57.418s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__rosidl_typesupport_fastrtps_c.h
+[57.418s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__rosidl_typesupport_fastrtps_c.h
+[57.419s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__rosidl_typesupport_fastrtps_c.h
+[57.419s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__rosidl_typesupport_fastrtps_c.h
+[57.420s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_typesupport_fastrtps_c.so
+[57.420s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_typesupport_fastrtps_c.so" to ""
+[57.420s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg
+[57.421s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg
+[57.421s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[57.421s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail
+[57.421s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[57.421s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__rosidl_typesupport_fastrtps_cpp.hpp
+[57.421s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__rosidl_typesupport_fastrtps_cpp.hpp
+[57.421s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[57.422s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__rosidl_typesupport_fastrtps_cpp.hpp
+[57.422s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__rosidl_typesupport_fastrtps_cpp.hpp
+[57.422s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[57.422s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[57.422s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__rosidl_typesupport_fastrtps_cpp.hpp
+[57.422s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__rosidl_typesupport_fastrtps_cpp.hpp
+[57.423s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__rosidl_typesupport_fastrtps_cpp.hpp
+[57.423s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/dds_fastrtps
+[57.423s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_typesupport_fastrtps_cpp.so
+[57.424s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_typesupport_fastrtps_cpp.so" to ""
+[57.424s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg
+[57.424s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg
+[57.425s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[57.425s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail
+[57.425s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__type_support.c
+[57.425s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__type_support.c
+[57.426s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__type_support.c
+[57.426s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__rosidl_typesupport_introspection_c.h
+[57.426s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__type_support.c
+[57.426s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__rosidl_typesupport_introspection_c.h
+[57.426s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__rosidl_typesupport_introspection_c.h
+[57.426s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__type_support.c
+[57.426s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__type_support.c
+[57.427s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__rosidl_typesupport_introspection_c.h
+[57.428s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__type_support.c
+[57.428s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__type_support.c
+[57.428s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__rosidl_typesupport_introspection_c.h
+[57.428s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__type_support.c
+[57.428s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__rosidl_typesupport_introspection_c.h
+[57.428s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__rosidl_typesupport_introspection_c.h
+[57.428s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__rosidl_typesupport_introspection_c.h
+[57.429s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__rosidl_typesupport_introspection_c.h
+[57.429s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__rosidl_typesupport_introspection_c.h
+[57.429s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__type_support.c
+[57.429s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__type_support.c
+[57.429s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__rosidl_typesupport_introspection_c.h
+[57.429s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_typesupport_introspection_c.so
+[57.430s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_typesupport_introspection_c.so" to ""
+[57.430s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_typesupport_c.so
+[57.431s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_typesupport_c.so" to ""
+[57.431s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg
+[57.431s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg
+[57.431s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/motor_state.hpp
+[57.432s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/imu_state.hpp
+[57.432s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/motor_cmd.hpp
+[57.432s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/low_state.hpp
+[57.432s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/bms_cmd.hpp
+[57.433s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/bms_state.hpp
+[57.433s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/main_board_state.hpp
+[57.433s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/low_cmd.hpp
+[57.433s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/hand_state.hpp
+[57.433s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/press_sensor_state.hpp
+[57.433s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/hand_cmd.hpp
+[57.433s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail
+[57.434s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__builder.hpp
+[57.434s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__builder.hpp
+[57.434s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__traits.hpp
+[57.434s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__traits.hpp
+[57.434s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__builder.hpp
+[57.434s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__builder.hpp
+[57.434s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__builder.hpp
+[57.435s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__type_support.hpp
+[57.435s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__type_support.hpp
+[57.435s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__traits.hpp
+[57.435s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__struct.hpp
+[57.435s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__type_support.hpp
+[57.436s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__traits.hpp
+[57.436s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__builder.hpp
+[57.436s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__type_support.hpp
+[57.436s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__type_support.hpp
+[57.436s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__traits.hpp
+[57.437s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__traits.hpp
+[57.437s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__struct.hpp
+[57.437s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__struct.hpp
+[57.437s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__builder.hpp
+[57.437s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__traits.hpp
+[57.438s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__type_support.hpp
+[57.438s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__type_support.hpp
+[57.438s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__struct.hpp
+[57.438s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__builder.hpp
+[57.438s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__builder.hpp
+[57.439s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__traits.hpp
+[57.439s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__type_support.hpp
+[57.439s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__traits.hpp
+[57.439s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__struct.hpp
+[57.439s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__struct.hpp
+[57.440s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__type_support.hpp
+[57.440s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__type_support.hpp
+[57.440s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__type_support.hpp
+[57.442s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__builder.hpp
+[57.442s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__struct.hpp
+[57.443s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__traits.hpp
+[57.443s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__struct.hpp
+[57.444s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__traits.hpp
+[57.444s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__builder.hpp
+[57.444s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__struct.hpp
+[57.444s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__struct.hpp
+[57.444s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__struct.hpp
+[57.444s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/rosidl_generator_cpp__visibility_control.hpp
+[57.445s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg
+[57.445s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg
+[57.445s] -- Up-to-date: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail
+[57.445s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__type_support.cpp
+[57.445s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__type_support.cpp
+[57.445s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__rosidl_typesupport_introspection_cpp.hpp
+[57.445s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__rosidl_typesupport_introspection_cpp.hpp
+[57.446s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__type_support.cpp
+[57.446s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_cmd__type_support.cpp
+[57.446s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__rosidl_typesupport_introspection_cpp.hpp
+[57.446s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__type_support.cpp
+[57.446s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__type_support.cpp
+[57.446s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_cmd__rosidl_typesupport_introspection_cpp.hpp
+[57.446s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__type_support.cpp
+[57.447s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/main_board_state__rosidl_typesupport_introspection_cpp.hpp
+[57.447s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__type_support.cpp
+[57.447s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__type_support.cpp
+[57.447s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/imu_state__rosidl_typesupport_introspection_cpp.hpp
+[57.447s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/press_sensor_state__rosidl_typesupport_introspection_cpp.hpp
+[57.447s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/hand_state__type_support.cpp
+[57.447s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_cmd__rosidl_typesupport_introspection_cpp.hpp
+[57.447s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_cmd__type_support.cpp
+[57.448s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/motor_state__rosidl_typesupport_introspection_cpp.hpp
+[57.448s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/low_state__rosidl_typesupport_introspection_cpp.hpp
+[57.448s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/include/unitree_hg/msg/detail/bms_state__rosidl_typesupport_introspection_cpp.hpp
+[57.448s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_typesupport_introspection_cpp.so
+[57.448s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_typesupport_introspection_cpp.so" to ""
+[57.448s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_typesupport_cpp.so
+[57.449s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__rosidl_typesupport_cpp.so" to ""
+[57.449s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/environment/pythonpath.sh
+[57.449s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/environment/pythonpath.dsv
+[57.450s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/__init__.py
+[57.513s] Compiling '/home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/__init__.py'...
+[57.523s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg
+[57.523s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_motor_cmd.py
+[57.524s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_low_state_s.c
+[57.524s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_low_cmd.py
+[57.524s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_hand_cmd_s.c
+[57.524s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_imu_state_s.c
+[57.524s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_press_sensor_state_s.c
+[57.525s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_low_cmd_s.c
+[57.525s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_hand_state_s.c
+[57.525s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_press_sensor_state.py
+[57.525s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_main_board_state.py
+[57.526s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_bms_cmd_s.c
+[57.526s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_bms_state_s.c
+[57.526s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_bms_state.py
+[57.526s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_motor_state.py
+[57.526s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_low_state.py
+[57.527s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_bms_cmd.py
+[57.527s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_motor_cmd_s.c
+[57.528s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_main_board_state_s.c
+[57.528s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/__init__.py
+[57.528s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_hand_state.py
+[57.528s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_motor_state_s.c
+[57.528s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_hand_cmd.py
+[57.528s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/msg/_imu_state.py
+[57.529s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/unitree_hg_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so
+[57.530s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/unitree_hg_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so" to ""
+[57.530s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/unitree_hg_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so
+[57.531s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/unitree_hg_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so" to ""
+[57.531s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/unitree_hg_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so
+[57.532s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages/unitree_hg/unitree_hg_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so" to ""
+[57.532s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__python.so
+[57.533s] -- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_hg/lib/libunitree_hg__python.so" to ""
+[57.533s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/BmsCmd.idl
+[57.534s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/BmsState.idl
+[57.534s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/HandCmd.idl
+[57.534s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/HandState.idl
+[57.535s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/IMUState.idl
+[57.535s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/LowCmd.idl
+[57.535s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/LowState.idl
+[57.535s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/MainBoardState.idl
+[57.536s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/MotorCmd.idl
+[57.536s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/MotorState.idl
+[57.536s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/PressSensorState.idl
+[57.536s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/BmsCmd.msg
+[57.537s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/BmsState.msg
+[57.537s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/HandCmd.msg
+[57.537s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/HandState.msg
+[57.537s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/IMUState.msg
+[57.538s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/LowCmd.msg
+[57.538s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/LowState.msg
+[57.538s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/MainBoardState.msg
+[57.538s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/MotorCmd.msg
+[57.539s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/MotorState.msg
+[57.539s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/PressSensorState.msg
+[57.539s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/dds_connext
+[57.539s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/dds_connext/MotorCmd_.idl
+[57.540s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/dds_connext/HandCmd_.idl
+[57.540s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/dds_connext/MainBoardState_.idl
+[57.540s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/dds_connext/LowState_.idl
+[57.540s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/dds_connext/BmsState_.idl
+[57.540s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/dds_connext/MotorState_.idl
+[57.542s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/dds_connext/LowCmd_.idl
+[57.542s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/dds_connext/PressSensorState_.idl
+[57.542s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/dds_connext/IMUState_.idl
+[57.543s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/dds_connext/BmsCmd_.idl
+[57.543s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/msg/dds_connext/HandState_.idl
+[57.543s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/ament_index/resource_index/package_run_dependencies/unitree_hg
+[57.543s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/ament_index/resource_index/parent_prefix_path/unitree_hg
+[57.544s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/environment/ament_prefix_path.sh
+[57.544s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/environment/ament_prefix_path.dsv
+[57.544s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/environment/path.sh
+[57.544s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/environment/path.dsv
+[57.544s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/local_setup.bash
+[57.544s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/local_setup.sh
+[57.545s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/local_setup.zsh
+[57.545s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/local_setup.dsv
+[57.545s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/package.dsv
+[57.545s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/ament_index/resource_index/packages/unitree_hg
+[57.546s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hg__rosidl_generator_cExport.cmake
+[57.546s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hg__rosidl_generator_cExport-noconfig.cmake
+[57.546s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hg__rosidl_typesupport_introspection_cExport.cmake
+[57.546s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hg__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[57.547s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hg__rosidl_typesupport_cExport.cmake
+[57.547s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hg__rosidl_typesupport_cExport-noconfig.cmake
+[57.548s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hg__rosidl_generator_cppExport.cmake
+[57.548s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hg__rosidl_typesupport_introspection_cppExport.cmake
+[57.548s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hg__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[57.549s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hg__rosidl_typesupport_cppExport.cmake
+[57.549s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hg__rosidl_typesupport_cppExport-noconfig.cmake
+[57.549s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/rosidl_cmake-extras.cmake
+[57.550s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/ament_cmake_export_dependencies-extras.cmake
+[57.550s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/ament_cmake_export_libraries-extras.cmake
+[57.550s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/ament_cmake_export_targets-extras.cmake
+[57.550s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/ament_cmake_export_include_directories-extras.cmake
+[57.551s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[57.551s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[57.551s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hgConfig.cmake
+[57.551s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake/unitree_hgConfig-version.cmake
+[57.552s] -- Installing: /home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/package.xml
+[57.557s] Invoked command in '/home/unitree/ayapov_ws/build/unitree_hg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/ayapov_ws/install/go2_robot_sdk:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/unitree_hg

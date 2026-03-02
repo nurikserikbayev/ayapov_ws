@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: go2_vision
+Version: 0.0.1
+Summary: Vision-based backpack detection for Go2
+Maintainer: unitree
+Maintainer-email: your@email.com
+License: MIT
+Requires-Dist: setuptools

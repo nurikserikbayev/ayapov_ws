@@ -1,0 +1,6 @@
+Invoking command in '/home/unitree/ayapov_ws/build/slam_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/slam_toolbox -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/slam_toolbox
+Invoked command in '/home/unitree/ayapov_ws/build/slam_toolbox' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/slam_toolbox -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/slam_toolbox
+Invoking command in '/home/unitree/ayapov_ws/build/slam_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/slam_toolbox -- -j4 -l4
+Invoked command in '/home/unitree/ayapov_ws/build/slam_toolbox' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/slam_toolbox -- -j4 -l4
+Invoking command in '/home/unitree/ayapov_ws/build/slam_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/slam_toolbox
+Invoked command in '/home/unitree/ayapov_ws/build/slam_toolbox' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/slam_toolbox

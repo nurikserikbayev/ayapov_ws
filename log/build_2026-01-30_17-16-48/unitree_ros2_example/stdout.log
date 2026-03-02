@@ -1,0 +1,23 @@
+[ 11%] Built target read_wireless_controller
+[ 11%] Built target read_low_state_hg
+[ 11%] Built target low_level_ctrl_hg
+[ 16%] Built target go2_robot_state_client
+[ 24%] Built target read_low_state
+[ 24%] Built target low_level_ctrl
+[ 27%] Built target read_motion_state
+[ 32%] Built target b2w_sport_client
+[35m[1mScanning dependencies of target go2_velocity_control[0m
+[ 37%] Built target go2_sport_client
+[ 42%] Built target b2_stand_example
+[ 47%] Built target go2_stand_example
+[ 49%] [32mBuilding CXX object CMakeFiles/go2_velocity_control.dir/src/go2/go2_velocity_control.cpp.o[0m
+[ 54%] Built target g1_low_level_example
+[ 59%] Built target g1_ankle_swing_example
+[ 63%] Built target g1_arm_sdk_dds_example
+[ 70%] Built target g1_audio_client_example
+[ 72%] Built target g1_dex3_example
+[ 77%] Built target g1_loco_client_example
+[ 85%] Built target g1_dual_arm_example
+[ 86%] Built target b2w_stand_example
+[ 91%] Built target g1_arm_action_example
+[ 96%] Built target b2_sport_client

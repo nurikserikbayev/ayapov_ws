@@ -1,0 +1,149 @@
+[0.000000] (-) TimerEvent: {}
+[0.000611] (-) JobUnselected: {'identifier': 'coco_detector'}
+[0.000794] (-) JobUnselected: {'identifier': 'costmap_queue'}
+[0.001156] (-) JobUnselected: {'identifier': 'dwb_core'}
+[0.001503] (-) JobUnselected: {'identifier': 'dwb_critics'}
+[0.001642] (-) JobUnselected: {'identifier': 'dwb_msgs'}
+[0.001719] (-) JobUnselected: {'identifier': 'dwb_plugins'}
+[0.001806] (-) JobUnselected: {'identifier': 'go2_interfaces'}
+[0.002314] (-) JobUnselected: {'identifier': 'go2_navigation'}
+[0.002654] (-) JobUnselected: {'identifier': 'go2_robot_sdk'}
+[0.002973] (-) JobUnselected: {'identifier': 'go2_yolo'}
+[0.003205] (-) JobUnselected: {'identifier': 'librealsense2'}
+[0.003275] (-) JobUnselected: {'identifier': 'lidar_processor'}
+[0.003330] (-) JobUnselected: {'identifier': 'lidar_processor_cpp'}
+[0.003375] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.003421] (-) JobUnselected: {'identifier': 'nav2_behavior_tree'}
+[0.003461] (-) JobUnselected: {'identifier': 'nav2_bringup'}
+[0.003562] (-) JobUnselected: {'identifier': 'nav2_bt_navigator'}
+[0.003636] (-) JobUnselected: {'identifier': 'nav2_common'}
+[0.004886] (-) JobUnselected: {'identifier': 'nav2_controller'}
+[0.005000] (-) JobUnselected: {'identifier': 'nav2_core'}
+[0.005173] (-) JobUnselected: {'identifier': 'nav2_costmap_2d'}
+[0.005221] (-) JobUnselected: {'identifier': 'nav2_dwb_controller'}
+[0.005311] (-) JobUnselected: {'identifier': 'nav2_gazebo_spawner'}
+[0.005506] (-) JobUnselected: {'identifier': 'nav2_lifecycle_manager'}
+[0.005786] (-) JobUnselected: {'identifier': 'nav2_map_server'}
+[0.005864] (-) JobUnselected: {'identifier': 'nav2_msgs'}
+[0.005913] (-) JobUnselected: {'identifier': 'nav2_navfn_planner'}
+[0.005979] (-) JobUnselected: {'identifier': 'nav2_planner'}
+[0.006041] (-) JobUnselected: {'identifier': 'nav2_recoveries'}
+[0.006221] (-) JobUnselected: {'identifier': 'nav2_regulated_pure_pursuit_controller'}
+[0.006335] (-) JobUnselected: {'identifier': 'nav2_rviz_plugins'}
+[0.006378] (-) JobUnselected: {'identifier': 'nav2_straightline_planner'}
+[0.006415] (-) JobUnselected: {'identifier': 'nav2_system_tests'}
+[0.006454] (-) JobUnselected: {'identifier': 'nav2_util'}
+[0.006511] (-) JobUnselected: {'identifier': 'nav2_voxel_grid'}
+[0.006635] (-) JobUnselected: {'identifier': 'nav2_waypoint_follower'}
+[0.006677] (-) JobUnselected: {'identifier': 'nav_2d_msgs'}
+[0.006715] (-) JobUnselected: {'identifier': 'nav_2d_utils'}
+[0.006753] (-) JobUnselected: {'identifier': 'navigation2'}
+[0.006809] (-) JobUnselected: {'identifier': 'pointcloud_to_laserscan'}
+[0.006938] (-) JobUnselected: {'identifier': 'rf2o_laser_odometry'}
+[0.006979] (-) JobUnselected: {'identifier': 'rslidar_msg'}
+[0.007043] (-) JobUnselected: {'identifier': 'rslidar_sdk'}
+[0.007162] (-) JobUnselected: {'identifier': 'scout_base'}
+[0.007203] (-) JobUnselected: {'identifier': 'scout_bringup'}
+[0.007265] (-) JobUnselected: {'identifier': 'scout_description'}
+[0.007421] (-) JobUnselected: {'identifier': 'scout_msgs'}
+[0.007462] (-) JobUnselected: {'identifier': 'slam_toolbox'}
+[0.007523] (-) JobUnselected: {'identifier': 'smac_planner'}
+[0.007640] (-) JobUnselected: {'identifier': 'speech_processor'}
+[0.007735] (-) JobUnselected: {'identifier': 'unitree_api'}
+[0.007776] (-) JobUnselected: {'identifier': 'unitree_go'}
+[0.007837] (-) JobUnselected: {'identifier': 'unitree_hg'}
+[0.007950] (-) JobUnselected: {'identifier': 'unitree_ros2_example'}
+[0.008004] (go2_vision) JobQueued: {'identifier': 'go2_vision', 'dependencies': OrderedDict()}
+[0.008084] (go2_vision) JobStarted: {'identifier': 'go2_vision'}
+[0.101318] (-) TimerEvent: {}
+[0.202070] (-) TimerEvent: {}
+[0.302832] (-) TimerEvent: {}
+[0.403436] (-) TimerEvent: {}
+[0.504011] (-) TimerEvent: {}
+[0.604815] (-) TimerEvent: {}
+[0.705461] (-) TimerEvent: {}
+[0.806156] (-) TimerEvent: {}
+[0.909826] (-) TimerEvent: {}
+[1.010657] (-) TimerEvent: {}
+[1.111238] (-) TimerEvent: {}
+[1.211814] (-) TimerEvent: {}
+[1.312400] (-) TimerEvent: {}
+[1.412956] (-) TimerEvent: {}
+[1.513554] (-) TimerEvent: {}
+[1.614145] (-) TimerEvent: {}
+[1.714737] (-) TimerEvent: {}
+[1.815341] (-) TimerEvent: {}
+[1.915942] (-) TimerEvent: {}
+[2.016529] (-) TimerEvent: {}
+[2.117121] (-) TimerEvent: {}
+[2.217758] (-) TimerEvent: {}
+[2.274348] (go2_vision) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'egg_info', '--egg-base', '../../build/go2_vision', 'build', '--build-base', '/home/unitree/ayapov_ws/build/go2_vision/build', 'install', '--record', '/home/unitree/ayapov_ws/build/go2_vision/install.log', '--install-scripts', '$base/lib/go2_vision', '--single-version-externally-managed'], 'cwd': '/home/unitree/ayapov_ws/src/go2_vision', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'unitree', 'SSH_AGENT_PID': '4584', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/unitree/ayapov_ws/install/unitree_hg/lib:/home/unitree/ayapov_ws/install/unitree_go/lib:/home/unitree/ayapov_ws/install/unitree_api/lib:/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/home/unitree/ayapov_ws/install/go2_interfaces/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib', 'HOME': '/home/unitree', 'CYCLONEDDS_URI': '/home/unitree/cyclonedds_ws/cyclonedds.xml', 'OLDPWD': '/home/unitree', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '3266', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7070', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install', 'ROS_DISTRO': 'foxy', 'LOGNAME': 'unitree', 'JOURNAL_STREAM': '7:78989', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'unitree', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/home/unitree/ayapov_ws/install/unitree_ros2_example/bin:/home/unitree/ayapov_ws/install/go2_vision/bin:/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/home/unitree/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/4619,unix/ubuntu:/tmp/.ICE-unix/4619', 'INVOCATION_ID': '907ca1f682354f55a11c97a866c52059', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/unitree/ayapov_ws/install/unitree_ros2_example:/home/unitree/ayapov_ws/install/unitree_hg:/home/unitree/ayapov_ws/install/unitree_go:/home/unitree/ayapov_ws/install/unitree_api:/home/unitree/ayapov_ws/install/go2_robot_sdk:/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rf2o_laser_odometry:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/navigation2:/home/unitree/ayapov_ws/install/go2_vision:/home/unitree/ayapov_ws/install/go2_interfaces:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:242b43c6-eeed-4735-9ee7-c452da1f43bd', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/unitree/ayapov_ws/build/go2_vision', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/unitree/ayapov_ws/build/go2_vision/prefix_override:/home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/unitree_hg/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/unitree_go/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/unitree_api/lib/python3.8/site-packages:/home/unitree/ayapov_ws/build/go2_robot_sdk:/home/unitree/ayapov_ws/install/go2_robot_sdk/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages:/home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages', 'COLCON': '1', 'VTE_VERSION': '6003', 'CMAKE_PREFIX_PATH': '/home/unitree/ayapov_ws/install/unitree_ros2_example:/home/unitree/ayapov_ws/install/unitree_hg:/home/unitree/ayapov_ws/install/unitree_go:/home/unitree/ayapov_ws/install/unitree_api:/home/unitree/ayapov_ws/install/go2_navigation:/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/ayapov_ws/install/rf2o_laser_odometry:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/navigation2:/home/unitree/ayapov_ws/install/go2_interfaces:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds'}, 'shell': False}
+[2.317970] (-) TimerEvent: {}
+[2.418781] (-) TimerEvent: {}
+[2.519369] (-) TimerEvent: {}
+[2.583295] (go2_vision) StderrLine: {'line': b'/home/unitree/.local/lib/python3.8/site-packages/setuptools/dist.py:476: SetuptoolsDeprecationWarning: Invalid dash-separated options\n'}
+[2.584359] (go2_vision) StderrLine: {'line': b'!!\n'}
+[2.584630] (go2_vision) StderrLine: {'line': b'\n'}
+[2.584817] (go2_vision) StderrLine: {'line': b'        ********************************************************************************\n'}
+[2.585018] (go2_vision) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[2.585185] (go2_vision) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[2.585418] (go2_vision) StderrLine: {'line': b'\n'}
+[2.585544] (go2_vision) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[2.585698] (go2_vision) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[2.585828] (go2_vision) StderrLine: {'line': b'\n'}
+[2.585936] (go2_vision) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[2.586048] (go2_vision) StderrLine: {'line': b'        ********************************************************************************\n'}
+[2.586155] (go2_vision) StderrLine: {'line': b'\n'}
+[2.586260] (go2_vision) StderrLine: {'line': b'!!\n'}
+[2.586426] (go2_vision) StderrLine: {'line': b'  opt = self.warn_dash_deprecation(opt, section)\n'}
+[2.619526] (-) TimerEvent: {}
+[2.720784] (-) TimerEvent: {}
+[2.800350] (go2_vision) StdoutLine: {'line': b'running egg_info\n'}
+[2.820863] (-) TimerEvent: {}
+[2.831635] (go2_vision) StdoutLine: {'line': b'writing ../../build/go2_vision/go2_vision.egg-info/PKG-INFO\n'}
+[2.833024] (go2_vision) StdoutLine: {'line': b'writing dependency_links to ../../build/go2_vision/go2_vision.egg-info/dependency_links.txt\n'}
+[2.833535] (go2_vision) StdoutLine: {'line': b'writing entry points to ../../build/go2_vision/go2_vision.egg-info/entry_points.txt\n'}
+[2.833951] (go2_vision) StdoutLine: {'line': b'writing requirements to ../../build/go2_vision/go2_vision.egg-info/requires.txt\n'}
+[2.834223] (go2_vision) StdoutLine: {'line': b'writing top-level names to ../../build/go2_vision/go2_vision.egg-info/top_level.txt\n'}
+[2.921010] (-) TimerEvent: {}
+[3.021623] (-) TimerEvent: {}
+[3.116636] (go2_vision) StdoutLine: {'line': b"reading manifest file '../../build/go2_vision/go2_vision.egg-info/SOURCES.txt'\n"}
+[3.118531] (go2_vision) StdoutLine: {'line': b"writing manifest file '../../build/go2_vision/go2_vision.egg-info/SOURCES.txt'\n"}
+[3.118854] (go2_vision) StdoutLine: {'line': b'running build\n'}
+[3.119044] (go2_vision) StdoutLine: {'line': b'running build_py\n'}
+[3.119718] (go2_vision) StdoutLine: {'line': b'copying go2_vision/backpack_detector.py -> /home/unitree/ayapov_ws/build/go2_vision/build/lib/go2_vision\n'}
+[3.120174] (go2_vision) StdoutLine: {'line': b'copying go2_vision/__init__.py -> /home/unitree/ayapov_ws/build/go2_vision/build/lib/go2_vision\n'}
+[3.120704] (go2_vision) StdoutLine: {'line': b'running install\n'}
+[3.121200] (go2_vision) StderrLine: {'line': b'/home/unitree/.local/lib/python3.8/site-packages/setuptools/_distutils/cmd.py:66: SetuptoolsDeprecationWarning: setup.py install is deprecated.\n'}
+[3.121384] (go2_vision) StderrLine: {'line': b'!!\n'}
+[3.121509] (go2_vision) StderrLine: {'line': b'\n'}
+[3.121620] (-) TimerEvent: {}
+[3.121853] (go2_vision) StderrLine: {'line': b'        ********************************************************************************\n'}
+[3.121998] (go2_vision) StderrLine: {'line': b'        Please avoid running ``setup.py`` directly.\n'}
+[3.122118] (go2_vision) StderrLine: {'line': b'        Instead, use pypa/build, pypa/installer or other\n'}
+[3.122231] (go2_vision) StderrLine: {'line': b'        standards-based tools.\n'}
+[3.122345] (go2_vision) StderrLine: {'line': b'\n'}
+[3.122455] (go2_vision) StderrLine: {'line': b'        See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.\n'}
+[3.122563] (go2_vision) StderrLine: {'line': b'        ********************************************************************************\n'}
+[3.122671] (go2_vision) StderrLine: {'line': b'\n'}
+[3.122776] (go2_vision) StderrLine: {'line': b'!!\n'}
+[3.122879] (go2_vision) StderrLine: {'line': b'  self.initialize_options()\n'}
+[3.131650] (go2_vision) StdoutLine: {'line': b'running install_lib\n'}
+[3.163227] (go2_vision) StdoutLine: {'line': b'copying /home/unitree/ayapov_ws/build/go2_vision/build/lib/go2_vision/backpack_detector.py -> /home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages/go2_vision\n'}
+[3.165007] (go2_vision) StdoutLine: {'line': b'byte-compiling /home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages/go2_vision/backpack_detector.py to backpack_detector.cpython-38.pyc\n'}
+[3.172844] (go2_vision) StdoutLine: {'line': b'running install_data\n'}
+[3.208845] (go2_vision) StdoutLine: {'line': b'copying resource/go2_vision -> /home/unitree/ayapov_ws/install/go2_vision/share/ament_index/resource_index/packages\n'}
+[3.209496] (go2_vision) StdoutLine: {'line': b'copying package.xml -> /home/unitree/ayapov_ws/install/go2_vision/share/go2_vision\n'}
+[3.209908] (go2_vision) StdoutLine: {'line': b'running install_egg_info\n'}
+[3.221799] (-) TimerEvent: {}
+[3.247939] (go2_vision) StdoutLine: {'line': b"removing '/home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages/go2_vision-0.0.1-py3.8.egg-info' (and everything under it)\n"}
+[3.248600] (go2_vision) StdoutLine: {'line': b'Copying ../../build/go2_vision/go2_vision.egg-info to /home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages/go2_vision-0.0.1-py3.8.egg-info\n'}
+[3.251196] (go2_vision) StdoutLine: {'line': b'running install_scripts\n'}
+[3.321939] (-) TimerEvent: {}
+[3.336797] (go2_vision) StdoutLine: {'line': b'Installing backpack_detector script to /home/unitree/ayapov_ws/install/go2_vision/lib/go2_vision\n'}
+[3.337984] (go2_vision) StdoutLine: {'line': b"writing list of installed files to '/home/unitree/ayapov_ws/build/go2_vision/install.log'\n"}
+[3.421864] (go2_vision) CommandEnded: {'returncode': 0}
+[3.423924] (-) TimerEvent: {}
+[3.524560] (-) TimerEvent: {}
+[3.590003] (go2_vision) JobEnded: {'identifier': 'go2_vision', 'rc': 0}
+[3.591586] (-) EventReactorShutdown: {}

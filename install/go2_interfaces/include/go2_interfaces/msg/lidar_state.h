@@ -1,0 +1,1 @@
+/home/unitree/ayapov_ws/build/go2_interfaces/rosidl_generator_c/go2_interfaces/msg/lidar_state.h

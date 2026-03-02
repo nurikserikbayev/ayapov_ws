@@ -1,0 +1,86 @@
+-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Found unitree_go: 0.0.0 (/home/unitree/ayapov_ws/install/unitree_go/share/unitree_go/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found unitree_hg: 0.0.0 (/home/unitree/ayapov_ws/install/unitree_hg/share/unitree_hg/cmake)
+-- Found unitree_api: 0.0.0 (/home/unitree/ayapov_ws/install/unitree_api/share/unitree_api/cmake)
+-- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Found rosbag2_cpp: 0.3.11 (/opt/ros/foxy/share/rosbag2_cpp/cmake)
+-- Setting yaml-cpp_DIR to: '/opt/ros/foxy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/lib/cmake/yaml-cpp'
+-- Found yaml-cpp version 0.6.2
+-- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/unitree/ayapov_ws/src/unitree_ros2/example/src/include;/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/common;/home/unitree/ayapov_ws/src/unitree_ros2/example/src/include/nlohmann
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'cpplint' to check C / C++ code against the Google style
+-- Configured cpplint exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/unitree/ayapov_ws/build/unitree_ros2_example
+[  6%] Built target read_low_state_hg
+[  6%] Built target read_wireless_controller
+[ 14%] Built target go2_robot_state_client
+[ 16%] Built target low_level_ctrl_hg
+[ 22%] Built target read_low_state
+[ 22%] Built target read_motion_state
+[ 32%] Built target low_level_ctrl
+[ 32%] Built target b2w_sport_client
+[ 37%] [32m[1mLinking CXX executable go2_velocity_control[0m
+[ 39%] Built target go2_sport_client
+[ 49%] Built target b2_stand_example
+[ 49%] Built target go2_stand_example
+[ 59%] Built target g1_low_level_example
+[ 59%] Built target g1_arm_sdk_dds_example
+[ 63%] Built target g1_ankle_swing_example
+[ 68%] Built target g1_loco_client_example
+[ 73%] Built target g1_dex3_example
+[ 77%] Built target g1_audio_client_example
+[ 86%] Built target b2w_stand_example
+[ 86%] Built target g1_dual_arm_example
+[ 91%] Built target g1_arm_action_example
+[ 96%] Built target b2_sport_client
+[100%] Built target go2_velocity_control
+-- Install configuration: ""
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/low_level_ctrl
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/low_level_ctrl_hg
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_low_level_example
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_low_state
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_low_state_hg
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_motion_state
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/read_wireless_controller
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_sport_client
+-- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_velocity_control
+-- Set runtime path of "/home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_velocity_control" to ""
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_stand_example
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/go2_robot_state_client
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_arm_sdk_dds_example
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_arm_action_example
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_dex3_example
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_loco_client_example
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_ankle_swing_example
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_dual_arm_example
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/bin/g1_audio_client_example
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/ament_index/resource_index/package_run_dependencies/unitree_ros2_example
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/ament_index/resource_index/parent_prefix_path/unitree_ros2_example
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/ament_prefix_path.sh
+-- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/path.sh
+-- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/environment/path.dsv
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.bash
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.sh
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.zsh
+-- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.dsv
+-- Installing: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/package.dsv
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/ament_index/resource_index/packages/unitree_ros2_example
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/cmake/unitree_ros2_exampleConfig.cmake
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/cmake/unitree_ros2_exampleConfig-version.cmake
+-- Up-to-date: /home/unitree/ayapov_ws/install/unitree_ros2_example/share/unitree_ros2_example/package.xml

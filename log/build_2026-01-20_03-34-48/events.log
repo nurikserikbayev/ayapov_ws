@@ -1,0 +1,489 @@
+[0.000000] (-) TimerEvent: {}
+[0.010346] (-) JobUnselected: {'identifier': 'librealsense2'}
+[0.010546] (-) JobUnselected: {'identifier': 'rslidar_msg'}
+[0.010622] (-) JobUnselected: {'identifier': 'rslidar_sdk'}
+[0.011017] (pointcloud_to_laserscan) JobQueued: {'identifier': 'pointcloud_to_laserscan', 'dependencies': OrderedDict()}
+[0.011089] (pointcloud_to_laserscan) JobStarted: {'identifier': 'pointcloud_to_laserscan'}
+[0.099975] (-) TimerEvent: {}
+[0.200702] (-) TimerEvent: {}
+[0.301752] (-) TimerEvent: {}
+[0.403015] (-) TimerEvent: {}
+[0.424369] (pointcloud_to_laserscan) JobProgress: {'identifier': 'pointcloud_to_laserscan', 'progress': 'cmake'}
+[0.426058] (pointcloud_to_laserscan) Command: {'cmd': ['/usr/bin/cmake', '/home/unitree/ayapov_ws/src/pointcloud_to_laserscan', '-DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/pointcloud_to_laserscan'], 'cwd': '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3050'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2716'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9fe759baaa4d9da504ad45ed000328e3'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:63273'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3085,unix/ubuntu:/tmp/.ICE-unix/3085'), ('INVOCATION_ID', '694a69227c20452b934fec82ec0dd197'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/1c8b0efc_76c1_443c_8426_eac5e58de474'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.80'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9fe759baaa4d9da504ad45ed000328e3'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[0.503291] (-) TimerEvent: {}
+[0.604101] (-) TimerEvent: {}
+[0.674470] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- The C compiler identification is GNU 9.4.0\n'}
+[0.704323] (-) TimerEvent: {}
+[0.805273] (-) TimerEvent: {}
+[0.865670] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 9.4.0\n'}
+[0.878644] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[0.905506] (-) TimerEvent: {}
+[1.006741] (-) TimerEvent: {}
+[1.053478] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- works\n'}
+[1.055469] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.106953] (-) TimerEvent: {}
+[1.207727] (-) TimerEvent: {}
+[1.225777] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.246074] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.247435] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.253330] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++\n'}
+[1.307949] (-) TimerEvent: {}
+[1.408724] (-) TimerEvent: {}
+[1.453029] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ -- works\n'}
+[1.453673] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.508865] (-) TimerEvent: {}
+[1.610283] (-) TimerEvent: {}
+[1.677855] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.702828] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.703563] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.710494] (-) TimerEvent: {}
+[1.723050] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)\n'}
+[1.810694] (-) TimerEvent: {}
+[1.814003] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") \n'}
+[1.814599] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.910812] (-) TimerEvent: {}
+[2.011451] (-) TimerEvent: {}
+[2.112455] (-) TimerEvent: {}
+[2.213336] (-) TimerEvent: {}
+[2.314058] (-) TimerEvent: {}
+[2.367034] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found laser_geometry: 2.2.0 (/opt/ros/foxy/share/laser_geometry/cmake)\n'}
+[2.394763] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found message_filters: 3.2.7 (/opt/ros/foxy/share/message_filters/cmake)\n'}
+[2.403393] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)\n'}
+[2.414229] (-) TimerEvent: {}
+[2.515312] (-) TimerEvent: {}
+[2.558698] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.584592] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)\n'}
+[2.615493] (-) TimerEvent: {}
+[2.716317] (-) TimerEvent: {}
+[2.817212] (-) TimerEvent: {}
+[2.839164] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  \n'}
+[2.914549] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/foxy/include  \n'}
+[2.917303] (-) TimerEvent: {}
+[3.017924] (-) TimerEvent: {}
+[3.118617] (-) TimerEvent: {}
+[3.127335] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.218814] (-) TimerEvent: {}
+[3.258525] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)\n'}
+[3.263734] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[3.266565] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[3.319024] (-) TimerEvent: {}
+[3.419759] (-) TimerEvent: {}
+[3.455628] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[3.456205] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[3.519918] (-) TimerEvent: {}
+[3.620625] (-) TimerEvent: {}
+[3.640263] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed\n'}
+[3.640828] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads\n'}
+[3.720849] (-) TimerEvent: {}
+[3.778320] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads - not found\n'}
+[3.778833] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Looking for pthread_create in pthread\n'}
+[3.821111] (-) TimerEvent: {}
+[3.922212] (-) TimerEvent: {}
+[3.937587] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Looking for pthread_create in pthread - found\n'}
+[3.941116] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[4.022417] (-) TimerEvent: {}
+[4.123204] (-) TimerEvent: {}
+[4.223901] (-) TimerEvent: {}
+[4.246266] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found rclcpp_components: 2.4.3 (/opt/ros/foxy/share/rclcpp_components/cmake)\n'}
+[4.324075] (-) TimerEvent: {}
+[4.373309] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)\n'}
+[4.424265] (-) TimerEvent: {}
+[4.525049] (-) TimerEvent: {}
+[4.583783] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found tf2: 0.13.14 (/opt/ros/foxy/share/tf2/cmake)\n'}
+[4.605355] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found tf2_ros: 0.13.14 (/opt/ros/foxy/share/tf2_ros/cmake)\n'}
+[4.625251] (-) TimerEvent: {}
+[4.726145] (-) TimerEvent: {}
+[4.826920] (-) TimerEvent: {}
+[4.928358] (-) TimerEvent: {}
+[5.029266] (-) TimerEvent: {}
+[5.101297] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found tf2_sensor_msgs: 0.13.14 (/opt/ros/foxy/share/tf2_sensor_msgs/cmake)\n'}
+[5.129484] (-) TimerEvent: {}
+[5.186106] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)\n'}
+[5.229613] (-) TimerEvent: {}
+[5.330273] (-) TimerEvent: {}
+[5.379125] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[5.379732] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/unitree/ayapov_ws/src/pointcloud_to_laserscan/include\n'}
+[5.379990] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[5.386002] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[5.386472] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[5.387978] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[5.390386] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[5.392002] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the style conventions in PEP 257\n"}
+[5.397718] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[5.398411] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[5.399675] (pointcloud_to_laserscan) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[5.409879] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.430547] (-) TimerEvent: {}
+[5.485788] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Generating done\n'}
+[5.488261] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Build files have been written to: /home/unitree/ayapov_ws/build/pointcloud_to_laserscan\n'}
+[5.521233] (pointcloud_to_laserscan) CommandEnded: {'returncode': 0}
+[5.527383] (pointcloud_to_laserscan) JobProgress: {'identifier': 'pointcloud_to_laserscan', 'progress': 'build'}
+[5.527640] (pointcloud_to_laserscan) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan', '--', '-j4', '-l4'], 'cwd': '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3050'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2716'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9fe759baaa4d9da504ad45ed000328e3'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:63273'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3085,unix/ubuntu:/tmp/.ICE-unix/3085'), ('INVOCATION_ID', '694a69227c20452b934fec82ec0dd197'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/1c8b0efc_76c1_443c_8426_eac5e58de474'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.80'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9fe759baaa4d9da504ad45ed000328e3'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[5.530535] (-) TimerEvent: {}
+[5.631707] (-) TimerEvent: {}
+[5.637794] (pointcloud_to_laserscan) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target laserscan_to_pointcloud\x1b[0m\n'}
+[5.653358] (pointcloud_to_laserscan) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target pointcloud_to_laserscan_node\x1b[0m\n'}
+[5.662624] (pointcloud_to_laserscan) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target pointcloud_to_laserscan\x1b[0m\n'}
+[5.679093] (pointcloud_to_laserscan) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target laserscan_to_pointcloud_node\x1b[0m\n'}
+[5.731897] (-) TimerEvent: {}
+[5.833030] (-) TimerEvent: {}
+[5.915951] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/laserscan_to_pointcloud_node.dir/rclcpp_components/node_main_laserscan_to_pointcloud_node.cpp.o\x1b[0m\n'}
+[5.917270] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/pointcloud_to_laserscan_node.dir/rclcpp_components/node_main_pointcloud_to_laserscan_node.cpp.o\x1b[0m\n'}
+[5.933212] (-) TimerEvent: {}
+[5.955004] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/laserscan_to_pointcloud.dir/src/laserscan_to_pointcloud_node.cpp.o\x1b[0m\n'}
+[6.027349] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/pointcloud_to_laserscan.dir/src/pointcloud_to_laserscan_node.cpp.o\x1b[0m\n'}
+[6.033384] (-) TimerEvent: {}
+[6.134429] (-) TimerEvent: {}
+[6.235504] (-) TimerEvent: {}
+[6.336566] (-) TimerEvent: {}
+[6.437413] (-) TimerEvent: {}
+[6.538142] (-) TimerEvent: {}
+[6.638867] (-) TimerEvent: {}
+[6.739889] (-) TimerEvent: {}
+[6.840628] (-) TimerEvent: {}
+[6.941441] (-) TimerEvent: {}
+[7.042553] (-) TimerEvent: {}
+[7.143586] (-) TimerEvent: {}
+[7.244766] (-) TimerEvent: {}
+[7.345569] (-) TimerEvent: {}
+[7.446339] (-) TimerEvent: {}
+[7.547117] (-) TimerEvent: {}
+[7.647884] (-) TimerEvent: {}
+[7.748674] (-) TimerEvent: {}
+[7.849447] (-) TimerEvent: {}
+[7.950161] (-) TimerEvent: {}
+[8.050924] (-) TimerEvent: {}
+[8.151693] (-) TimerEvent: {}
+[8.252547] (-) TimerEvent: {}
+[8.353625] (-) TimerEvent: {}
+[8.454859] (-) TimerEvent: {}
+[8.555945] (-) TimerEvent: {}
+[8.657025] (-) TimerEvent: {}
+[8.758083] (-) TimerEvent: {}
+[8.859155] (-) TimerEvent: {}
+[8.960243] (-) TimerEvent: {}
+[9.061393] (-) TimerEvent: {}
+[9.162416] (-) TimerEvent: {}
+[9.263171] (-) TimerEvent: {}
+[9.363907] (-) TimerEvent: {}
+[9.464630] (-) TimerEvent: {}
+[9.565402] (-) TimerEvent: {}
+[9.666172] (-) TimerEvent: {}
+[9.766980] (-) TimerEvent: {}
+[9.867754] (-) TimerEvent: {}
+[9.968561] (-) TimerEvent: {}
+[10.069375] (-) TimerEvent: {}
+[10.170226] (-) TimerEvent: {}
+[10.270938] (-) TimerEvent: {}
+[10.371681] (-) TimerEvent: {}
+[10.472386] (-) TimerEvent: {}
+[10.573398] (-) TimerEvent: {}
+[10.674136] (-) TimerEvent: {}
+[10.774884] (-) TimerEvent: {}
+[10.875645] (-) TimerEvent: {}
+[10.976385] (-) TimerEvent: {}
+[11.077169] (-) TimerEvent: {}
+[11.177890] (-) TimerEvent: {}
+[11.278610] (-) TimerEvent: {}
+[11.379300] (-) TimerEvent: {}
+[11.480016] (-) TimerEvent: {}
+[11.580805] (-) TimerEvent: {}
+[11.681542] (-) TimerEvent: {}
+[11.782631] (-) TimerEvent: {}
+[11.883391] (-) TimerEvent: {}
+[11.984228] (-) TimerEvent: {}
+[12.085028] (-) TimerEvent: {}
+[12.185868] (-) TimerEvent: {}
+[12.286608] (-) TimerEvent: {}
+[12.387376] (-) TimerEvent: {}
+[12.488250] (-) TimerEvent: {}
+[12.589176] (-) TimerEvent: {}
+[12.689914] (-) TimerEvent: {}
+[12.790628] (-) TimerEvent: {}
+[12.891585] (-) TimerEvent: {}
+[12.992423] (-) TimerEvent: {}
+[13.093225] (-) TimerEvent: {}
+[13.194374] (-) TimerEvent: {}
+[13.295488] (-) TimerEvent: {}
+[13.396535] (-) TimerEvent: {}
+[13.497753] (-) TimerEvent: {}
+[13.598804] (-) TimerEvent: {}
+[13.699837] (-) TimerEvent: {}
+[13.800901] (-) TimerEvent: {}
+[13.901977] (-) TimerEvent: {}
+[14.003393] (-) TimerEvent: {}
+[14.104102] (-) TimerEvent: {}
+[14.204832] (-) TimerEvent: {}
+[14.219336] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX executable pointcloud_to_laserscan_node\x1b[0m\n'}
+[14.305034] (-) TimerEvent: {}
+[14.405842] (-) TimerEvent: {}
+[14.506962] (-) TimerEvent: {}
+[14.608980] (-) TimerEvent: {}
+[14.634364] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 50%] Built target pointcloud_to_laserscan_node\n'}
+[14.671226] (pointcloud_to_laserscan) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target dummy_pointcloud_publisher\x1b[0m\n'}
+[14.709231] (-) TimerEvent: {}
+[14.782107] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/dummy_pointcloud_publisher.dir/src/dummy_pointcloud_publisher.cpp.o\x1b[0m\n'}
+[14.809598] (-) TimerEvent: {}
+[14.910371] (-) TimerEvent: {}
+[15.011084] (-) TimerEvent: {}
+[15.111882] (-) TimerEvent: {}
+[15.176955] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX executable laserscan_to_pointcloud_node\x1b[0m\n'}
+[15.212092] (-) TimerEvent: {}
+[15.313741] (-) TimerEvent: {}
+[15.416084] (-) TimerEvent: {}
+[15.517462] (-) TimerEvent: {}
+[15.619998] (-) TimerEvent: {}
+[15.721329] (-) TimerEvent: {}
+[15.731592] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 70%] Built target laserscan_to_pointcloud_node\n'}
+[15.821516] (-) TimerEvent: {}
+[15.922604] (-) TimerEvent: {}
+[16.024429] (-) TimerEvent: {}
+[16.125467] (-) TimerEvent: {}
+[16.226550] (-) TimerEvent: {}
+[16.327786] (-) TimerEvent: {}
+[16.428873] (-) TimerEvent: {}
+[16.529956] (-) TimerEvent: {}
+[16.631351] (-) TimerEvent: {}
+[16.732454] (-) TimerEvent: {}
+[16.833493] (-) TimerEvent: {}
+[16.934535] (-) TimerEvent: {}
+[17.035576] (-) TimerEvent: {}
+[17.136772] (-) TimerEvent: {}
+[17.237969] (-) TimerEvent: {}
+[17.339222] (-) TimerEvent: {}
+[17.440039] (-) TimerEvent: {}
+[17.540894] (-) TimerEvent: {}
+[17.641679] (-) TimerEvent: {}
+[17.742472] (-) TimerEvent: {}
+[17.843240] (-) TimerEvent: {}
+[17.944285] (-) TimerEvent: {}
+[18.045395] (-) TimerEvent: {}
+[18.146497] (-) TimerEvent: {}
+[18.247749] (-) TimerEvent: {}
+[18.348807] (-) TimerEvent: {}
+[18.449843] (-) TimerEvent: {}
+[18.551026] (-) TimerEvent: {}
+[18.652166] (-) TimerEvent: {}
+[18.752890] (-) TimerEvent: {}
+[18.853769] (-) TimerEvent: {}
+[18.954812] (-) TimerEvent: {}
+[19.055871] (-) TimerEvent: {}
+[19.156941] (-) TimerEvent: {}
+[19.257711] (-) TimerEvent: {}
+[19.358542] (-) TimerEvent: {}
+[19.459300] (-) TimerEvent: {}
+[19.560019] (-) TimerEvent: {}
+[19.660926] (-) TimerEvent: {}
+[19.761710] (-) TimerEvent: {}
+[19.862758] (-) TimerEvent: {}
+[19.963807] (-) TimerEvent: {}
+[20.064920] (-) TimerEvent: {}
+[20.166334] (-) TimerEvent: {}
+[20.267484] (-) TimerEvent: {}
+[20.368533] (-) TimerEvent: {}
+[20.469922] (-) TimerEvent: {}
+[20.571061] (-) TimerEvent: {}
+[20.672170] (-) TimerEvent: {}
+[20.773211] (-) TimerEvent: {}
+[20.874092] (-) TimerEvent: {}
+[20.974953] (-) TimerEvent: {}
+[21.075807] (-) TimerEvent: {}
+[21.176815] (-) TimerEvent: {}
+[21.277669] (-) TimerEvent: {}
+[21.378697] (-) TimerEvent: {}
+[21.480921] (-) TimerEvent: {}
+[21.581636] (-) TimerEvent: {}
+[21.682402] (-) TimerEvent: {}
+[21.784234] (-) TimerEvent: {}
+[21.885178] (-) TimerEvent: {}
+[21.986308] (-) TimerEvent: {}
+[22.087149] (-) TimerEvent: {}
+[22.188544] (-) TimerEvent: {}
+[22.289772] (-) TimerEvent: {}
+[22.391060] (-) TimerEvent: {}
+[22.492044] (-) TimerEvent: {}
+[22.592898] (-) TimerEvent: {}
+[22.693898] (-) TimerEvent: {}
+[22.794616] (-) TimerEvent: {}
+[22.895492] (-) TimerEvent: {}
+[22.996343] (-) TimerEvent: {}
+[23.097266] (-) TimerEvent: {}
+[23.198097] (-) TimerEvent: {}
+[23.298938] (-) TimerEvent: {}
+[23.400103] (-) TimerEvent: {}
+[23.501197] (-) TimerEvent: {}
+[23.602289] (-) TimerEvent: {}
+[23.703588] (-) TimerEvent: {}
+[23.804604] (-) TimerEvent: {}
+[23.905629] (-) TimerEvent: {}
+[24.006728] (-) TimerEvent: {}
+[24.107810] (-) TimerEvent: {}
+[24.208637] (-) TimerEvent: {}
+[24.309580] (-) TimerEvent: {}
+[24.410292] (-) TimerEvent: {}
+[24.511119] (-) TimerEvent: {}
+[24.611961] (-) TimerEvent: {}
+[24.713090] (-) TimerEvent: {}
+[24.814252] (-) TimerEvent: {}
+[24.915321] (-) TimerEvent: {}
+[25.016461] (-) TimerEvent: {}
+[25.117422] (-) TimerEvent: {}
+[25.218610] (-) TimerEvent: {}
+[25.319436] (-) TimerEvent: {}
+[25.420285] (-) TimerEvent: {}
+[25.521079] (-) TimerEvent: {}
+[25.621854] (-) TimerEvent: {}
+[25.723190] (-) TimerEvent: {}
+[25.824052] (-) TimerEvent: {}
+[25.924958] (-) TimerEvent: {}
+[26.025939] (-) TimerEvent: {}
+[26.126717] (-) TimerEvent: {}
+[26.195474] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX executable dummy_pointcloud_publisher\x1b[0m\n'}
+[26.226913] (-) TimerEvent: {}
+[26.328387] (-) TimerEvent: {}
+[26.430163] (-) TimerEvent: {}
+[26.531174] (-) TimerEvent: {}
+[26.632174] (-) TimerEvent: {}
+[26.733255] (-) TimerEvent: {}
+[26.834315] (-) TimerEvent: {}
+[26.852034] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 80%] Built target dummy_pointcloud_publisher\n'}
+[26.934502] (-) TimerEvent: {}
+[27.035549] (-) TimerEvent: {}
+[27.136617] (-) TimerEvent: {}
+[27.237675] (-) TimerEvent: {}
+[27.338776] (-) TimerEvent: {}
+[27.439925] (-) TimerEvent: {}
+[27.541104] (-) TimerEvent: {}
+[27.641976] (-) TimerEvent: {}
+[27.742860] (-) TimerEvent: {}
+[27.843895] (-) TimerEvent: {}
+[27.945040] (-) TimerEvent: {}
+[28.046129] (-) TimerEvent: {}
+[28.147160] (-) TimerEvent: {}
+[28.248184] (-) TimerEvent: {}
+[28.349224] (-) TimerEvent: {}
+[28.450204] (-) TimerEvent: {}
+[28.551223] (-) TimerEvent: {}
+[28.652272] (-) TimerEvent: {}
+[28.753443] (-) TimerEvent: {}
+[28.854597] (-) TimerEvent: {}
+[28.955611] (-) TimerEvent: {}
+[29.056662] (-) TimerEvent: {}
+[29.157690] (-) TimerEvent: {}
+[29.258691] (-) TimerEvent: {}
+[29.359729] (-) TimerEvent: {}
+[29.461596] (-) TimerEvent: {}
+[29.562641] (-) TimerEvent: {}
+[29.663344] (-) TimerEvent: {}
+[29.764312] (-) TimerEvent: {}
+[29.865034] (-) TimerEvent: {}
+[29.966528] (-) TimerEvent: {}
+[30.067570] (-) TimerEvent: {}
+[30.168553] (-) TimerEvent: {}
+[30.269643] (-) TimerEvent: {}
+[30.370647] (-) TimerEvent: {}
+[30.471660] (-) TimerEvent: {}
+[30.572639] (-) TimerEvent: {}
+[30.673719] (-) TimerEvent: {}
+[30.774714] (-) TimerEvent: {}
+[30.876890] (-) TimerEvent: {}
+[30.978420] (-) TimerEvent: {}
+[31.079281] (-) TimerEvent: {}
+[31.180462] (-) TimerEvent: {}
+[31.281780] (-) TimerEvent: {}
+[31.382546] (-) TimerEvent: {}
+[31.483626] (-) TimerEvent: {}
+[31.584904] (-) TimerEvent: {}
+[31.686656] (-) TimerEvent: {}
+[31.789422] (-) TimerEvent: {}
+[31.890520] (-) TimerEvent: {}
+[31.991671] (-) TimerEvent: {}
+[32.092709] (-) TimerEvent: {}
+[32.193385] (-) TimerEvent: {}
+[32.294355] (-) TimerEvent: {}
+[32.395053] (-) TimerEvent: {}
+[32.495757] (-) TimerEvent: {}
+[32.596822] (-) TimerEvent: {}
+[32.697861] (-) TimerEvent: {}
+[32.798905] (-) TimerEvent: {}
+[32.899983] (-) TimerEvent: {}
+[33.001007] (-) TimerEvent: {}
+[33.101766] (-) TimerEvent: {}
+[33.202609] (-) TimerEvent: {}
+[33.303904] (-) TimerEvent: {}
+[33.360624] (pointcloud_to_laserscan) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking CXX shared library libpointcloud_to_laserscan.so\x1b[0m\n'}
+[33.404113] (-) TimerEvent: {}
+[33.506159] (-) TimerEvent: {}
+[33.607040] (-) TimerEvent: {}
+[33.708074] (-) TimerEvent: {}
+[33.809119] (-) TimerEvent: {}
+[33.910189] (-) TimerEvent: {}
+[34.011036] (-) TimerEvent: {}
+[34.111809] (-) TimerEvent: {}
+[34.212848] (-) TimerEvent: {}
+[34.314041] (-) TimerEvent: {}
+[34.415127] (-) TimerEvent: {}
+[34.424638] (pointcloud_to_laserscan) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library liblaserscan_to_pointcloud.so\x1b[0m\n'}
+[34.462832] (pointcloud_to_laserscan) StdoutLine: {'line': b'[100%] Built target pointcloud_to_laserscan\n'}
+[34.515306] (-) TimerEvent: {}
+[34.616106] (-) TimerEvent: {}
+[34.716905] (-) TimerEvent: {}
+[34.818888] (-) TimerEvent: {}
+[34.919709] (-) TimerEvent: {}
+[35.020455] (-) TimerEvent: {}
+[35.121353] (-) TimerEvent: {}
+[35.222291] (-) TimerEvent: {}
+[35.323475] (-) TimerEvent: {}
+[35.383411] (pointcloud_to_laserscan) StdoutLine: {'line': b'[100%] Built target laserscan_to_pointcloud\n'}
+[35.427444] (pointcloud_to_laserscan) CommandEnded: {'returncode': 0}
+[35.429848] (-) TimerEvent: {}
+[35.512558] (pointcloud_to_laserscan) JobProgress: {'identifier': 'pointcloud_to_laserscan', 'progress': 'install'}
+[35.530199] (-) TimerEvent: {}
+[35.545230] (pointcloud_to_laserscan) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan'], 'cwd': '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3050'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/ayapov_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2716'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9fe759baaa4d9da504ad45ed000328e3'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/ayapov_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:63273'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3085,unix/ubuntu:/tmp/.ICE-unix/3085'), ('INVOCATION_ID', '694a69227c20452b934fec82ec0dd197'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/1c8b0efc_76c1_443c_8426_eac5e58de474'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.80'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/ayapov_ws/build/pointcloud_to_laserscan'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9fe759baaa4d9da504ad45ed000328e3'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/ayapov_ws/install/rslidar_msg/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[35.588862] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[35.589837] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/laserscan_to_pointcloud_node\n'}
+[35.591353] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/laserscan_to_pointcloud_node" to ""\n'}
+[35.592050] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/pointcloud_to_laserscan_node\n'}
+[35.593364] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/pointcloud_to_laserscan_node" to ""\n'}
+[35.593773] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/liblaserscan_to_pointcloud.so\n'}
+[35.603591] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/liblaserscan_to_pointcloud.so" to ""\n'}
+[35.604083] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/libpointcloud_to_laserscan.so\n'}
+[35.613047] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/libpointcloud_to_laserscan.so" to ""\n'}
+[35.613554] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/dummy_pointcloud_publisher\n'}
+[35.615127] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/dummy_pointcloud_publisher" to ""\n'}
+[35.615548] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/include/include\n'}
+[35.615846] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/include/include/pointcloud_to_laserscan\n'}
+[35.616115] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/include/include/pointcloud_to_laserscan/visibility_control.h\n'}
+[35.616343] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/include/include/pointcloud_to_laserscan/laserscan_to_pointcloud_node.hpp\n'}
+[35.616558] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/include/include/pointcloud_to_laserscan/pointcloud_to_laserscan_node.hpp\n'}
+[35.616818] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/launch\n'}
+[35.616952] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/launch/sample_pointcloud_to_laserscan_launch.py\n'}
+[35.617076] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/launch/sample_laserscan_to_pointcloud_launch.py\n'}
+[35.617334] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/ament_index/resource_index/package_run_dependencies/pointcloud_to_laserscan\n'}
+[35.617606] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/ament_index/resource_index/parent_prefix_path/pointcloud_to_laserscan\n'}
+[35.617967] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/ament_prefix_path.sh\n'}
+[35.618281] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/ament_prefix_path.dsv\n'}
+[35.618558] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/path.sh\n'}
+[35.618873] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/environment/path.dsv\n'}
+[35.619153] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/local_setup.bash\n'}
+[35.619474] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/local_setup.sh\n'}
+[35.619680] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/local_setup.zsh\n'}
+[35.619936] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/local_setup.dsv\n'}
+[35.620205] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/package.dsv\n'}
+[35.620567] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/ament_index/resource_index/packages/pointcloud_to_laserscan\n'}
+[35.620933] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/ament_index/resource_index/rclcpp_components/pointcloud_to_laserscan\n'}
+[35.621291] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/cmake/pointcloud_to_laserscanConfig.cmake\n'}
+[35.621790] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/cmake/pointcloud_to_laserscanConfig-version.cmake\n'}
+[35.622040] (pointcloud_to_laserscan) StdoutLine: {'line': b'-- Installing: /home/unitree/ayapov_ws/install/pointcloud_to_laserscan/share/pointcloud_to_laserscan/package.xml\n'}
+[35.627176] (pointcloud_to_laserscan) CommandEnded: {'returncode': 0}
+[35.632367] (-) TimerEvent: {}
+[35.741548] (-) TimerEvent: {}
+[35.842302] (-) TimerEvent: {}
+[35.943996] (-) TimerEvent: {}
+[36.045137] (-) TimerEvent: {}
+[36.146109] (-) TimerEvent: {}
+[36.247859] (-) TimerEvent: {}
+[36.349332] (-) TimerEvent: {}
+[36.451865] (-) TimerEvent: {}
+[36.547806] (pointcloud_to_laserscan) JobEnded: {'identifier': 'pointcloud_to_laserscan', 'rc': 0}
+[36.549911] (-) EventReactorShutdown: {}

@@ -1,0 +1,55 @@
+[2.269s] Invoking command in '/home/unitree/ayapov_ws/src/go2_vision': PYTHONPATH=/home/unitree/ayapov_ws/build/go2_vision/prefix_override:/home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/go2_vision build --build-base /home/unitree/ayapov_ws/build/go2_vision/build install --record /home/unitree/ayapov_ws/build/go2_vision/install.log --install-scripts $base/lib/go2_vision --single-version-externally-managed
+[2.576s] /home/unitree/.local/lib/python3.8/site-packages/setuptools/dist.py:476: SetuptoolsDeprecationWarning: Invalid dash-separated options
+[2.576s] !!
+[2.577s] 
+[2.577s]         ********************************************************************************
+[2.577s]         Usage of dash-separated 'script-dir' will not be supported in future
+[2.577s]         versions. Please use the underscore name 'script_dir' instead.
+[2.577s] 
+[2.577s]         This deprecation is overdue, please update your project and remove deprecated
+[2.578s]         calls to avoid build errors in the future.
+[2.578s] 
+[2.578s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[2.578s]         ********************************************************************************
+[2.578s] 
+[2.578s] !!
+[2.578s]   opt = self.warn_dash_deprecation(opt, section)
+[2.793s] running egg_info
+[2.824s] writing ../../build/go2_vision/go2_vision.egg-info/PKG-INFO
+[2.825s] writing dependency_links to ../../build/go2_vision/go2_vision.egg-info/dependency_links.txt
+[2.825s] writing entry points to ../../build/go2_vision/go2_vision.egg-info/entry_points.txt
+[2.826s] writing requirements to ../../build/go2_vision/go2_vision.egg-info/requires.txt
+[2.826s] writing top-level names to ../../build/go2_vision/go2_vision.egg-info/top_level.txt
+[3.109s] reading manifest file '../../build/go2_vision/go2_vision.egg-info/SOURCES.txt'
+[3.111s] writing manifest file '../../build/go2_vision/go2_vision.egg-info/SOURCES.txt'
+[3.111s] running build
+[3.111s] running build_py
+[3.112s] copying go2_vision/backpack_detector.py -> /home/unitree/ayapov_ws/build/go2_vision/build/lib/go2_vision
+[3.112s] copying go2_vision/__init__.py -> /home/unitree/ayapov_ws/build/go2_vision/build/lib/go2_vision
+[3.113s] running install
+[3.113s] /home/unitree/.local/lib/python3.8/site-packages/setuptools/_distutils/cmd.py:66: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+[3.113s] !!
+[3.113s] 
+[3.114s]         ********************************************************************************
+[3.114s]         Please avoid running ``setup.py`` directly.
+[3.114s]         Instead, use pypa/build, pypa/installer or other
+[3.114s]         standards-based tools.
+[3.114s] 
+[3.114s]         See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+[3.114s]         ********************************************************************************
+[3.115s] 
+[3.115s] !!
+[3.115s]   self.initialize_options()
+[3.124s] running install_lib
+[3.155s] copying /home/unitree/ayapov_ws/build/go2_vision/build/lib/go2_vision/backpack_detector.py -> /home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages/go2_vision
+[3.157s] byte-compiling /home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages/go2_vision/backpack_detector.py to backpack_detector.cpython-38.pyc
+[3.165s] running install_data
+[3.201s] copying resource/go2_vision -> /home/unitree/ayapov_ws/install/go2_vision/share/ament_index/resource_index/packages
+[3.201s] copying package.xml -> /home/unitree/ayapov_ws/install/go2_vision/share/go2_vision
+[3.202s] running install_egg_info
+[3.240s] removing '/home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages/go2_vision-0.0.1-py3.8.egg-info' (and everything under it)
+[3.241s] Copying ../../build/go2_vision/go2_vision.egg-info to /home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages/go2_vision-0.0.1-py3.8.egg-info
+[3.243s] running install_scripts
+[3.329s] Installing backpack_detector script to /home/unitree/ayapov_ws/install/go2_vision/lib/go2_vision
+[3.330s] writing list of installed files to '/home/unitree/ayapov_ws/build/go2_vision/install.log'
+[3.415s] Invoked command in '/home/unitree/ayapov_ws/src/go2_vision' returned '0': PYTHONPATH=/home/unitree/ayapov_ws/build/go2_vision/prefix_override:/home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/go2_vision build --build-base /home/unitree/ayapov_ws/build/go2_vision/build install --record /home/unitree/ayapov_ws/build/go2_vision/install.log --install-scripts $base/lib/go2_vision --single-version-externally-managed

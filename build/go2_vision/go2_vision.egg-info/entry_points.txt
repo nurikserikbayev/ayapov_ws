@@ -1,0 +1,2 @@
+[console_scripts]
+backpack_detector = go2_vision.backpack_detector:main

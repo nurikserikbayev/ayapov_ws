@@ -1,0 +1,904 @@
+[0.365s] Invoking command in '/home/unitree/ayapov_ws/build/go2_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/go2_ros2_sdk/go2_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/go2_interfaces
+[0.558s] -- The C compiler identification is GNU 9.4.0
+[0.707s] -- The CXX compiler identification is GNU 9.4.0
+[0.723s] -- Check for working C compiler: /usr/bin/cc
+[0.860s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.864s] -- Detecting C compiler ABI info
+[1.003s] -- Detecting C compiler ABI info - done
+[1.021s] -- Detecting C compile features
+[1.021s] -- Detecting C compile features - done
+[1.026s] -- Check for working CXX compiler: /usr/bin/c++
+[1.173s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.174s] -- Detecting CXX compiler ABI info
+[1.321s] -- Detecting CXX compiler ABI info - done
+[1.351s] -- Detecting CXX compile features
+[1.351s] -- Detecting CXX compile features - done
+[1.366s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.417s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.417s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.761s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.833s] -- Found geometry_msgs: 2.0.5 (/opt/ros/foxy/share/geometry_msgs/cmake)
+[1.904s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.921s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[2.097s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[2.156s] -- Found FastRTPS: /opt/ros/foxy/include  
+[2.314s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.469s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[2.538s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[3.121s] -- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+[3.581s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.782s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.833s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+[3.837s] -- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+[3.891s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+[3.891s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.892s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+[3.892s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so
+[3.931s] -- Found PythonExtra: .so  
+[4.133s] -- Configuring done
+[4.335s] -- Generating done
+[4.341s] -- Build files have been written to: /home/unitree/ayapov_ws/build/go2_interfaces
+[4.371s] Invoked command in '/home/unitree/ayapov_ws/build/go2_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/go2_ros2_sdk/go2_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/go2_interfaces
+[4.379s] Invoking command in '/home/unitree/ayapov_ws/build/go2_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/go2_interfaces -- -j4 -l4
+[4.491s] [  0%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.493s] [35m[1mScanning dependencies of target go2_interfaces__cpp[0m
+[4.521s] [  0%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[9.460s] [  0%] Built target go2_interfaces__cpp
+[9.497s] [  1%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[9.515s] [  2%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[9.561s] [  3%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[9.927s] [35m[1mScanning dependencies of target go2_interfaces__rosidl_generator_c[0m
+[9.988s] [  4%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/go2_cmd__functions.c.o[0m
+[10.108s] [  4%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/go2_state__functions.c.o[0m
+[10.223s] [  5%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/go2_move__functions.c.o[0m
+[10.326s] [  5%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/go2_rpy_cmd__functions.c.o[0m
+[10.434s] [  5%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/imu__functions.c.o[0m
+[10.540s] [  6%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/audio_data__functions.c.o[0m
+[10.643s] [  6%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/bms_cmd__functions.c.o[0m
+[10.744s] [  6%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/bms_state__functions.c.o[0m
+[10.851s] [  7%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/error__functions.c.o[0m
+[10.955s] [  7%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/go2_front_video_data__functions.c.o[0m
+[11.060s] [  7%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/height_map__functions.c.o[0m
+[11.169s] [  8%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/interface_config__functions.c.o[0m
+[11.270s] [  8%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/lidar_state__functions.c.o[0m
+[11.382s] [  9%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/low_cmd__functions.c.o[0m
+[11.498s] [  9%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/low_state__functions.c.o[0m
+[11.614s] [  9%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/motor_cmd__functions.c.o[0m
+[11.803s] [ 10%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/motor_cmds__functions.c.o[0m
+[12.033s] [ 10%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/motor_state__functions.c.o[0m
+[12.229s] [ 10%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/motor_states__functions.c.o[0m
+[12.349s] [ 11%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/path_point__functions.c.o[0m
+[12.513s] [ 11%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/req__functions.c.o[0m
+[12.633s] [ 12%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/res__functions.c.o[0m
+[12.743s] [ 12%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/sport_mode_cmd__functions.c.o[0m
+[12.856s] [ 12%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/sport_mode_state__functions.c.o[0m
+[12.931s] [35m[1mScanning dependencies of target go2_interfaces__rosidl_typesupport_cpp[0m
+[12.971s] [ 13%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/time_spec__functions.c.o[0m
+[12.980s] [ 13%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/go2_cmd__type_support.cpp.o[0m
+[13.071s] [ 13%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/uwb_state__functions.c.o[0m
+[13.177s] [ 13%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/uwb_switch__functions.c.o[0m
+[13.273s] [ 14%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/voxel_map_compressed__functions.c.o[0m
+[13.394s] [ 14%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/voxel_height_map_state__functions.c.o[0m
+[13.494s] [ 14%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/web_rtc_req__functions.c.o[0m
+[13.601s] [ 15%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/go2_interfaces/msg/detail/wireless_controller__functions.c.o[0m
+[13.657s] [ 15%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/go2_state__type_support.cpp.o[0m
+[13.701s] [ 15%] [32m[1mLinking C shared library libgo2_interfaces__rosidl_generator_c.so[0m
+[13.800s] [ 15%] Built target go2_interfaces__rosidl_generator_c
+[13.864s] [ 16%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[13.948s] [35m[1mScanning dependencies of target go2_interfaces__rosidl_typesupport_introspection_cpp[0m
+[13.999s] [ 16%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/go2_cmd__type_support.cpp.o[0m
+[14.300s] [ 17%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/go2_move__type_support.cpp.o[0m
+[14.561s] [35m[1mScanning dependencies of target go2_interfaces__rosidl_typesupport_fastrtps_cpp[0m
+[14.652s] [ 17%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/go2_cmd__type_support.cpp.o[0m
+[14.711s] [ 17%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/go2_state__type_support.cpp.o[0m
+[15.056s] [ 17%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/go2_rpy_cmd__type_support.cpp.o[0m
+[15.420s] [ 18%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/go2_move__type_support.cpp.o[0m
+[15.550s] [ 18%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/go2_state__type_support.cpp.o[0m
+[15.788s] [ 18%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/imu__type_support.cpp.o[0m
+[16.066s] [ 18%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/go2_rpy_cmd__type_support.cpp.o[0m
+[16.419s] [ 19%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/audio_data__type_support.cpp.o[0m
+[16.492s] [ 20%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/go2_move__type_support.cpp.o[0m
+[16.770s] [ 21%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/imu__type_support.cpp.o[0m
+[17.011s] [ 21%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/bms_cmd__type_support.cpp.o[0m
+[17.401s] [ 21%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/go2_rpy_cmd__type_support.cpp.o[0m
+[17.507s] [ 21%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/audio_data__type_support.cpp.o[0m
+[17.619s] [ 21%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/bms_state__type_support.cpp.o[0m
+[18.290s] [ 21%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/bms_cmd__type_support.cpp.o[0m
+[18.312s] [ 22%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/error__type_support.cpp.o[0m
+[18.339s] [ 22%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/imu__type_support.cpp.o[0m
+[18.682s] [35m[1mScanning dependencies of target go2_interfaces__rosidl_typesupport_introspection_c[0m
+[18.739s] [ 22%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/go2_cmd__type_support.c.o[0m
+[18.815s] [ 23%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/go2_state__type_support.c.o[0m
+[18.890s] [ 23%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/go2_move__type_support.c.o[0m
+[18.909s] [ 24%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/bms_state__type_support.cpp.o[0m
+[18.965s] [ 24%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/go2_rpy_cmd__type_support.c.o[0m
+[19.011s] [ 24%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/go2_front_video_data__type_support.cpp.o[0m
+[19.038s] [ 25%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/imu__type_support.c.o[0m
+[19.109s] [ 25%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/audio_data__type_support.c.o[0m
+[19.183s] [ 25%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/bms_cmd__type_support.c.o[0m
+[19.254s] [ 26%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/bms_state__type_support.c.o[0m
+[19.324s] [ 26%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/error__type_support.c.o[0m
+[19.342s] [ 27%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/audio_data__type_support.cpp.o[0m
+[19.393s] [ 27%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/go2_front_video_data__type_support.c.o[0m
+[19.466s] [ 28%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/height_map__type_support.c.o[0m
+[19.538s] [ 28%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/interface_config__type_support.c.o[0m
+[19.597s] [ 28%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/error__type_support.cpp.o[0m
+[19.608s] [ 29%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/lidar_state__type_support.c.o[0m
+[19.681s] [ 29%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/low_cmd__type_support.c.o[0m
+[19.755s] [ 29%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/low_state__type_support.c.o[0m
+[19.779s] [ 30%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/height_map__type_support.cpp.o[0m
+[19.832s] [ 31%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/motor_cmd__type_support.c.o[0m
+[19.901s] [ 31%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/motor_cmds__type_support.c.o[0m
+[19.975s] [ 31%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/motor_state__type_support.c.o[0m
+[20.044s] [ 32%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/motor_states__type_support.c.o[0m
+[20.118s] [ 32%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/path_point__type_support.c.o[0m
+[20.189s] [ 33%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/req__type_support.c.o[0m
+[20.221s] [ 33%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/go2_front_video_data__type_support.cpp.o[0m
+[20.264s] [ 33%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/res__type_support.c.o[0m
+[20.336s] [ 33%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/sport_mode_cmd__type_support.c.o[0m
+[20.372s] [ 33%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/bms_cmd__type_support.cpp.o[0m
+[20.411s] [ 34%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/sport_mode_state__type_support.c.o[0m
+[20.465s] [ 34%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/interface_config__type_support.cpp.o[0m
+[20.483s] [ 34%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/time_spec__type_support.c.o[0m
+[20.552s] [ 34%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/uwb_state__type_support.c.o[0m
+[20.621s] [ 35%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/uwb_switch__type_support.c.o[0m
+[20.693s] [ 35%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/voxel_map_compressed__type_support.c.o[0m
+[20.770s] [ 35%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/voxel_height_map_state__type_support.c.o[0m
+[20.936s] [ 36%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/web_rtc_req__type_support.c.o[0m
+[21.020s] [ 36%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_interfaces/msg/detail/wireless_controller__type_support.c.o[0m
+[21.055s] [ 37%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/height_map__type_support.cpp.o[0m
+[21.094s] [ 38%] [32m[1mLinking C shared library libgo2_interfaces__rosidl_typesupport_introspection_c.so[0m
+[21.190s] [ 38%] Built target go2_interfaces__rosidl_typesupport_introspection_c
+[21.197s] [ 38%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/lidar_state__type_support.cpp.o[0m
+[21.221s] [ 39%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[21.431s] [ 40%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/bms_state__type_support.cpp.o[0m
+[21.826s] [ 41%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/low_cmd__type_support.cpp.o[0m
+[21.835s] [ 41%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/interface_config__type_support.cpp.o[0m
+[22.344s] [ 41%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/error__type_support.cpp.o[0m
+[22.459s] [ 41%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/low_state__type_support.cpp.o[0m
+[22.542s] [ 41%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/lidar_state__type_support.cpp.o[0m
+[23.113s] [ 41%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/motor_cmd__type_support.cpp.o[0m
+[23.195s] [ 42%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/low_cmd__type_support.cpp.o[0m
+[23.213s] [ 42%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/go2_front_video_data__type_support.cpp.o[0m
+[23.753s] [ 43%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/motor_cmds__type_support.cpp.o[0m
+[24.032s] [ 43%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/low_state__type_support.cpp.o[0m
+[24.227s] [ 44%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/height_map__type_support.cpp.o[0m
+[24.383s] [ 44%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/motor_state__type_support.cpp.o[0m
+[24.556s] [35m[1mScanning dependencies of target go2_interfaces__rosidl_typesupport_c[0m
+[24.601s] [ 44%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/go2_cmd__type_support.cpp.o[0m
+[24.668s] [ 44%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/go2_state__type_support.cpp.o[0m
+[24.735s] [ 45%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/go2_move__type_support.cpp.o[0m
+[24.801s] [ 45%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/go2_rpy_cmd__type_support.cpp.o[0m
+[24.871s] [ 45%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/imu__type_support.cpp.o[0m
+[24.891s] [ 46%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/motor_cmd__type_support.cpp.o[0m
+[24.955s] [ 47%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/audio_data__type_support.cpp.o[0m
+[24.991s] [ 48%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/motor_states__type_support.cpp.o[0m
+[25.052s] [ 48%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/bms_cmd__type_support.cpp.o[0m
+[25.121s] [ 49%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/bms_state__type_support.cpp.o[0m
+[25.191s] [ 49%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/error__type_support.cpp.o[0m
+[25.253s] [ 49%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/interface_config__type_support.cpp.o[0m
+[25.261s] [ 49%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/go2_front_video_data__type_support.cpp.o[0m
+[25.330s] [ 50%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/height_map__type_support.cpp.o[0m
+[25.400s] [ 50%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/interface_config__type_support.cpp.o[0m
+[25.470s] [ 50%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/lidar_state__type_support.cpp.o[0m
+[25.538s] [ 51%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/low_cmd__type_support.cpp.o[0m
+[25.580s] [ 51%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/motor_cmds__type_support.cpp.o[0m
+[25.611s] [ 51%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/low_state__type_support.cpp.o[0m
+[25.652s] [ 51%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/path_point__type_support.cpp.o[0m
+[25.685s] [ 51%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/motor_cmd__type_support.cpp.o[0m
+[25.755s] [ 52%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/motor_cmds__type_support.cpp.o[0m
+[25.825s] [ 52%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/motor_state__type_support.cpp.o[0m
+[25.896s] [ 53%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/motor_states__type_support.cpp.o[0m
+[25.968s] [ 53%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/path_point__type_support.cpp.o[0m
+[26.038s] [ 53%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/req__type_support.cpp.o[0m
+[26.111s] [ 54%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/res__type_support.cpp.o[0m
+[26.170s] [ 54%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/lidar_state__type_support.cpp.o[0m
+[26.194s] [ 54%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/sport_mode_cmd__type_support.cpp.o[0m
+[26.268s] [ 54%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/sport_mode_state__type_support.cpp.o[0m
+[26.280s] [ 54%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/req__type_support.cpp.o[0m
+[26.347s] [ 55%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/time_spec__type_support.cpp.o[0m
+[26.362s] [ 55%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/motor_state__type_support.cpp.o[0m
+[26.418s] [ 55%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/uwb_state__type_support.cpp.o[0m
+[26.490s] [ 56%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/uwb_switch__type_support.cpp.o[0m
+[26.562s] [ 56%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/voxel_map_compressed__type_support.cpp.o[0m
+[26.631s] [ 56%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/voxel_height_map_state__type_support.cpp.o[0m
+[26.704s] [ 57%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/web_rtc_req__type_support.cpp.o[0m
+[26.777s] [ 57%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_interfaces/msg/wireless_controller__type_support.cpp.o[0m
+[26.845s] [ 57%] [32m[1mLinking CXX shared library libgo2_interfaces__rosidl_typesupport_c.so[0m
+[26.936s] [ 58%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/res__type_support.cpp.o[0m
+[26.961s] [ 58%] Built target go2_interfaces__rosidl_typesupport_c
+[26.992s] [ 59%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/motor_states__type_support.cpp.o[0m
+[27.015s] [ 59%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/path_point__type_support.cpp.o[0m
+[27.157s] [ 60%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/low_cmd__type_support.cpp.o[0m
+[27.574s] [ 60%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/sport_mode_cmd__type_support.cpp.o[0m
+[27.631s] [ 60%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/sport_mode_state__type_support.cpp.o[0m
+[27.810s] [ 60%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/req__type_support.cpp.o[0m
+[28.168s] [ 60%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/low_state__type_support.cpp.o[0m
+[28.195s] [ 61%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/time_spec__type_support.cpp.o[0m
+[28.256s] [ 61%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/uwb_state__type_support.cpp.o[0m
+[28.480s] [ 62%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/res__type_support.cpp.o[0m
+[28.943s] [ 62%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/sport_mode_cmd__type_support.cpp.o[0m
+[28.969s] [ 62%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/uwb_switch__type_support.cpp.o[0m
+[29.177s] [ 63%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/motor_cmd__type_support.cpp.o[0m
+[29.308s] [ 63%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/motor_cmds__type_support.cpp.o[0m
+[29.783s] [ 64%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/voxel_map_compressed__type_support.cpp.o[0m
+[29.854s] [ 65%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/sport_mode_state__type_support.cpp.o[0m
+[30.280s] [ 65%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/motor_state__type_support.cpp.o[0m
+[30.495s] [ 66%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/motor_states__type_support.cpp.o[0m
+[30.586s] [ 66%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/voxel_height_map_state__type_support.cpp.o[0m
+[30.709s] [ 66%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/time_spec__type_support.cpp.o[0m
+[31.232s] [ 67%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/web_rtc_req__type_support.cpp.o[0m
+[31.273s] [ 67%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_interfaces/msg/wireless_controller__type_support.cpp.o[0m
+[31.345s] [ 67%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/uwb_state__type_support.cpp.o[0m
+[31.498s] [ 67%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/path_point__type_support.cpp.o[0m
+[31.874s] [ 67%] [32m[1mLinking CXX shared library libgo2_interfaces__rosidl_typesupport_cpp.so[0m
+[31.877s] [ 68%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/uwb_switch__type_support.cpp.o[0m
+[31.982s] [ 68%] Built target go2_interfaces__rosidl_typesupport_cpp
+[32.007s] [ 68%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/req__type_support.cpp.o[0m
+[32.015s] [ 68%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/voxel_map_compressed__type_support.cpp.o[0m
+[32.400s] [ 68%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/voxel_height_map_state__type_support.cpp.o[0m
+[32.517s] [ 69%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/res__type_support.cpp.o[0m
+[32.804s] [ 70%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/web_rtc_req__type_support.cpp.o[0m
+[33.053s] [ 70%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_interfaces/msg/detail/wireless_controller__type_support.cpp.o[0m
+[33.068s] [ 70%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/sport_mode_cmd__type_support.cpp.o[0m
+[33.538s] [ 70%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/sport_mode_state__type_support.cpp.o[0m
+[33.657s] [ 71%] [32m[1mLinking CXX shared library libgo2_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[33.694s] [ 72%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/time_spec__type_support.cpp.o[0m
+[33.880s] [ 72%] Built target go2_interfaces__rosidl_typesupport_introspection_cpp
+[33.910s] [ 72%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/uwb_state__type_support.cpp.o[0m
+[34.005s] [ 73%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/uwb_switch__type_support.cpp.o[0m
+[34.789s] [ 73%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/voxel_map_compressed__type_support.cpp.o[0m
+[34.811s] [ 73%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/voxel_height_map_state__type_support.cpp.o[0m
+[35.040s] [ 74%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/web_rtc_req__type_support.cpp.o[0m
+[35.085s] [ 74%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_interfaces/msg/detail/dds_fastrtps/wireless_controller__type_support.cpp.o[0m
+[36.130s] [ 74%] [32m[1mLinking CXX shared library libgo2_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[36.337s] [ 74%] Built target go2_interfaces__rosidl_typesupport_fastrtps_cpp
+[36.362s] [ 75%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[39.762s] [35m[1mScanning dependencies of target go2_interfaces__rosidl_typesupport_fastrtps_c[0m
+[39.846s] [ 76%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/go2_state__type_support_c.cpp.o[0m
+[39.846s] [ 76%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/go2_rpy_cmd__type_support_c.cpp.o[0m
+[39.846s] [ 76%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/go2_cmd__type_support_c.cpp.o[0m
+[39.846s] [ 76%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/go2_move__type_support_c.cpp.o[0m
+[40.620s] [ 77%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/imu__type_support_c.cpp.o[0m
+[40.662s] [ 77%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/audio_data__type_support_c.cpp.o[0m
+[40.688s] [ 77%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/bms_cmd__type_support_c.cpp.o[0m
+[40.716s] [ 78%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/bms_state__type_support_c.cpp.o[0m
+[41.475s] [ 78%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/go2_front_video_data__type_support_c.cpp.o[0m
+[41.486s] [ 79%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/error__type_support_c.cpp.o[0m
+[41.486s] [ 79%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/height_map__type_support_c.cpp.o[0m
+[41.568s] [ 79%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/interface_config__type_support_c.cpp.o[0m
+[42.307s] [ 79%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/lidar_state__type_support_c.cpp.o[0m
+[42.339s] [ 80%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/low_cmd__type_support_c.cpp.o[0m
+[42.395s] [ 80%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/low_state__type_support_c.cpp.o[0m
+[42.499s] [ 81%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/motor_cmd__type_support_c.cpp.o[0m
+[43.108s] [ 81%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/motor_cmds__type_support_c.cpp.o[0m
+[43.175s] [ 81%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/motor_state__type_support_c.cpp.o[0m
+[43.237s] [ 82%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/motor_states__type_support_c.cpp.o[0m
+[43.285s] [ 82%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/path_point__type_support_c.cpp.o[0m
+[43.934s] [ 82%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/req__type_support_c.cpp.o[0m
+[43.957s] [ 83%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/res__type_support_c.cpp.o[0m
+[44.014s] [ 83%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/sport_mode_cmd__type_support_c.cpp.o[0m
+[44.167s] [ 84%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/sport_mode_state__type_support_c.cpp.o[0m
+[44.698s] [ 84%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/time_spec__type_support_c.cpp.o[0m
+[44.763s] [ 84%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/uwb_state__type_support_c.cpp.o[0m
+[45.027s] [ 85%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/uwb_switch__type_support_c.cpp.o[0m
+[45.055s] [ 85%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/voxel_map_compressed__type_support_c.cpp.o[0m
+[45.460s] [ 85%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/voxel_height_map_state__type_support_c.cpp.o[0m
+[45.645s] [ 86%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/web_rtc_req__type_support_c.cpp.o[0m
+[45.810s] [ 86%] [32mBuilding CXX object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_interfaces/msg/detail/wireless_controller__type_support_c.cpp.o[0m
+[46.542s] [ 86%] [32m[1mLinking CXX shared library libgo2_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[46.756s] [ 86%] Built target go2_interfaces__rosidl_typesupport_fastrtps_c
+[46.793s] [35m[1mScanning dependencies of target go2_interfaces[0m
+[46.822s] [ 86%] Built target go2_interfaces
+[46.854s] [35m[1mScanning dependencies of target go2_interfaces__py[0m
+[46.884s] [ 86%] [34m[1mGenerating Python code for ROS interfaces[0m
+[58.657s] [ 86%] Built target go2_interfaces__py
+[58.680s] [35m[1mScanning dependencies of target go2_interfaces__python[0m
+[58.821s] [ 88%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_go2_move_s.c.o[0m
+[58.822s] [ 88%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_go2_state_s.c.o[0m
+[58.822s] [ 88%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_go2_cmd_s.c.o[0m
+[58.822s] [ 88%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_go2_rpy_cmd_s.c.o[0m
+[59.005s] [ 88%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_imu_s.c.o[0m
+[59.014s] [ 89%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_audio_data_s.c.o[0m
+[59.014s] [ 89%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_bms_cmd_s.c.o[0m
+[59.066s] [ 89%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_bms_state_s.c.o[0m
+[59.206s] [ 90%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_error_s.c.o[0m
+[59.219s] [ 90%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_height_map_s.c.o[0m
+[59.220s] [ 90%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_go2_front_video_data_s.c.o[0m
+[59.295s] [ 91%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_interface_config_s.c.o[0m
+[59.401s] [ 91%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_lidar_state_s.c.o[0m
+[59.418s] [ 91%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_low_cmd_s.c.o[0m
+[59.440s] [ 92%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_low_state_s.c.o[0m
+[59.504s] [ 92%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_motor_cmd_s.c.o[0m
+[59.631s] [ 93%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_motor_cmds_s.c.o[0m
+[59.659s] [ 93%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_motor_state_s.c.o[0m
+[59.710s] [ 93%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_motor_states_s.c.o[0m
+[59.714s] [ 94%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_path_point_s.c.o[0m
+[59.825s] [ 94%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_req_s.c.o[0m
+[59.886s] [ 94%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_res_s.c.o[0m
+[59.906s] [ 95%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_sport_mode_state_s.c.o[0m
+[59.907s] [ 95%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_sport_mode_cmd_s.c.o[0m
+[60.012s] [ 95%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_time_spec_s.c.o[0m
+[60.091s] [ 96%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_uwb_state_s.c.o[0m
+[60.159s] [ 96%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_uwb_switch_s.c.o[0m
+[60.167s] [ 97%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_voxel_map_compressed_s.c.o[0m
+[60.197s] [ 97%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_voxel_height_map_state_s.c.o[0m
+[60.310s] [ 97%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_web_rtc_req_s.c.o[0m
+[60.363s] [ 98%] [32mBuilding C object CMakeFiles/go2_interfaces__python.dir/rosidl_generator_py/go2_interfaces/msg/_wireless_controller_s.c.o[0m
+[60.535s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/go2_interfaces/libgo2_interfaces__python.so[0m
+[60.635s] [ 98%] Built target go2_interfaces__python
+[60.657s] [35m[1mScanning dependencies of target go2_interfaces__rosidl_typesupport_c__pyext[0m
+[60.657s] [35m[1mScanning dependencies of target go2_interfaces__rosidl_typesupport_fastrtps_c__pyext[0m
+[60.658s] [35m[1mScanning dependencies of target go2_interfaces__rosidl_typesupport_introspection_c__pyext[0m
+[60.703s] [ 98%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/go2_interfaces/_go2_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[60.703s] [ 99%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/go2_interfaces/_go2_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[60.712s] [100%] [32mBuilding C object CMakeFiles/go2_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/go2_interfaces/_go2_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[61.046s] [100%] [32m[1mLinking C shared library rosidl_generator_py/go2_interfaces/go2_interfaces_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so[0m
+[61.047s] [100%] [32m[1mLinking C shared library rosidl_generator_py/go2_interfaces/go2_interfaces_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so[0m
+[61.061s] [100%] [32m[1mLinking CXX shared library rosidl_generator_py/go2_interfaces/go2_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so[0m
+[61.132s] [100%] Built target go2_interfaces__rosidl_typesupport_c__pyext
+[61.135s] [100%] Built target go2_interfaces__rosidl_typesupport_introspection_c__pyext
+[61.213s] [100%] Built target go2_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[61.242s] Invoked command in '/home/unitree/ayapov_ws/build/go2_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/go2_interfaces -- -j4 -l4
+[62.165s] Invoking command in '/home/unitree/ayapov_ws/build/go2_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/go2_interfaces
+[62.185s] -- Install configuration: ""
+[62.186s] -- Execute custom install script
+[62.187s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/ament_index/resource_index/rosidl_interfaces/go2_interfaces
+[62.210s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/audio_data.h
+[62.229s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/bms_cmd.h
+[62.249s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/bms_state.h
+[62.270s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/audio_data__functions.h
+[62.291s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/audio_data__struct.h
+[62.311s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/audio_data__type_support.h
+[62.332s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_cmd__functions.h
+[62.352s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_cmd__struct.h
+[62.374s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_cmd__type_support.h
+[62.393s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_state__functions.h
+[62.412s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_state__struct.h
+[62.433s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_state__type_support.h
+[62.452s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/error__functions.h
+[62.475s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/error__struct.h
+[62.494s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/error__type_support.h
+[62.514s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_cmd__functions.h
+[62.535s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_cmd__struct.h
+[62.556s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_cmd__type_support.h
+[62.576s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_front_video_data__functions.h
+[62.598s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_front_video_data__struct.h
+[62.618s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_front_video_data__type_support.h
+[62.639s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_move__functions.h
+[62.659s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_move__struct.h
+[62.680s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_move__type_support.h
+[62.700s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_rpy_cmd__functions.h
+[62.722s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_rpy_cmd__struct.h
+[62.742s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_rpy_cmd__type_support.h
+[62.763s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_state__functions.h
+[62.784s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_state__struct.h
+[62.804s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_state__type_support.h
+[62.824s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/height_map__functions.h
+[62.845s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/height_map__struct.h
+[62.867s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/height_map__type_support.h
+[62.887s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/imu__functions.h
+[62.908s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/imu__struct.h
+[62.929s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/imu__type_support.h
+[62.949s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/interface_config__functions.h
+[62.972s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/interface_config__struct.h
+[62.992s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/interface_config__type_support.h
+[63.014s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/lidar_state__functions.h
+[63.034s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/lidar_state__struct.h
+[63.054s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/lidar_state__type_support.h
+[63.074s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_cmd__functions.h
+[63.095s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_cmd__struct.h
+[63.115s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_cmd__type_support.h
+[63.136s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_state__functions.h
+[63.156s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_state__struct.h
+[63.177s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_state__type_support.h
+[63.198s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmd__functions.h
+[63.218s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmd__struct.h
+[63.238s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmd__type_support.h
+[63.261s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmds__functions.h
+[63.281s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmds__struct.h
+[63.302s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmds__type_support.h
+[63.322s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_state__functions.h
+[63.342s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_state__struct.h
+[63.365s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_state__type_support.h
+[63.386s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_states__functions.h
+[63.407s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_states__struct.h
+[63.426s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_states__type_support.h
+[63.446s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/path_point__functions.h
+[63.467s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/path_point__struct.h
+[63.487s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/path_point__type_support.h
+[63.508s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/req__functions.h
+[63.527s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/req__struct.h
+[63.547s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/req__type_support.h
+[63.568s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/res__functions.h
+[63.588s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/res__struct.h
+[63.608s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/res__type_support.h
+[63.628s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_cmd__functions.h
+[63.649s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_cmd__struct.h
+[63.669s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_cmd__type_support.h
+[63.690s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_state__functions.h
+[63.710s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_state__struct.h
+[63.730s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_state__type_support.h
+[63.750s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/time_spec__functions.h
+[63.771s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/time_spec__struct.h
+[63.791s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/time_spec__type_support.h
+[63.811s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_state__functions.h
+[63.832s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_state__struct.h
+[63.853s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_state__type_support.h
+[63.874s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_switch__functions.h
+[63.894s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_switch__struct.h
+[63.915s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_switch__type_support.h
+[63.935s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_height_map_state__functions.h
+[63.956s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_height_map_state__struct.h
+[63.977s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_height_map_state__type_support.h
+[63.996s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_map_compressed__functions.h
+[64.016s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_map_compressed__struct.h
+[64.034s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_map_compressed__type_support.h
+[64.053s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/web_rtc_req__functions.h
+[64.074s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/web_rtc_req__struct.h
+[64.094s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/web_rtc_req__type_support.h
+[64.114s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/wireless_controller__functions.h
+[64.134s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/wireless_controller__struct.h
+[64.154s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/wireless_controller__type_support.h
+[64.175s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/error.h
+[64.195s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/go2_cmd.h
+[64.215s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/go2_front_video_data.h
+[64.234s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/go2_move.h
+[64.254s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/go2_rpy_cmd.h
+[64.276s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/go2_state.h
+[64.296s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/height_map.h
+[64.315s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/imu.h
+[64.336s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/interface_config.h
+[64.356s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/lidar_state.h
+[64.378s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/low_cmd.h
+[64.403s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/low_state.h
+[64.431s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/motor_cmd.h
+[64.453s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/motor_cmds.h
+[64.475s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/motor_state.h
+[64.498s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/motor_states.h
+[64.521s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/path_point.h
+[64.541s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/req.h
+[64.562s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/res.h
+[64.583s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/rosidl_generator_c__visibility_control.h
+[64.609s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/sport_mode_cmd.h
+[64.636s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/sport_mode_state.h
+[64.657s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/time_spec.h
+[64.678s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/uwb_state.h
+[64.700s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/uwb_switch.h
+[64.723s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/voxel_height_map_state.h
+[64.746s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/voxel_map_compressed.h
+[64.767s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/web_rtc_req.h
+[64.789s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/wireless_controller.h
+[64.811s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/environment/library_path.sh
+[64.834s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/environment/library_path.dsv
+[64.860s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/audio_data__rosidl_typesupport_fastrtps_c.h
+[64.881s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_cmd__rosidl_typesupport_fastrtps_c.h
+[64.901s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_state__rosidl_typesupport_fastrtps_c.h
+[64.921s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/error__rosidl_typesupport_fastrtps_c.h
+[64.941s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_cmd__rosidl_typesupport_fastrtps_c.h
+[64.963s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_front_video_data__rosidl_typesupport_fastrtps_c.h
+[64.983s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_move__rosidl_typesupport_fastrtps_c.h
+[65.003s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_rpy_cmd__rosidl_typesupport_fastrtps_c.h
+[65.024s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_state__rosidl_typesupport_fastrtps_c.h
+[65.045s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/height_map__rosidl_typesupport_fastrtps_c.h
+[65.066s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/imu__rosidl_typesupport_fastrtps_c.h
+[65.087s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/interface_config__rosidl_typesupport_fastrtps_c.h
+[65.108s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/lidar_state__rosidl_typesupport_fastrtps_c.h
+[65.127s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_cmd__rosidl_typesupport_fastrtps_c.h
+[65.146s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_state__rosidl_typesupport_fastrtps_c.h
+[65.167s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmd__rosidl_typesupport_fastrtps_c.h
+[65.187s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmds__rosidl_typesupport_fastrtps_c.h
+[65.206s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_state__rosidl_typesupport_fastrtps_c.h
+[65.226s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_states__rosidl_typesupport_fastrtps_c.h
+[65.247s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/path_point__rosidl_typesupport_fastrtps_c.h
+[65.267s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/req__rosidl_typesupport_fastrtps_c.h
+[65.287s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/res__rosidl_typesupport_fastrtps_c.h
+[65.307s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_cmd__rosidl_typesupport_fastrtps_c.h
+[65.327s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_state__rosidl_typesupport_fastrtps_c.h
+[65.348s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/time_spec__rosidl_typesupport_fastrtps_c.h
+[65.369s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_state__rosidl_typesupport_fastrtps_c.h
+[65.390s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_switch__rosidl_typesupport_fastrtps_c.h
+[65.410s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_height_map_state__rosidl_typesupport_fastrtps_c.h
+[65.431s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_map_compressed__rosidl_typesupport_fastrtps_c.h
+[65.451s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/web_rtc_req__rosidl_typesupport_fastrtps_c.h
+[65.471s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/wireless_controller__rosidl_typesupport_fastrtps_c.h
+[65.492s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[65.513s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__rosidl_typesupport_fastrtps_c.so
+[65.536s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/audio_data__rosidl_typesupport_fastrtps_cpp.hpp
+[65.556s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[65.576s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_state__rosidl_typesupport_fastrtps_cpp.hpp
+[65.596s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/error__rosidl_typesupport_fastrtps_cpp.hpp
+[65.615s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[65.635s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_front_video_data__rosidl_typesupport_fastrtps_cpp.hpp
+[65.654s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_move__rosidl_typesupport_fastrtps_cpp.hpp
+[65.674s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_rpy_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[65.693s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_state__rosidl_typesupport_fastrtps_cpp.hpp
+[65.713s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/height_map__rosidl_typesupport_fastrtps_cpp.hpp
+[65.734s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/imu__rosidl_typesupport_fastrtps_cpp.hpp
+[65.754s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/interface_config__rosidl_typesupport_fastrtps_cpp.hpp
+[65.775s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/lidar_state__rosidl_typesupport_fastrtps_cpp.hpp
+[65.796s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[65.816s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_state__rosidl_typesupport_fastrtps_cpp.hpp
+[65.836s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[65.858s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmds__rosidl_typesupport_fastrtps_cpp.hpp
+[65.878s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_state__rosidl_typesupport_fastrtps_cpp.hpp
+[65.899s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_states__rosidl_typesupport_fastrtps_cpp.hpp
+[65.919s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/path_point__rosidl_typesupport_fastrtps_cpp.hpp
+[65.938s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/req__rosidl_typesupport_fastrtps_cpp.hpp
+[65.958s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/res__rosidl_typesupport_fastrtps_cpp.hpp
+[65.979s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[65.999s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_state__rosidl_typesupport_fastrtps_cpp.hpp
+[66.020s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/time_spec__rosidl_typesupport_fastrtps_cpp.hpp
+[66.040s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_state__rosidl_typesupport_fastrtps_cpp.hpp
+[66.060s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_switch__rosidl_typesupport_fastrtps_cpp.hpp
+[66.080s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_height_map_state__rosidl_typesupport_fastrtps_cpp.hpp
+[66.099s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_map_compressed__rosidl_typesupport_fastrtps_cpp.hpp
+[66.119s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/web_rtc_req__rosidl_typesupport_fastrtps_cpp.hpp
+[66.138s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/wireless_controller__rosidl_typesupport_fastrtps_cpp.hpp
+[66.159s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[66.181s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[66.203s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/audio_data__rosidl_typesupport_introspection_c.h
+[66.223s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_cmd__rosidl_typesupport_introspection_c.h
+[66.243s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_state__rosidl_typesupport_introspection_c.h
+[66.264s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/error__rosidl_typesupport_introspection_c.h
+[66.285s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_cmd__rosidl_typesupport_introspection_c.h
+[66.305s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_front_video_data__rosidl_typesupport_introspection_c.h
+[66.326s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_move__rosidl_typesupport_introspection_c.h
+[66.346s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_rpy_cmd__rosidl_typesupport_introspection_c.h
+[66.367s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_state__rosidl_typesupport_introspection_c.h
+[66.388s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/height_map__rosidl_typesupport_introspection_c.h
+[66.409s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/imu__rosidl_typesupport_introspection_c.h
+[66.429s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/interface_config__rosidl_typesupport_introspection_c.h
+[66.449s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/lidar_state__rosidl_typesupport_introspection_c.h
+[66.470s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_cmd__rosidl_typesupport_introspection_c.h
+[66.491s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_state__rosidl_typesupport_introspection_c.h
+[66.511s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmd__rosidl_typesupport_introspection_c.h
+[66.530s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmds__rosidl_typesupport_introspection_c.h
+[66.550s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_state__rosidl_typesupport_introspection_c.h
+[66.571s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_states__rosidl_typesupport_introspection_c.h
+[66.591s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/path_point__rosidl_typesupport_introspection_c.h
+[66.611s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/req__rosidl_typesupport_introspection_c.h
+[66.631s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/res__rosidl_typesupport_introspection_c.h
+[66.650s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_cmd__rosidl_typesupport_introspection_c.h
+[66.671s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_state__rosidl_typesupport_introspection_c.h
+[66.692s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/time_spec__rosidl_typesupport_introspection_c.h
+[66.712s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_state__rosidl_typesupport_introspection_c.h
+[66.732s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_switch__rosidl_typesupport_introspection_c.h
+[66.752s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_height_map_state__rosidl_typesupport_introspection_c.h
+[66.774s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_map_compressed__rosidl_typesupport_introspection_c.h
+[66.794s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/web_rtc_req__rosidl_typesupport_introspection_c.h
+[66.815s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/wireless_controller__rosidl_typesupport_introspection_c.h
+[66.835s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[66.861s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/audio_data.hpp
+[66.881s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/bms_cmd.hpp
+[66.900s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/bms_state.hpp
+[66.922s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/audio_data__builder.hpp
+[66.942s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/audio_data__struct.hpp
+[66.962s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/audio_data__traits.hpp
+[66.983s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/audio_data__type_support.hpp
+[67.004s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_cmd__builder.hpp
+[67.026s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_cmd__struct.hpp
+[67.048s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_cmd__traits.hpp
+[67.075s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_cmd__type_support.hpp
+[67.107s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_state__builder.hpp
+[67.134s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_state__struct.hpp
+[67.158s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_state__traits.hpp
+[67.182s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_state__type_support.hpp
+[67.209s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/error__builder.hpp
+[67.234s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/error__struct.hpp
+[67.254s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/error__traits.hpp
+[67.275s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/error__type_support.hpp
+[67.295s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_cmd__builder.hpp
+[67.315s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_cmd__struct.hpp
+[67.335s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_cmd__traits.hpp
+[67.355s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_cmd__type_support.hpp
+[67.376s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_front_video_data__builder.hpp
+[67.396s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_front_video_data__struct.hpp
+[67.417s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_front_video_data__traits.hpp
+[67.437s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_front_video_data__type_support.hpp
+[67.458s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_move__builder.hpp
+[67.479s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_move__struct.hpp
+[67.499s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_move__traits.hpp
+[67.519s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_move__type_support.hpp
+[67.539s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_rpy_cmd__builder.hpp
+[67.560s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_rpy_cmd__struct.hpp
+[67.580s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_rpy_cmd__traits.hpp
+[67.603s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_rpy_cmd__type_support.hpp
+[67.624s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_state__builder.hpp
+[67.644s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_state__struct.hpp
+[67.664s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_state__traits.hpp
+[67.684s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_state__type_support.hpp
+[67.703s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/height_map__builder.hpp
+[67.722s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/height_map__struct.hpp
+[67.742s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/height_map__traits.hpp
+[67.761s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/height_map__type_support.hpp
+[67.782s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/imu__builder.hpp
+[67.801s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/imu__struct.hpp
+[67.820s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/imu__traits.hpp
+[67.840s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/imu__type_support.hpp
+[67.860s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/interface_config__builder.hpp
+[67.881s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/interface_config__struct.hpp
+[67.902s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/interface_config__traits.hpp
+[67.922s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/interface_config__type_support.hpp
+[67.942s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/lidar_state__builder.hpp
+[67.962s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/lidar_state__struct.hpp
+[67.983s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/lidar_state__traits.hpp
+[68.003s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/lidar_state__type_support.hpp
+[68.023s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_cmd__builder.hpp
+[68.043s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_cmd__struct.hpp
+[68.064s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_cmd__traits.hpp
+[68.085s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_cmd__type_support.hpp
+[68.106s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_state__builder.hpp
+[68.126s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_state__struct.hpp
+[68.147s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_state__traits.hpp
+[68.167s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_state__type_support.hpp
+[68.186s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmd__builder.hpp
+[68.206s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmd__struct.hpp
+[68.226s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmd__traits.hpp
+[68.246s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmd__type_support.hpp
+[68.268s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmds__builder.hpp
+[68.288s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmds__struct.hpp
+[68.308s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmds__traits.hpp
+[68.328s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmds__type_support.hpp
+[68.349s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_state__builder.hpp
+[68.369s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_state__struct.hpp
+[68.390s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_state__traits.hpp
+[68.411s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_state__type_support.hpp
+[68.431s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_states__builder.hpp
+[68.451s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_states__struct.hpp
+[68.472s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_states__traits.hpp
+[68.493s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_states__type_support.hpp
+[68.512s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/path_point__builder.hpp
+[68.531s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/path_point__struct.hpp
+[68.552s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/path_point__traits.hpp
+[68.572s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/path_point__type_support.hpp
+[68.592s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/req__builder.hpp
+[68.611s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/req__struct.hpp
+[68.631s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/req__traits.hpp
+[68.650s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/req__type_support.hpp
+[68.670s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/res__builder.hpp
+[68.691s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/res__struct.hpp
+[68.711s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/res__traits.hpp
+[68.730s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/res__type_support.hpp
+[68.750s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_cmd__builder.hpp
+[68.771s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_cmd__struct.hpp
+[68.791s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_cmd__traits.hpp
+[68.811s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_cmd__type_support.hpp
+[68.832s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_state__builder.hpp
+[68.852s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_state__struct.hpp
+[68.871s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_state__traits.hpp
+[68.891s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_state__type_support.hpp
+[68.911s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/time_spec__builder.hpp
+[68.931s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/time_spec__struct.hpp
+[68.951s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/time_spec__traits.hpp
+[68.971s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/time_spec__type_support.hpp
+[68.992s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_state__builder.hpp
+[69.012s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_state__struct.hpp
+[69.032s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_state__traits.hpp
+[69.052s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_state__type_support.hpp
+[69.072s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_switch__builder.hpp
+[69.093s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_switch__struct.hpp
+[69.113s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_switch__traits.hpp
+[69.133s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_switch__type_support.hpp
+[69.154s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_height_map_state__builder.hpp
+[69.175s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_height_map_state__struct.hpp
+[69.196s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_height_map_state__traits.hpp
+[69.216s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_height_map_state__type_support.hpp
+[69.237s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_map_compressed__builder.hpp
+[69.258s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_map_compressed__struct.hpp
+[69.278s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_map_compressed__traits.hpp
+[69.299s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_map_compressed__type_support.hpp
+[69.319s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/web_rtc_req__builder.hpp
+[69.339s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/web_rtc_req__struct.hpp
+[69.359s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/web_rtc_req__traits.hpp
+[69.379s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/web_rtc_req__type_support.hpp
+[69.398s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/wireless_controller__builder.hpp
+[69.417s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/wireless_controller__struct.hpp
+[69.436s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/wireless_controller__traits.hpp
+[69.456s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/wireless_controller__type_support.hpp
+[69.476s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/error.hpp
+[69.495s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/go2_cmd.hpp
+[69.515s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/go2_front_video_data.hpp
+[69.535s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/go2_move.hpp
+[69.553s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/go2_rpy_cmd.hpp
+[69.573s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/go2_state.hpp
+[69.593s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/height_map.hpp
+[69.613s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/imu.hpp
+[69.633s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/interface_config.hpp
+[69.653s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/lidar_state.hpp
+[69.674s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/low_cmd.hpp
+[69.695s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/low_state.hpp
+[69.716s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/motor_cmd.hpp
+[69.736s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/motor_cmds.hpp
+[69.756s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/motor_state.hpp
+[69.776s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/motor_states.hpp
+[69.796s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/path_point.hpp
+[69.815s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/req.hpp
+[69.834s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/res.hpp
+[69.853s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[69.873s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/sport_mode_cmd.hpp
+[69.892s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/sport_mode_state.hpp
+[69.912s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/time_spec.hpp
+[69.932s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/uwb_state.hpp
+[69.952s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/uwb_switch.hpp
+[69.973s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/voxel_height_map_state.hpp
+[69.993s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/voxel_map_compressed.hpp
+[70.014s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/web_rtc_req.hpp
+[70.033s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/wireless_controller.hpp
+[70.055s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/audio_data__rosidl_typesupport_introspection_cpp.hpp
+[70.075s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_cmd__rosidl_typesupport_introspection_cpp.hpp
+[70.096s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/bms_state__rosidl_typesupport_introspection_cpp.hpp
+[70.118s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/error__rosidl_typesupport_introspection_cpp.hpp
+[70.138s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_cmd__rosidl_typesupport_introspection_cpp.hpp
+[70.158s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_front_video_data__rosidl_typesupport_introspection_cpp.hpp
+[70.179s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_move__rosidl_typesupport_introspection_cpp.hpp
+[70.199s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_rpy_cmd__rosidl_typesupport_introspection_cpp.hpp
+[70.219s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/go2_state__rosidl_typesupport_introspection_cpp.hpp
+[70.239s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/height_map__rosidl_typesupport_introspection_cpp.hpp
+[70.259s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/imu__rosidl_typesupport_introspection_cpp.hpp
+[70.279s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/interface_config__rosidl_typesupport_introspection_cpp.hpp
+[70.300s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/lidar_state__rosidl_typesupport_introspection_cpp.hpp
+[70.321s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_cmd__rosidl_typesupport_introspection_cpp.hpp
+[70.341s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/low_state__rosidl_typesupport_introspection_cpp.hpp
+[70.362s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmd__rosidl_typesupport_introspection_cpp.hpp
+[70.383s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_cmds__rosidl_typesupport_introspection_cpp.hpp
+[70.404s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_state__rosidl_typesupport_introspection_cpp.hpp
+[70.423s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/motor_states__rosidl_typesupport_introspection_cpp.hpp
+[70.443s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/path_point__rosidl_typesupport_introspection_cpp.hpp
+[70.463s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/req__rosidl_typesupport_introspection_cpp.hpp
+[70.484s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/res__rosidl_typesupport_introspection_cpp.hpp
+[70.504s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_cmd__rosidl_typesupport_introspection_cpp.hpp
+[70.524s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/sport_mode_state__rosidl_typesupport_introspection_cpp.hpp
+[70.544s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/time_spec__rosidl_typesupport_introspection_cpp.hpp
+[70.564s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_state__rosidl_typesupport_introspection_cpp.hpp
+[70.585s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/uwb_switch__rosidl_typesupport_introspection_cpp.hpp
+[70.605s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_height_map_state__rosidl_typesupport_introspection_cpp.hpp
+[70.625s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/voxel_map_compressed__rosidl_typesupport_introspection_cpp.hpp
+[70.646s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/web_rtc_req__rosidl_typesupport_introspection_cpp.hpp
+[70.667s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/include/go2_interfaces/msg/detail/wireless_controller__rosidl_typesupport_introspection_cpp.hpp
+[70.687s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/environment/pythonpath.sh
+[70.707s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/environment/pythonpath.dsv
+[70.728s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/__init__.py
+[70.748s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/__init__.py
+[70.769s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_audio_data.py
+[70.790s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_bms_cmd.py
+[70.810s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_bms_state.py
+[70.830s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_error.py
+[70.851s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_go2_cmd.py
+[70.872s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_go2_front_video_data.py
+[70.892s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_go2_move.py
+[70.911s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_go2_rpy_cmd.py
+[70.931s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_go2_state.py
+[70.950s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_height_map.py
+[70.970s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_imu.py
+[70.990s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_interface_config.py
+[71.010s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_lidar_state.py
+[71.030s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_low_cmd.py
+[71.050s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_low_state.py
+[71.071s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_motor_cmd.py
+[71.092s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_motor_cmds.py
+[71.112s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_motor_state.py
+[71.132s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_motor_states.py
+[71.152s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_path_point.py
+[71.173s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_req.py
+[71.193s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_res.py
+[71.213s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_sport_mode_cmd.py
+[71.232s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_sport_mode_state.py
+[71.252s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_time_spec.py
+[71.273s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_uwb_state.py
+[71.292s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_uwb_switch.py
+[71.313s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_voxel_height_map_state.py
+[71.333s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_voxel_map_compressed.py
+[71.353s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_web_rtc_req.py
+[71.374s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/msg/_wireless_controller.py
+[71.396s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/go2_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so
+[71.416s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/go2_interfaces_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so
+[71.437s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/go2_interfaces_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so
+[71.458s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__python.so
+[71.479s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Go2Cmd.idl
+[71.499s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Go2State.idl
+[71.519s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Go2Move.idl
+[71.539s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Go2RpyCmd.idl
+[71.560s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/IMU.idl
+[71.581s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/AudioData.idl
+[71.602s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/BmsCmd.idl
+[71.622s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/BmsState.idl
+[71.643s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Error.idl
+[71.663s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Go2FrontVideoData.idl
+[71.684s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/HeightMap.idl
+[71.704s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/InterfaceConfig.idl
+[71.724s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/LidarState.idl
+[71.744s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/LowCmd.idl
+[71.766s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/LowState.idl
+[71.787s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/MotorCmd.idl
+[71.807s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/MotorCmds.idl
+[71.827s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/MotorState.idl
+[71.848s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/MotorStates.idl
+[71.869s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/PathPoint.idl
+[71.891s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Req.idl
+[71.910s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Res.idl
+[71.930s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/SportModeCmd.idl
+[71.950s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/SportModeState.idl
+[71.969s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/TimeSpec.idl
+[71.989s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/UwbState.idl
+[72.008s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/UwbSwitch.idl
+[72.028s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/VoxelMapCompressed.idl
+[72.047s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/VoxelHeightMapState.idl
+[72.067s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/WebRtcReq.idl
+[72.087s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/WirelessController.idl
+[72.107s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Go2Cmd.msg
+[72.126s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Go2State.msg
+[72.147s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Go2Move.msg
+[72.167s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Go2RpyCmd.msg
+[72.191s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/IMU.msg
+[72.212s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/AudioData.msg
+[72.232s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/BmsCmd.msg
+[72.251s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/BmsState.msg
+[72.272s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Error.msg
+[72.292s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Go2FrontVideoData.msg
+[72.313s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/HeightMap.msg
+[72.333s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/InterfaceConfig.msg
+[72.354s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/LidarState.msg
+[72.375s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/LowCmd.msg
+[72.396s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/LowState.msg
+[72.416s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/MotorCmd.msg
+[72.435s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/MotorCmds.msg
+[72.455s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/MotorState.msg
+[72.476s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/MotorStates.msg
+[72.496s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/PathPoint.msg
+[72.516s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Req.msg
+[72.537s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/Res.msg
+[72.558s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/SportModeCmd.msg
+[72.578s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/SportModeState.msg
+[72.599s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/TimeSpec.msg
+[72.618s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/UwbState.msg
+[72.639s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/UwbSwitch.msg
+[72.659s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/VoxelMapCompressed.msg
+[72.680s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/VoxelHeightMapState.msg
+[72.701s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/WebRtcReq.msg
+[72.722s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/msg/WirelessController.msg
+[72.742s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/ament_index/resource_index/package_run_dependencies/go2_interfaces
+[72.764s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/ament_index/resource_index/parent_prefix_path/go2_interfaces
+[72.785s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/environment/ament_prefix_path.sh
+[72.805s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/environment/ament_prefix_path.dsv
+[72.825s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/environment/path.sh
+[72.845s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/environment/path.dsv
+[72.865s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/local_setup.bash
+[72.885s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/local_setup.sh
+[72.905s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/local_setup.zsh
+[72.925s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/local_setup.dsv
+[72.945s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/package.dsv
+[72.965s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/ament_index/resource_index/packages/go2_interfaces
+[72.986s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/rosidl_cmake-extras.cmake
+[73.007s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[73.026s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[73.047s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[73.068s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[73.090s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[73.111s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[73.132s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfacesConfig.cmake
+[73.153s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfacesConfig-version.cmake
+[73.173s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/package.xml
+[73.193s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__rosidl_generator_c.so
+[73.195s] -- Set runtime path of "/home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__rosidl_generator_c.so" to ""
+[73.195s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__rosidl_typesupport_introspection_c.so
+[73.197s] -- Set runtime path of "/home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[73.198s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__rosidl_typesupport_c.so
+[73.199s] -- Set runtime path of "/home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__rosidl_typesupport_c.so" to ""
+[73.199s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__rosidl_typesupport_introspection_cpp.so
+[73.202s] -- Set runtime path of "/home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[73.203s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__rosidl_typesupport_cpp.so
+[73.204s] -- Set runtime path of "/home/unitree/ayapov_ws/install/go2_interfaces/lib/libgo2_interfaces__rosidl_typesupport_cpp.so" to ""
+[73.260s] Compiling '/home/unitree/ayapov_ws/install/go2_interfaces/lib/python3.8/site-packages/go2_interfaces/__init__.py'...
+[73.271s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfaces__rosidl_generator_cExport.cmake
+[73.273s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfaces__rosidl_generator_cExport-noconfig.cmake
+[73.273s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[73.274s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[73.274s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfaces__rosidl_typesupport_cExport.cmake
+[73.275s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[73.276s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfaces__rosidl_generator_cppExport.cmake
+[73.277s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[73.278s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[73.278s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfaces__rosidl_typesupport_cppExport.cmake
+[73.279s] -- Installing: /home/unitree/ayapov_ws/install/go2_interfaces/share/go2_interfaces/cmake/go2_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[73.286s] Invoked command in '/home/unitree/ayapov_ws/build/go2_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/go2_interfaces

@@ -1,0 +1,4 @@
+Invoking command in '/home/unitree/ayapov_ws/build/rslidar_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/rslidar_msg -- -j4 -l4
+Invoked command in '/home/unitree/ayapov_ws/build/rslidar_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/rslidar_msg -- -j4 -l4
+Invoking command in '/home/unitree/ayapov_ws/build/rslidar_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/rslidar_msg
+Invoked command in '/home/unitree/ayapov_ws/build/rslidar_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/rslidar_msg

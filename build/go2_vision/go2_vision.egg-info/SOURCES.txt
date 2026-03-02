@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+../../build/go2_vision/go2_vision.egg-info/PKG-INFO
+../../build/go2_vision/go2_vision.egg-info/SOURCES.txt
+../../build/go2_vision/go2_vision.egg-info/dependency_links.txt
+../../build/go2_vision/go2_vision.egg-info/entry_points.txt
+../../build/go2_vision/go2_vision.egg-info/requires.txt
+../../build/go2_vision/go2_vision.egg-info/top_level.txt
+../../build/go2_vision/go2_vision.egg-info/zip-safe
+go2_vision/__init__.py
+go2_vision/backpack_detector.py
+resource/go2_vision

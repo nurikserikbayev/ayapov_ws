@@ -1,0 +1,75 @@
+[ 11%] Built target read_wireless_controller
+[ 11%] Built target read_low_state_hg
+[ 11%] Built target low_level_ctrl_hg
+[ 16%] Built target go2_robot_state_client
+[ 24%] Built target read_low_state
+[ 24%] Built target low_level_ctrl
+[ 27%] Built target read_motion_state
+[ 32%] Built target b2w_sport_client
+[35m[1mScanning dependencies of target go2_velocity_control[0m
+[ 37%] Built target go2_sport_client
+[ 42%] Built target b2_stand_example
+[ 47%] Built target go2_stand_example
+[ 49%] [32mBuilding CXX object CMakeFiles/go2_velocity_control.dir/src/go2/go2_velocity_control.cpp.o[0m
+[ 54%] Built target g1_low_level_example
+[ 59%] Built target g1_ankle_swing_example
+[ 63%] Built target g1_arm_sdk_dds_example
+[ 70%] Built target g1_audio_client_example
+[ 72%] Built target g1_dex3_example
+[ 77%] Built target g1_loco_client_example
+[ 85%] Built target g1_dual_arm_example
+[ 86%] Built target b2w_stand_example
+[ 91%] Built target g1_arm_action_example
+[ 96%] Built target b2_sport_client
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:[m[K In member function ‘[01m[Kvoid VelocityControlNode::SendMoveCommand()[m[K’:
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:44:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kis_active[m[K’ was not declared in this scope; did you mean ‘[01m[Kis_active_[m[K’?
+   44 |     if (![01;31m[Kis_active[m[K) return;
+      |          [01;31m[K^~~~~~~~~[m[K
+      |          [32m[Kis_active_[m[K
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:47:24:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_cmd_time[m[K’ was not declared in this scope; did you mean ‘[01m[Klast_cmd_time_[m[K’?
+   47 |     if ((this->now() - [01;31m[Klast_cmd_time[m[K).seconds() > 1.0) {
+      |                        [01;31m[K^~~~~~~~~~~~~[m[K
+      |                        [32m[Klast_cmd_time_[m[K
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:48:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kvx[m[K’ was not declared in this scope; did you mean ‘[01m[Kvx_[m[K’?
+   48 |         [01;31m[Kvx[m[K = 0.0;
+      |         [01;31m[K^~[m[K
+      |         [32m[Kvx_[m[K
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:49:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kvy[m[K’ was not declared in this scope; did you mean ‘[01m[Kvy_[m[K’?
+   49 |         [01;31m[Kvy[m[K = 0.0;
+      |         [01;31m[K^~[m[K
+      |         [32m[Kvy_[m[K
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:50:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kvyaw[m[K’ was not declared in this scope; did you mean ‘[01m[Kvyaw_[m[K’?
+   50 |         [01;31m[Kvyaw[m[K = 0.0;
+      |         [01;31m[K^~~~[m[K
+      |         [32m[Kvyaw_[m[K
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:54:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kvx[m[K’ was not declared in this scope; did you mean ‘[01m[Kvx_[m[K’?
+   54 |     if ([01;31m[Kvx[m[K == 0.0 && vy == 0.0 && vyaw == 0.0) {
+      |         [01;31m[K^~[m[K
+      |         [32m[Kvx_[m[K
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:54:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kvy[m[K’ was not declared in this scope; did you mean ‘[01m[Kvy_[m[K’?
+   54 |     if (vx == 0.0 && [01;31m[Kvy[m[K == 0.0 && vyaw == 0.0) {
+      |                      [01;31m[K^~[m[K
+      |                      [32m[Kvy_[m[K
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:54:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kvyaw[m[K’ was not declared in this scope; did you mean ‘[01m[Kvyaw_[m[K’?
+   54 |     if (vx == 0.0 && vy == 0.0 && [01;31m[Kvyaw[m[K == 0.0) {
+      |                                   [01;31m[K^~~~[m[K
+      |                                   [32m[Kvyaw_[m[K
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:55:9:[m[K [01;31m[Kerror: [m[K‘[01m[Ksport_client[m[K’ was not declared in this scope; did you mean ‘[01m[Ksport_client_[m[K’?
+   55 |         [01;31m[Ksport_client[m[K.StandDown(req);  // Exit walking mode - stand still
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+      |         [32m[Ksport_client_[m[K
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:55:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kreq[m[K’ was not declared in this scope; did you mean ‘[01m[Kreq_[m[K’?
+   55 |         sport_client.StandDown([01;31m[Kreq[m[K);  // Exit walking mode - stand still
+      |                                [01;31m[K^~~[m[K
+      |                                [32m[Kreq_[m[K
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:60:9:[m[K [01;31m[Kerror: [m[K‘[01m[Ksport_client[m[K’ was not declared in this scope; did you mean ‘[01m[Ksport_client_[m[K’?
+   60 |         [01;31m[Ksport_client[m[K.Move(req, vx, vy, vyaw);
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+      |         [32m[Ksport_client_[m[K
+[01m[K/home/unitree/ayapov_ws/src/unitree_ros2/example/src/src/go2/go2_velocity_control.cpp:60:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kreq[m[K’ was not declared in this scope; did you mean ‘[01m[Kreq_[m[K’?
+   60 |         sport_client.Move([01;31m[Kreq[m[K, vx, vy, vyaw);
+      |                           [01;31m[K^~~[m[K
+      |                           [32m[Kreq_[m[K
+make[2]: *** [CMakeFiles/go2_velocity_control.dir/build.make:63: CMakeFiles/go2_velocity_control.dir/src/go2/go2_velocity_control.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:336: CMakeFiles/go2_velocity_control.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

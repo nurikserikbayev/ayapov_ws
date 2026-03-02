@@ -1,0 +1,1 @@
+/home/unitree/ayapov_ws/src/go2_navigation/launch/launch_go2_navigation.sh

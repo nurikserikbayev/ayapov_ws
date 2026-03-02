@@ -1,0 +1,47 @@
+[0.380s] Invoking command in '/home/unitree/ayapov_ws/build/go2_navigation': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib /usr/bin/cmake /home/unitree/ayapov_ws/src/go2_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/go2_navigation
+[0.578s] -- The C compiler identification is GNU 9.4.0
+[0.731s] -- The CXX compiler identification is GNU 9.4.0
+[0.746s] -- Check for working C compiler: /usr/bin/cc
+[0.886s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.887s] -- Detecting C compiler ABI info
+[1.033s] -- Detecting C compiler ABI info - done
+[1.051s] -- Detecting C compile features
+[1.052s] -- Detecting C compile features - done
+[1.057s] -- Check for working CXX compiler: /usr/bin/c++
+[1.208s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.210s] -- Detecting CXX compiler ABI info
+[1.359s] -- Detecting CXX compiler ABI info - done
+[1.392s] -- Detecting CXX compile features
+[1.393s] -- Detecting CXX compile features - done
+[1.407s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.465s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.466s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.822s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.002s] -- Configuring done
+[2.006s] -- Generating done
+[2.008s] -- Build files have been written to: /home/unitree/ayapov_ws/build/go2_navigation
+[2.017s] Invoked command in '/home/unitree/ayapov_ws/build/go2_navigation' returned '0': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib /usr/bin/cmake /home/unitree/ayapov_ws/src/go2_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/go2_navigation
+[2.024s] Invoking command in '/home/unitree/ayapov_ws/build/go2_navigation': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib /usr/bin/cmake --build /home/unitree/ayapov_ws/build/go2_navigation -- -j4 -l4
+[2.116s] Invoked command in '/home/unitree/ayapov_ws/build/go2_navigation' returned '0': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib /usr/bin/cmake --build /home/unitree/ayapov_ws/build/go2_navigation -- -j4 -l4
+[2.189s] Invoking command in '/home/unitree/ayapov_ws/build/go2_navigation': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib /usr/bin/cmake --install /home/unitree/ayapov_ws/build/go2_navigation
+[2.208s] -- Install configuration: ""
+[2.209s] -- Execute custom install script
+[2.210s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation//launch/sensor_processing.launch.py
+[2.230s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation//launch/slam_mapping.launch.py
+[2.250s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation//config/slam_toolbox_params.yaml
+[2.271s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/ament_index/resource_index/package_run_dependencies/go2_navigation
+[2.290s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/ament_index/resource_index/parent_prefix_path/go2_navigation
+[2.310s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation/environment/ament_prefix_path.sh
+[2.332s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation/environment/ament_prefix_path.dsv
+[2.355s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation/environment/path.sh
+[2.375s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation/environment/path.dsv
+[2.397s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation/local_setup.bash
+[2.418s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation/local_setup.sh
+[2.439s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation/local_setup.zsh
+[2.460s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation/local_setup.dsv
+[2.482s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation/package.dsv
+[2.502s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/ament_index/resource_index/packages/go2_navigation
+[2.523s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation/cmake/go2_navigationConfig.cmake
+[2.545s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation/cmake/go2_navigationConfig-version.cmake
+[2.566s] -- Symlinking: /home/unitree/ayapov_ws/install/go2_navigation/share/go2_navigation/package.xml
+[2.592s] Invoked command in '/home/unitree/ayapov_ws/build/go2_navigation' returned '0': CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/nav2_bringup:/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan/lib:/home/unitree/ayapov_ws/install/rslidar_msg/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib /usr/bin/cmake --install /home/unitree/ayapov_ws/build/go2_navigation

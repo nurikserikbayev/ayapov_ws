@@ -1,0 +1,79 @@
+[0.732s] Invoking command in '/home/unitree/ayapov_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/rf2o_laser_odometry -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/rf2o_laser_odometry
+[0.915s] -- The C compiler identification is GNU 9.4.0
+[1.064s] -- The CXX compiler identification is GNU 9.4.0
+[1.073s] -- Check for working C compiler: /usr/bin/cc
+[1.217s] -- Check for working C compiler: /usr/bin/cc -- works
+[1.220s] -- Detecting C compiler ABI info
+[1.356s] -- Detecting C compiler ABI info - done
+[1.374s] -- Detecting C compile features
+[1.374s] -- Detecting C compile features - done
+[1.379s] -- Check for working CXX compiler: /usr/bin/c++
+[1.530s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.532s] -- Detecting CXX compiler ABI info
+[1.687s] -- Detecting CXX compiler ABI info - done
+[1.706s] -- Detecting CXX compile features
+[1.707s] -- Detecting CXX compile features - done
+[1.714s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.764s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.764s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.130s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.185s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[2.276s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.292s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[2.473s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[2.531s] -- Found FastRTPS: /opt/ros/foxy/include  
+[2.686s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.792s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[2.795s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[2.797s] -- Looking for pthread.h
+[2.950s] -- Looking for pthread.h - found
+[2.951s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.101s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[3.101s] -- Looking for pthread_create in pthreads
+[3.229s] -- Looking for pthread_create in pthreads - not found
+[3.229s] -- Looking for pthread_create in pthread
+[3.421s] -- Looking for pthread_create in pthread - found
+[3.424s] -- Found Threads: TRUE  
+[3.874s] -- Found geometry_msgs: 2.0.5 (/opt/ros/foxy/share/geometry_msgs/cmake)
+[3.947s] -- Found tf2_geometry_msgs: 0.13.14 (/opt/ros/foxy/share/tf2_geometry_msgs/cmake)
+[3.970s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/foxy/share/eigen3_cmake_module/cmake)
+[3.980s] -- Found Eigen3: TRUE (found version "3.3.7") 
+[4.715s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[4.843s] -- Found nav_msgs: 2.0.5 (/opt/ros/foxy/share/nav_msgs/cmake)
+[4.986s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found version "1.71.0")  
+[5.127s] -- Configuring done
+[5.159s] -- Generating done
+[5.162s] -- Build files have been written to: /home/unitree/ayapov_ws/build/rf2o_laser_odometry
+[5.457s] Invoked command in '/home/unitree/ayapov_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/rf2o_laser_odometry -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/rf2o_laser_odometry
+[5.461s] Invoking command in '/home/unitree/ayapov_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/rf2o_laser_odometry -- -j4 -l4
+[5.551s] [35m[1mScanning dependencies of target rf2o_laser_odometry[0m
+[5.552s] [35m[1mScanning dependencies of target rf2o_laser_odometry_node[0m
+[5.740s] [ 20%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry.dir/src/CLaserOdometry2D.cpp.o[0m
+[5.777s] [ 40%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o[0m
+[5.787s] [ 60%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2D.cpp.o[0m
+[44.275s] [ 80%] [32m[1mLinking CXX static library librf2o_laser_odometry.a[0m
+[44.604s] [ 80%] Built target rf2o_laser_odometry
+[44.668s] [100%] [32m[1mLinking CXX executable rf2o_laser_odometry_node[0m
+[46.576s] [100%] Built target rf2o_laser_odometry_node
+[46.600s] Invoked command in '/home/unitree/ayapov_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/rf2o_laser_odometry -- -j4 -l4
+[46.657s] Invoking command in '/home/unitree/ayapov_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/rf2o_laser_odometry
+[46.677s] -- Install configuration: ""
+[46.677s] -- Execute custom install script
+[46.678s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node
+[46.699s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py
+[46.718s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/package_run_dependencies/rf2o_laser_odometry
+[46.737s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/parent_prefix_path/rf2o_laser_odometry
+[46.757s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.sh
+[46.778s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.dsv
+[46.799s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.sh
+[46.820s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.dsv
+[46.839s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.bash
+[46.859s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.sh
+[46.880s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.zsh
+[46.901s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.dsv
+[46.921s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv
+[46.941s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/packages/rf2o_laser_odometry
+[46.961s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig.cmake
+[46.982s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig-version.cmake
+[47.003s] -- Symlinking: /home/unitree/ayapov_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.xml
+[47.027s] Invoked command in '/home/unitree/ayapov_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/rf2o_laser_odometry

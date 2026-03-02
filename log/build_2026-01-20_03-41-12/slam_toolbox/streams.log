@@ -1,0 +1,723 @@
+[0.724s] Invoking command in '/home/unitree/ayapov_ws/build/slam_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/slam_toolbox -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/slam_toolbox
+[0.846s] -- The C compiler identification is GNU 9.4.0
+[0.968s] -- The CXX compiler identification is GNU 9.4.0
+[0.976s] -- Check for working C compiler: /usr/bin/cc
+[1.130s] -- Check for working C compiler: /usr/bin/cc -- works
+[1.130s] -- Detecting C compiler ABI info
+[1.271s] -- Detecting C compiler ABI info - done
+[1.290s] -- Detecting C compile features
+[1.291s] -- Detecting C compile features - done
+[1.294s] -- Check for working CXX compiler: /usr/bin/c++
+[1.459s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.460s] -- Detecting CXX compiler ABI info
+[1.613s] -- Detecting CXX compiler ABI info - done
+[1.630s] -- Detecting CXX compile features
+[1.631s] -- Detecting CXX compile features - done
+[1.636s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.682s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.683s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.070s] -- Found message_filters: 3.2.7 (/opt/ros/foxy/share/message_filters/cmake)
+[2.077s] -- Found nav_msgs: 2.0.5 (/opt/ros/foxy/share/nav_msgs/cmake)
+[2.129s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.142s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[2.297s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[2.351s] -- Found FastRTPS: /opt/ros/foxy/include  
+[2.492s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.770s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[2.847s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[2.849s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[2.851s] -- Looking for pthread.h
+[2.992s] -- Looking for pthread.h - found
+[2.993s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.141s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[3.142s] -- Looking for pthread_create in pthreads
+[3.270s] -- Looking for pthread_create in pthreads - not found
+[3.270s] -- Looking for pthread_create in pthread
+[3.417s] -- Looking for pthread_create in pthread - found
+[3.421s] -- Found Threads: TRUE  
+[3.670s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[3.789s] -- Found tf2: 0.13.14 (/opt/ros/foxy/share/tf2/cmake)
+[3.809s] -- Found tf2_ros: 0.13.14 (/opt/ros/foxy/share/tf2_ros/cmake)
+[4.358s] -- Found visualization_msgs: 2.0.5 (/opt/ros/foxy/share/visualization_msgs/cmake)
+[4.481s] -- Found pluginlib: 2.5.4 (/opt/ros/foxy/share/pluginlib/cmake)
+[4.521s] -- Found tf2_geometry_msgs: 0.13.14 (/opt/ros/foxy/share/tf2_geometry_msgs/cmake)
+[4.537s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/foxy/share/eigen3_cmake_module/cmake)
+[4.543s] -- Found Eigen3: TRUE (found version "3.3.7") 
+[4.587s] -- Found tf2_sensor_msgs: 0.13.14 (/opt/ros/foxy/share/tf2_sensor_msgs/cmake)
+[4.616s] -- Found std_srvs: 2.0.5 (/opt/ros/foxy/share/std_srvs/cmake)
+[4.636s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[4.661s] -- Found nav2_map_server: 0.4.7 (/opt/ros/foxy/share/nav2_map_server/cmake)
+[4.666s] -- Found rviz_common: 8.2.8 (/opt/ros/foxy/share/rviz_common/cmake)
+[4.705s] -- Setting OGRE_DIR to: '/opt/ros/foxy/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[4.710s] -- Found OGRE
+[4.710s] --   static     : OFF
+[4.710s] --   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[4.710s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[4.710s] --   media      : /opt/ros/foxy/opt/rviz_ogre_vendor/share/OGRE/Media
+[4.710s] -- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[4.711s] -- OGRE_LIBRARY_DIRS: /opt/ros/foxy/opt/rviz_ogre_vendor/lib
+[4.711s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[4.711s] -- OGRE_PLUGIN_DIR: /opt/ros/foxy/opt/rviz_ogre_vendor/lib/OGRE
+[4.711s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/foxy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[4.711s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/foxy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[4.711s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/foxy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[4.711s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/foxy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[4.752s] -- Found ZLIB: /usr/lib/aarch64-linux-gnu/libz.so (found version "1.2.11") 
+[4.764s] -- Found OpenGL: /usr/lib/aarch64-linux-gnu/libOpenGL.so   
+[4.941s] -- Found X11: /usr/include   
+[4.942s] -- Looking for XOpenDisplay in /usr/lib/aarch64-linux-gnu/libX11.so;/usr/lib/aarch64-linux-gnu/libXext.so
+[5.094s] -- Looking for XOpenDisplay in /usr/lib/aarch64-linux-gnu/libX11.so;/usr/lib/aarch64-linux-gnu/libXext.so - found
+[5.094s] -- Looking for gethostbyname
+[5.233s] -- Looking for gethostbyname - found
+[5.234s] -- Looking for connect
+[5.380s] -- Looking for connect - found
+[5.381s] -- Looking for remove
+[5.531s] -- Looking for remove - found
+[5.531s] -- Looking for shmat
+[5.670s] -- Looking for shmat - found
+[5.671s] -- Looking for IceConnectionNumber in ICE
+[5.810s] -- Looking for IceConnectionNumber in ICE - found
+[5.817s] -- rviz_ogre_vendor::RenderSystem_GL for IMPORTED_LOCATION_RELEASE: _render_system_gl_static_library_abs-NOTFOUND
+[5.818s] -- rviz_ogre_vendor::RenderSystem_GL for IMPORTED_LOCATION_DEBUG: _render_system_gl_static_library_abs-NOTFOUND
+[5.831s] -- library: libassimp.so.5
+[5.993s] -- library: /usr/lib/aarch64-linux-gnu/libcurl.so
+[6.137s] -- Setting yaml-cpp_DIR to: '/opt/ros/foxy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/lib/cmake/yaml-cpp'
+[6.147s] -- Found rviz_default_plugins: 8.2.8 (/opt/ros/foxy/share/rviz_default_plugins/cmake)
+[6.749s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found version "1.71.0") found components: system serialization filesystem thread 
+[6.925s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.1") 
+[6.937s] -- Found CSPARSE: /usr/include/suitesparse  
+[7.021s] -- Found CHOLMOD: /usr/include/suitesparse  
+[7.025s] -- Looking for sgemm_
+[7.161s] -- Looking for sgemm_ - not found
+[7.199s] -- Looking for sgemm_
+[7.376s] -- Looking for sgemm_ - found
+[7.377s] -- Found BLAS: /usr/lib/aarch64-linux-gnu/libopenblas.so  
+[7.383s] -- Looking for cheev_
+[7.561s] -- Looking for cheev_ - found
+[7.562s] -- A library with LAPACK API found.
+[7.574s] -- Found installed version of Eigen: /usr/lib/cmake/eigen3
+[7.578s] -- Found required Ceres dependency: Eigen version 3.3.7 in /usr/include/eigen3
+[7.589s] -- Found required Ceres dependency: glog
+[7.597s] -- Found installed version of gflags: /usr/lib/aarch64-linux-gnu/cmake/gflags
+[7.597s] -- Detected gflags version: 2.2.2
+[7.599s] -- Found required Ceres dependency: gflags
+[7.601s] -- Found Ceres version: 1.14.0 installed in: /usr with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, CXSparse, SchurSpecializations, OpenMP, Multithreading]
+[7.673s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[8.182s] -- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+[8.716s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.959s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.012s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+[9.015s] -- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+[9.088s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+[9.088s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[9.088s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+[9.089s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so
+[9.156s] -- Found PythonExtra: .so  
+[9.500s] -- Configuring done
+[10.074s] -- Generating done
+[10.084s] -- Build files have been written to: /home/unitree/ayapov_ws/build/slam_toolbox
+[10.138s] Invoked command in '/home/unitree/ayapov_ws/build/slam_toolbox' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/unitree/ayapov_ws/src/slam_toolbox -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/slam_toolbox
+[10.144s] Invoking command in '/home/unitree/ayapov_ws/build/slam_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/slam_toolbox -- -j4 -l4
+[10.248s] [35m[1mScanning dependencies of target kartoSlamToolbox[0m
+[10.248s] [35m[1mScanning dependencies of target slam_toolbox__cpp[0m
+[10.259s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[10.275s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[10.351s] [  3%] [32mBuilding CXX object lib/karto_sdk/CMakeFiles/kartoSlamToolbox.dir/src/Karto.cpp.o[0m
+[10.380s] [  3%] [32mBuilding CXX object lib/karto_sdk/CMakeFiles/kartoSlamToolbox.dir/src/Mapper.cpp.o[0m
+[13.376s] [  3%] Built target slam_toolbox__cpp
+[13.419s] [  4%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[13.444s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_generator_c[0m
+[13.554s] [  4%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/pause__functions.c.o[0m
+[13.918s] [  5%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/clear_queue__functions.c.o[0m
+[14.467s] [  6%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/toggle_interactive__functions.c.o[0m
+[14.971s] [  7%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/clear__functions.c.o[0m
+[15.207s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_cpp[0m
+[15.317s] [  8%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/pause__type_support.cpp.o[0m
+[15.489s] [  8%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/save_map__functions.c.o[0m
+[15.906s] [  9%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/loop_closure__functions.c.o[0m
+[16.102s] [  9%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/clear_queue__type_support.cpp.o[0m
+[16.284s] [ 10%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/merge_maps__functions.c.o[0m
+[16.653s] [ 11%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/add_submap__functions.c.o[0m
+[16.774s] [ 12%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/toggle_interactive__type_support.cpp.o[0m
+[17.059s] [ 12%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/deserialize_pose_graph__functions.c.o[0m
+[17.442s] [ 13%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/serialize_pose_graph__functions.c.o[0m
+[17.456s] [ 14%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/clear__type_support.cpp.o[0m
+[17.774s] [ 15%] [32m[1mLinking C shared library libslam_toolbox__rosidl_generator_c.so[0m
+[17.886s] [ 15%] Built target slam_toolbox__rosidl_generator_c
+[17.920s] [ 16%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[18.179s] [ 17%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/save_map__type_support.cpp.o[0m
+[18.976s] [ 17%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/loop_closure__type_support.cpp.o[0m
+[19.768s] [ 18%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/merge_maps__type_support.cpp.o[0m
+[19.870s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_fastrtps_cpp[0m
+[19.952s] [ 19%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/pause__type_support.cpp.o[0m
+[20.408s] [ 20%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/add_submap__type_support.cpp.o[0m
+[21.074s] [ 20%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/deserialize_pose_graph__type_support.cpp.o[0m
+[21.192s] [ 20%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/clear_queue__type_support.cpp.o[0m
+[21.764s] [ 21%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/serialize_pose_graph__type_support.cpp.o[0m
+[22.375s] [ 22%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/toggle_interactive__type_support.cpp.o[0m
+[22.480s] [ 23%] [32m[1mLinking CXX shared library libslam_toolbox__rosidl_typesupport_cpp.so[0m
+[22.576s] [ 23%] Built target slam_toolbox__rosidl_typesupport_cpp
+[22.601s] [ 24%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/clear__type_support.cpp.o[0m
+[23.574s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[23.601s] [ 26%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/save_map__type_support.cpp.o[0m
+[24.768s] [ 26%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/loop_closure__type_support.cpp.o[0m
+[25.491s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_introspection_c[0m
+[25.542s] [ 27%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/pause__type_support.c.o[0m
+[25.660s] [ 27%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/clear_queue__type_support.c.o[0m
+[25.769s] [ 28%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/toggle_interactive__type_support.c.o[0m
+[25.833s] [ 29%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/merge_maps__type_support.cpp.o[0m
+[25.878s] [ 30%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/clear__type_support.c.o[0m
+[25.986s] [ 30%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/save_map__type_support.c.o[0m
+[26.100s] [ 31%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/loop_closure__type_support.c.o[0m
+[26.208s] [ 32%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/merge_maps__type_support.c.o[0m
+[26.317s] [ 33%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/add_submap__type_support.c.o[0m
+[26.434s] [ 33%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/deserialize_pose_graph__type_support.c.o[0m
+[26.545s] [ 34%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/serialize_pose_graph__type_support.c.o[0m
+[26.654s] [ 35%] [32m[1mLinking C shared library libslam_toolbox__rosidl_typesupport_introspection_c.so[0m
+[26.740s] [ 35%] Built target slam_toolbox__rosidl_typesupport_introspection_c
+[26.770s] [ 36%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[26.994s] [ 37%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/add_submap__type_support.cpp.o[0m
+[27.987s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_c[0m
+[28.028s] [ 37%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/pause__type_support.cpp.o[0m
+[28.109s] [ 38%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/clear_queue__type_support.cpp.o[0m
+[28.148s] [ 39%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/deserialize_pose_graph__type_support.cpp.o[0m
+[28.190s] [ 40%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/toggle_interactive__type_support.cpp.o[0m
+[28.270s] [ 40%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/clear__type_support.cpp.o[0m
+[28.363s] [ 41%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/save_map__type_support.cpp.o[0m
+[28.449s] [ 42%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/loop_closure__type_support.cpp.o[0m
+[28.531s] [ 43%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/merge_maps__type_support.cpp.o[0m
+[28.614s] [ 43%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/add_submap__type_support.cpp.o[0m
+[28.697s] [ 44%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/deserialize_pose_graph__type_support.cpp.o[0m
+[28.781s] [ 45%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/serialize_pose_graph__type_support.cpp.o[0m
+[28.864s] [ 46%] [32m[1mLinking CXX shared library libslam_toolbox__rosidl_typesupport_c.so[0m
+[28.968s] [ 46%] Built target slam_toolbox__rosidl_typesupport_c
+[28.998s] [ 47%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[29.318s] [ 47%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/serialize_pose_graph__type_support.cpp.o[0m
+[30.457s] [ 48%] [32m[1mLinking CXX shared library libslam_toolbox__rosidl_typesupport_fastrtps_cpp.so[0m
+[30.700s] [ 48%] Built target slam_toolbox__rosidl_typesupport_fastrtps_cpp
+[30.708s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_introspection_cpp[0m
+[30.734s] [ 49%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[30.760s] [ 50%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/pause__type_support.cpp.o[0m
+[31.491s] [ 51%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/clear_queue__type_support.cpp.o[0m
+[32.202s] [ 51%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/toggle_interactive__type_support.cpp.o[0m
+[32.783s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_fastrtps_c[0m
+[32.876s] [ 51%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/pause__type_support_c.cpp.o[0m
+[32.901s] [ 52%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/clear__type_support.cpp.o[0m
+[33.687s] [ 53%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/save_map__type_support.cpp.o[0m
+[33.760s] [ 54%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/clear_queue__type_support_c.cpp.o[0m
+[34.514s] [ 54%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/loop_closure__type_support.cpp.o[0m
+[34.659s] [ 55%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/toggle_interactive__type_support_c.cpp.o[0m
+[35.304s] [ 56%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/merge_maps__type_support.cpp.o[0m
+[35.528s] [ 57%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/clear__type_support_c.cpp.o[0m
+[36.051s] [ 58%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/add_submap__type_support.cpp.o[0m
+[36.421s] [ 58%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/save_map__type_support_c.cpp.o[0m
+[36.839s] [ 59%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/deserialize_pose_graph__type_support.cpp.o[0m
+[37.318s] [ 60%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/loop_closure__type_support_c.cpp.o[0m
+[37.625s] [ 60%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/serialize_pose_graph__type_support.cpp.o[0m
+[38.214s] [ 61%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/merge_maps__type_support_c.cpp.o[0m
+[38.409s] [ 62%] [32m[1mLinking CXX shared library libslam_toolbox__rosidl_typesupport_introspection_cpp.so[0m
+[38.580s] [ 62%] Built target slam_toolbox__rosidl_typesupport_introspection_cpp
+[38.608s] [ 63%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/add_submap__type_support_c.cpp.o[0m
+[39.130s] [ 63%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/deserialize_pose_graph__type_support_c.cpp.o[0m
+[39.643s] [ 64%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/serialize_pose_graph__type_support_c.cpp.o[0m
+[40.577s] [ 65%] [32m[1mLinking CXX shared library libslam_toolbox__rosidl_typesupport_fastrtps_c.so[0m
+[40.766s] [ 65%] Built target slam_toolbox__rosidl_typesupport_fastrtps_c
+[40.793s] [35m[1mScanning dependencies of target slam_toolbox[0m
+[40.822s] [ 65%] Built target slam_toolbox
+[40.846s] [ 65%] [34m[1mGenerating rviz_plugin/moc_slam_toolbox_rviz_plugin.cpp[0m
+[40.846s] [35m[1mScanning dependencies of target slam_toolbox__py[0m
+[40.875s] [ 66%] [34m[1mGenerating Python code for ROS interfaces[0m
+[40.880s] [35m[1mScanning dependencies of target SlamToolboxPlugin[0m
+[41.154s] [ 67%] [32mBuilding CXX object CMakeFiles/SlamToolboxPlugin.dir/rviz_plugin/slam_toolbox_rviz_plugin.cpp.o[0m
+[41.167s] [ 68%] [32mBuilding CXX object CMakeFiles/SlamToolboxPlugin.dir/rviz_plugin/moc_slam_toolbox_rviz_plugin.cpp.o[0m
+[49.812s] [ 68%] Built target slam_toolbox__py
+[49.840s] [35m[1mScanning dependencies of target slam_toolbox__python[0m
+[49.950s] [ 69%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_pause_s.c.o[0m
+[50.260s] [ 69%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_clear_queue_s.c.o[0m
+[50.543s] [ 70%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_toggle_interactive_s.c.o[0m
+[50.823s] [ 71%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_clear_s.c.o[0m
+[51.102s] [ 72%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_save_map_s.c.o[0m
+[51.393s] [ 72%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_loop_closure_s.c.o[0m
+[51.684s] [ 73%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_merge_maps_s.c.o[0m
+[51.982s] [ 74%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_add_submap_s.c.o[0m
+[52.294s] [ 75%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_deserialize_pose_graph_s.c.o[0m
+[52.624s] [ 75%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_serialize_pose_graph_s.c.o[0m
+[52.930s] [ 76%] [32m[1mLinking C shared library rosidl_generator_py/slam_toolbox/libslam_toolbox__python.so[0m
+[53.056s] [ 76%] Built target slam_toolbox__python
+[53.090s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_fastrtps_c__pyext[0m
+[53.153s] [ 76%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/slam_toolbox/_slam_toolbox_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[54.121s] [ 77%] [32m[1mLinking CXX shared library rosidl_generator_py/slam_toolbox/slam_toolbox_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so[0m
+[54.290s] [ 77%] Built target slam_toolbox__rosidl_typesupport_fastrtps_c__pyext
+[54.322s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_introspection_c__pyext[0m
+[54.378s] [ 78%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/slam_toolbox/_slam_toolbox_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[55.325s] [ 78%] [32m[1mLinking C shared library rosidl_generator_py/slam_toolbox/slam_toolbox_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so[0m
+[55.434s] [ 78%] Built target slam_toolbox__rosidl_typesupport_introspection_c__pyext
+[55.461s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_c__pyext[0m
+[55.524s] [ 78%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/slam_toolbox/_slam_toolbox_s.ep.rosidl_typesupport_c.c.o[0m
+[56.466s] [ 79%] [32m[1mLinking C shared library rosidl_generator_py/slam_toolbox/slam_toolbox_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so[0m
+[56.564s] [ 79%] Built target slam_toolbox__rosidl_typesupport_c__pyext
+[70.772s] [ 80%] [32m[1mLinking CXX shared library libkartoSlamToolbox.so[0m
+[71.542s] [ 80%] Built target kartoSlamToolbox
+[71.565s] [35m[1mScanning dependencies of target toolbox_common[0m
+[71.566s] [35m[1mScanning dependencies of target ceres_solver_plugin[0m
+[71.700s] [ 81%] [32mBuilding CXX object CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.o[0m
+[71.807s] [ 83%] [32mBuilding CXX object CMakeFiles/toolbox_common.dir/src/slam_toolbox_common.cpp.o[0m
+[71.809s] [ 83%] [32mBuilding CXX object CMakeFiles/toolbox_common.dir/src/map_saver.cpp.o[0m
+[85.344s] [ 83%] [32m[1mLinking CXX shared library libSlamToolboxPlugin.so[0m
+[90.170s] [ 83%] Built target SlamToolboxPlugin
+[97.336s] [ 84%] [32mBuilding CXX object CMakeFiles/toolbox_common.dir/src/laser_utils.cpp.o[0m
+[98.426s] [ 84%] [32mBuilding CXX object CMakeFiles/toolbox_common.dir/src/loop_closure_assistant.cpp.o[0m
+[113.281s] [ 85%] [32m[1mLinking CXX shared library libceres_solver_plugin.so[0m
+[115.333s] [ 85%] Built target ceres_solver_plugin
+[152.146s] [ 86%] [32mBuilding CXX object CMakeFiles/toolbox_common.dir/src/slam_mapper.cpp.o[0m
+[175.049s] [ 87%] [32m[1mLinking CXX shared library libtoolbox_common.so[0m
+[176.513s] [ 87%] Built target toolbox_common
+[176.538s] [35m[1mScanning dependencies of target async_slam_toolbox[0m
+[176.539s] [35m[1mScanning dependencies of target sync_slam_toolbox[0m
+[176.541s] [35m[1mScanning dependencies of target localization_slam_toolbox[0m
+[176.542s] [35m[1mScanning dependencies of target lifelong_slam_toolbox[0m
+[176.735s] [ 88%] [32mBuilding CXX object CMakeFiles/sync_slam_toolbox.dir/src/slam_toolbox_sync.cpp.o[0m
+[176.741s] [ 89%] [32mBuilding CXX object CMakeFiles/async_slam_toolbox.dir/src/slam_toolbox_async.cpp.o[0m
+[176.799s] [ 90%] [32mBuilding CXX object CMakeFiles/lifelong_slam_toolbox.dir/src/experimental/slam_toolbox_lifelong.cpp.o[0m
+[176.874s] [ 91%] [32mBuilding CXX object CMakeFiles/localization_slam_toolbox.dir/src/slam_toolbox_localization.cpp.o[0m
+[205.284s] [ 92%] [32m[1mLinking CXX shared library libasync_slam_toolbox.so[0m
+[206.724s] [ 92%] Built target async_slam_toolbox
+[206.752s] [35m[1mScanning dependencies of target merge_maps_kinematic[0m
+[206.914s] [ 93%] [32mBuilding CXX object CMakeFiles/merge_maps_kinematic.dir/src/merge_maps_kinematic.cpp.o[0m
+[207.482s] [ 94%] [32m[1mLinking CXX shared library liblifelong_slam_toolbox.so[0m
+[208.648s] [ 94%] Built target lifelong_slam_toolbox
+[208.674s] [35m[1mScanning dependencies of target async_slam_toolbox_node[0m
+[208.864s] [ 95%] [32mBuilding CXX object CMakeFiles/async_slam_toolbox_node.dir/src/slam_toolbox_async_node.cpp.o[0m
+[209.133s] [ 96%] [32m[1mLinking CXX shared library libsync_slam_toolbox.so[0m
+[210.377s] [ 96%] Built target sync_slam_toolbox
+[210.410s] [35m[1mScanning dependencies of target lifelong_slam_toolbox_node[0m
+[210.600s] [ 96%] [32mBuilding CXX object CMakeFiles/lifelong_slam_toolbox_node.dir/src/experimental/slam_toolbox_lifelong_node.cpp.o[0m
+[217.678s] [ 96%] [32m[1mLinking CXX shared library liblocalization_slam_toolbox.so[0m
+[219.206s] [ 96%] Built target localization_slam_toolbox
+[219.233s] [35m[1mScanning dependencies of target sync_slam_toolbox_node[0m
+[219.413s] [ 96%] [32mBuilding CXX object CMakeFiles/sync_slam_toolbox_node.dir/src/slam_toolbox_sync_node.cpp.o[0m
+[238.632s] [ 96%] [32m[1mLinking CXX executable async_slam_toolbox_node[0m
+[241.306s] [ 96%] Built target async_slam_toolbox_node
+[242.201s] [ 97%] [32m[1mLinking CXX executable lifelong_slam_toolbox_node[0m
+[243.962s] [ 97%] Built target lifelong_slam_toolbox_node
+[247.765s] [ 97%] [32m[1mLinking CXX executable merge_maps_kinematic[0m
+[249.155s] [ 98%] [32m[1mLinking CXX executable sync_slam_toolbox_node[0m
+[249.610s] [ 98%] Built target merge_maps_kinematic
+[250.588s] [ 98%] Built target sync_slam_toolbox_node
+[250.611s] [35m[1mScanning dependencies of target localization_slam_toolbox_node[0m
+[250.773s] [ 99%] [32mBuilding CXX object CMakeFiles/localization_slam_toolbox_node.dir/src/slam_toolbox_localization_node.cpp.o[0m
+[275.990s] [100%] [32m[1mLinking CXX executable localization_slam_toolbox_node[0m
+[277.400s] [100%] Built target localization_slam_toolbox_node
+[277.429s] Invoked command in '/home/unitree/ayapov_ws/build/slam_toolbox' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/ayapov_ws/build/slam_toolbox -- -j4 -l4
+[277.832s] Invoking command in '/home/unitree/ayapov_ws/build/slam_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/slam_toolbox
+[277.854s] -- Install configuration: "Release"
+[277.854s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/ament_index/resource_index/rosidl_interfaces/slam_toolbox
+[277.854s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox
+[277.854s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv
+[277.854s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/clear_queue.h
+[277.855s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/add_submap.h
+[277.855s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/loop_closure.h
+[277.855s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/pause.h
+[277.855s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/clear.h
+[277.855s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/merge_maps.h
+[277.855s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/serialize_pose_graph.h
+[277.856s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/deserialize_pose_graph.h
+[277.856s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail
+[277.856s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__struct.h
+[277.856s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__functions.c
+[277.856s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__struct.h
+[277.857s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__functions.c
+[277.857s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__functions.h
+[277.857s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__functions.c
+[277.857s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__type_support.h
+[277.857s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__struct.h
+[277.858s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__struct.h
+[277.858s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__functions.h
+[277.858s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__type_support.h
+[277.858s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__functions.c
+[277.858s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__struct.h
+[277.859s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__functions.h
+[277.859s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__functions.c
+[277.859s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__functions.h
+[277.859s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__struct.h
+[277.859s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__functions.c
+[277.860s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__functions.h
+[277.860s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__functions.h
+[277.860s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__type_support.h
+[277.860s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__type_support.h
+[277.861s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__struct.h
+[277.861s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__functions.c
+[277.861s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__functions.h
+[277.861s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__functions.c
+[277.862s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__struct.h
+[277.862s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__type_support.h
+[277.862s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__type_support.h
+[277.862s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__functions.h
+[277.862s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__functions.c
+[277.862s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__type_support.h
+[277.862s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__functions.h
+[277.863s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__struct.h
+[277.863s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__type_support.h
+[277.863s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__functions.h
+[277.863s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__type_support.h
+[277.863s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__struct.h
+[277.864s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__type_support.h
+[277.864s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__functions.c
+[277.864s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/save_map.h
+[277.864s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/toggle_interactive.h
+[277.864s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/msg
+[277.865s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/msg/rosidl_generator_c__visibility_control.h
+[277.865s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/environment/library_path.sh
+[277.865s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/environment/library_path.dsv
+[277.866s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_generator_c.so
+[277.867s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_generator_c.so" to ""
+[277.867s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox
+[277.867s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv
+[277.867s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail
+[277.867s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__rosidl_typesupport_fastrtps_c.h
+[277.867s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__rosidl_typesupport_fastrtps_c.h
+[277.867s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__rosidl_typesupport_fastrtps_c.h
+[277.868s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__rosidl_typesupport_fastrtps_c.h
+[277.868s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__rosidl_typesupport_fastrtps_c.h
+[277.868s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__rosidl_typesupport_fastrtps_c.h
+[277.868s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__rosidl_typesupport_fastrtps_c.h
+[277.868s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__rosidl_typesupport_fastrtps_c.h
+[277.868s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__rosidl_typesupport_fastrtps_c.h
+[277.869s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__rosidl_typesupport_fastrtps_c.h
+[277.869s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/msg
+[277.869s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[277.870s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_fastrtps_c.so
+[277.870s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_fastrtps_c.so" to ""
+[277.870s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox
+[277.871s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv
+[277.871s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail
+[277.871s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__rosidl_typesupport_fastrtps_cpp.hpp
+[277.871s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__rosidl_typesupport_fastrtps_cpp.hpp
+[277.871s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__rosidl_typesupport_fastrtps_cpp.hpp
+[277.871s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__rosidl_typesupport_fastrtps_cpp.hpp
+[277.871s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__rosidl_typesupport_fastrtps_cpp.hpp
+[277.872s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__rosidl_typesupport_fastrtps_cpp.hpp
+[277.872s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__rosidl_typesupport_fastrtps_cpp.hpp
+[277.872s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__rosidl_typesupport_fastrtps_cpp.hpp
+[277.872s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__rosidl_typesupport_fastrtps_cpp.hpp
+[277.872s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__rosidl_typesupport_fastrtps_cpp.hpp
+[277.873s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/dds_fastrtps
+[277.873s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/msg
+[277.873s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[277.873s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_fastrtps_cpp.so
+[277.874s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_fastrtps_cpp.so" to ""
+[277.874s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox
+[277.874s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv
+[277.874s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail
+[277.875s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__rosidl_typesupport_introspection_c.h
+[277.875s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__type_support.c
+[277.875s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__type_support.c
+[277.875s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__rosidl_typesupport_introspection_c.h
+[277.875s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__rosidl_typesupport_introspection_c.h
+[277.875s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__rosidl_typesupport_introspection_c.h
+[277.875s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__type_support.c
+[277.876s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__type_support.c
+[277.876s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__rosidl_typesupport_introspection_c.h
+[277.876s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__rosidl_typesupport_introspection_c.h
+[277.876s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__type_support.c
+[277.877s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__rosidl_typesupport_introspection_c.h
+[277.877s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__type_support.c
+[277.877s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__type_support.c
+[277.877s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__rosidl_typesupport_introspection_c.h
+[277.877s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__rosidl_typesupport_introspection_c.h
+[277.877s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__type_support.c
+[277.878s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__type_support.c
+[277.878s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__type_support.c
+[277.878s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__rosidl_typesupport_introspection_c.h
+[277.878s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/msg
+[277.878s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[277.879s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_introspection_c.so
+[277.879s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_introspection_c.so" to ""
+[277.880s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_c.so
+[277.880s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_c.so" to ""
+[277.880s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox
+[277.881s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv
+[277.881s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/deserialize_pose_graph.hpp
+[277.881s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/save_map.hpp
+[277.881s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/clear_queue.hpp
+[277.881s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/loop_closure.hpp
+[277.881s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/add_submap.hpp
+[277.881s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/pause.hpp
+[277.882s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/toggle_interactive.hpp
+[277.882s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/merge_maps.hpp
+[277.882s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail
+[277.882s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__builder.hpp
+[277.882s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__builder.hpp
+[277.882s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__type_support.hpp
+[277.883s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__traits.hpp
+[277.883s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__struct.hpp
+[277.883s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__type_support.hpp
+[277.883s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__type_support.hpp
+[277.883s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__struct.hpp
+[277.884s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__traits.hpp
+[277.884s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__builder.hpp
+[277.884s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__traits.hpp
+[277.884s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__builder.hpp
+[277.884s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__struct.hpp
+[277.885s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__struct.hpp
+[277.885s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__struct.hpp
+[277.885s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__struct.hpp
+[277.885s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__builder.hpp
+[277.885s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__builder.hpp
+[277.886s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__traits.hpp
+[277.886s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__builder.hpp
+[277.886s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__traits.hpp
+[277.886s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__builder.hpp
+[277.886s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__type_support.hpp
+[277.887s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__type_support.hpp
+[277.887s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__traits.hpp
+[277.887s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__type_support.hpp
+[277.887s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__traits.hpp
+[277.887s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__type_support.hpp
+[277.888s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__builder.hpp
+[277.888s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__struct.hpp
+[277.888s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__type_support.hpp
+[277.888s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__struct.hpp
+[277.888s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__traits.hpp
+[277.888s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__traits.hpp
+[277.889s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__traits.hpp
+[277.889s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__builder.hpp
+[277.889s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__struct.hpp
+[277.889s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__type_support.hpp
+[277.890s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__type_support.hpp
+[277.890s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__struct.hpp
+[277.890s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/clear.hpp
+[277.890s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/serialize_pose_graph.hpp
+[277.890s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/msg
+[277.891s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/msg/rosidl_generator_cpp__visibility_control.hpp
+[277.891s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox
+[277.891s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv
+[277.891s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail
+[277.891s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__type_support.cpp
+[277.891s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__rosidl_typesupport_introspection_cpp.hpp
+[277.892s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__rosidl_typesupport_introspection_cpp.hpp
+[277.892s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__type_support.cpp
+[277.892s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__type_support.cpp
+[277.892s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__type_support.cpp
+[277.892s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__rosidl_typesupport_introspection_cpp.hpp
+[277.892s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__type_support.cpp
+[277.893s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__rosidl_typesupport_introspection_cpp.hpp
+[277.893s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__rosidl_typesupport_introspection_cpp.hpp
+[277.893s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__type_support.cpp
+[277.893s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__type_support.cpp
+[277.893s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__type_support.cpp
+[277.894s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__rosidl_typesupport_introspection_cpp.hpp
+[277.894s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__type_support.cpp
+[277.894s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__type_support.cpp
+[277.894s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__rosidl_typesupport_introspection_cpp.hpp
+[277.895s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__rosidl_typesupport_introspection_cpp.hpp
+[277.895s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__rosidl_typesupport_introspection_cpp.hpp
+[277.895s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__rosidl_typesupport_introspection_cpp.hpp
+[277.895s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_introspection_cpp.so
+[277.896s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_introspection_cpp.so" to ""
+[277.896s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_cpp.so
+[277.897s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_cpp.so" to ""
+[277.897s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/environment/pythonpath.sh
+[277.897s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/environment/pythonpath.dsv
+[277.898s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/__init__.py
+[277.952s] Compiling '/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/__init__.py'...
+[277.962s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv
+[277.962s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_serialize_pose_graph_s.c
+[277.962s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_deserialize_pose_graph_s.c
+[277.962s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_serialize_pose_graph.py
+[277.963s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_add_submap.py
+[277.963s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_pause_s.c
+[277.963s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_save_map_s.c
+[277.963s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_loop_closure.py
+[277.963s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_loop_closure_s.c
+[277.963s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_clear.py
+[277.964s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_merge_maps.py
+[277.964s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_deserialize_pose_graph.py
+[277.964s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_clear_queue.py
+[277.964s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_save_map.py
+[277.964s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_clear_s.c
+[277.965s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_toggle_interactive.py
+[277.965s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_pause.py
+[277.965s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/__init__.py
+[277.965s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_toggle_interactive_s.c
+[277.965s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_clear_queue_s.c
+[277.966s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_add_submap_s.c
+[277.966s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_merge_maps_s.c
+[277.966s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/slam_toolbox_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so
+[277.967s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/slam_toolbox_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so" to ""
+[277.968s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/slam_toolbox_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so
+[277.969s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/slam_toolbox_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so" to ""
+[277.969s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/slam_toolbox_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so
+[277.970s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/slam_toolbox_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so" to ""
+[277.970s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__python.so
+[277.971s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libslam_toolbox__python.so" to ""
+[277.971s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srv/Pause.idl
+[277.971s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srv/ClearQueue.idl
+[277.971s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srv/ToggleInteractive.idl
+[277.972s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srv/Clear.idl
+[277.972s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srv/SaveMap.idl
+[277.972s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srv/LoopClosure.idl
+[277.972s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srv/MergeMaps.idl
+[277.973s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srv/AddSubmap.idl
+[277.973s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srv/DeserializePoseGraph.idl
+[277.973s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srv/SerializePoseGraph.idl
+[277.974s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/Pause.srv
+[277.974s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/Pause_Request.msg
+[277.974s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/Pause_Response.msg
+[277.974s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/ClearQueue.srv
+[277.975s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/ClearQueue_Request.msg
+[277.975s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/ClearQueue_Response.msg
+[277.975s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/ToggleInteractive.srv
+[277.975s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/ToggleInteractive_Request.msg
+[277.976s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/ToggleInteractive_Response.msg
+[277.976s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/Clear.srv
+[277.976s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/Clear_Request.msg
+[277.976s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/Clear_Response.msg
+[277.977s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/SaveMap.srv
+[277.977s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/SaveMap_Request.msg
+[277.977s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/SaveMap_Response.msg
+[277.977s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/LoopClosure.srv
+[277.978s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/LoopClosure_Request.msg
+[277.978s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/LoopClosure_Response.msg
+[277.978s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/MergeMaps.srv
+[277.978s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/MergeMaps_Request.msg
+[277.979s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/MergeMaps_Response.msg
+[277.979s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/AddSubmap.srv
+[277.979s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/AddSubmap_Request.msg
+[277.979s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/AddSubmap_Response.msg
+[277.980s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/DeserializePoseGraph.srv
+[277.980s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/DeserializePoseGraph_Request.msg
+[277.980s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/DeserializePoseGraph_Response.msg
+[277.980s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/SerializePoseGraph.srv
+[277.981s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/SerializePoseGraph_Request.msg
+[277.981s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/srvs/SerializePoseGraph_Response.msg
+[277.981s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/rviz_plugins.xml
+[277.982s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/solver_plugins.xml
+[277.982s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/slam_toolbox/async_slam_toolbox_node
+[277.984s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/slam_toolbox/async_slam_toolbox_node" to ""
+[277.984s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/slam_toolbox/sync_slam_toolbox_node
+[277.986s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/slam_toolbox/sync_slam_toolbox_node" to ""
+[277.986s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/slam_toolbox/localization_slam_toolbox_node
+[277.988s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/slam_toolbox/localization_slam_toolbox_node" to ""
+[277.989s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/slam_toolbox/lifelong_slam_toolbox_node
+[277.991s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/slam_toolbox/lifelong_slam_toolbox_node" to ""
+[277.991s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/slam_toolbox/merge_maps_kinematic
+[277.995s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/slam_toolbox/merge_maps_kinematic" to ""
+[277.995s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libtoolbox_common.so
+[278.001s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libtoolbox_common.so" to ""
+[278.001s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libSlamToolboxPlugin.so
+[278.003s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libSlamToolboxPlugin.so" to ""
+[278.003s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libceres_solver_plugin.so
+[278.006s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libceres_solver_plugin.so" to ""
+[278.006s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libasync_slam_toolbox.so
+[278.008s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libasync_slam_toolbox.so" to ""
+[278.008s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libsync_slam_toolbox.so
+[278.011s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libsync_slam_toolbox.so" to ""
+[278.011s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/liblocalization_slam_toolbox.so
+[278.014s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/liblocalization_slam_toolbox.so" to ""
+[278.014s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/liblifelong_slam_toolbox.so
+[278.017s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/liblifelong_slam_toolbox.so" to ""
+[278.017s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libSlamToolboxPlugin.so
+[278.017s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include
+[278.018s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox
+[278.018s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/visualization_utils.hpp
+[278.018s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/slam_mapper.hpp
+[278.018s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/snap_utils.hpp
+[278.018s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/map_saver.hpp
+[278.018s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/slam_toolbox_sync.hpp
+[278.019s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/get_pose_helper.hpp
+[278.019s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/loop_closure_assistant.hpp
+[278.019s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/slam_toolbox_localization.hpp
+[278.019s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/toolbox_types.hpp
+[278.019s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/laser_utils.hpp
+[278.019s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/experimental
+[278.019s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/experimental/slam_toolbox_lifelong.hpp
+[278.020s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/toolbox_msgs.hpp
+[278.020s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/slam_toolbox_common.hpp
+[278.020s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/slam_toolbox_async.hpp
+[278.020s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/serialization.hpp
+[278.020s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include/slam_toolbox/merge_maps_kinematic.hpp
+[278.021s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/launch
+[278.021s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/launch/offline_launch.py
+[278.021s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/launch/merge_maps_kinematic_launch.py
+[278.021s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/launch/online_sync_launch.py
+[278.021s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/launch/online_async_launch.py
+[278.021s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/launch/lifelong_launch.py
+[278.022s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/launch/localization_launch.py
+[278.022s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/config
+[278.022s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/config/mapper_params_localization.yaml
+[278.022s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/config/mapper_params_offline.yaml
+[278.022s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/config/mapper_params_online_sync.yaml
+[278.023s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/config/mapper_params_online_async.yaml
+[278.023s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/config/mapper_params_lifelong.yaml
+[278.023s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/solver_plugins.xml
+[278.023s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/rviz_plugins.xml
+[278.024s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/ament_index/resource_index/package_run_dependencies/slam_toolbox
+[278.024s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/ament_index/resource_index/parent_prefix_path/slam_toolbox
+[278.024s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/environment/ament_prefix_path.sh
+[278.025s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/environment/ament_prefix_path.dsv
+[278.025s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/environment/path.sh
+[278.025s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/environment/path.dsv
+[278.025s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/local_setup.bash
+[278.026s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/local_setup.sh
+[278.026s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/local_setup.zsh
+[278.026s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/local_setup.dsv
+[278.026s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/package.dsv
+[278.027s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/ament_index/resource_index/packages/slam_toolbox
+[278.027s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/ament_index/resource_index/rviz_common__pluginlib__plugin/slam_toolbox
+[278.028s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/ament_index/resource_index/slam_toolbox__pluginlib__plugin/slam_toolbox
+[278.028s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_generator_cExport.cmake
+[278.028s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_generator_cExport-release.cmake
+[278.029s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_introspection_cExport.cmake
+[278.029s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_introspection_cExport-release.cmake
+[278.029s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_cExport.cmake
+[278.030s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_cExport-release.cmake
+[278.030s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_generator_cppExport.cmake
+[278.030s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_introspection_cppExport.cmake
+[278.031s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_introspection_cppExport-release.cmake
+[278.031s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_cppExport.cmake
+[278.031s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_cppExport-release.cmake
+[278.032s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/SlamToolboxPluginExport.cmake
+[278.032s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/SlamToolboxPluginExport-release.cmake
+[278.032s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/rosidl_cmake-extras.cmake
+[278.033s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/ament_cmake_export_dependencies-extras.cmake
+[278.033s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/ament_cmake_export_libraries-extras.cmake
+[278.033s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/ament_cmake_export_targets-extras.cmake
+[278.034s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/ament_cmake_export_include_directories-extras.cmake
+[278.034s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[278.034s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[278.034s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolboxConfig.cmake
+[278.035s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolboxConfig-version.cmake
+[278.035s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/slam_toolbox/package.xml
+[278.036s] -- Up-to-date: /home/unitree/ayapov_ws/install/slam_toolbox/include/
+[278.036s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include//karto_sdk
+[278.036s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include//karto_sdk/nanoflann.hpp
+[278.036s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include//karto_sdk/nanoflann_adaptors.h
+[278.036s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include//karto_sdk/Types.h
+[278.037s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include//karto_sdk/Math.h
+[278.037s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include//karto_sdk/Macros.h
+[278.037s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include//karto_sdk/Karto.h
+[278.037s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/include//karto_sdk/Mapper.h
+[278.038s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/lib/libkartoSlamToolbox.so
+[278.045s] -- Set runtime path of "/home/unitree/ayapov_ws/install/slam_toolbox/lib/libkartoSlamToolbox.so" to ""
+[278.046s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/environment/library_path.sh
+[278.046s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/environment/library_path.dsv
+[278.046s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/ament_index/resource_index/package_run_dependencies/karto_sdk
+[278.047s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/ament_index/resource_index/parent_prefix_path/karto_sdk
+[278.047s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/environment/ament_prefix_path.sh
+[278.047s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/environment/ament_prefix_path.dsv
+[278.047s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/environment/path.sh
+[278.048s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/environment/path.dsv
+[278.048s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/local_setup.bash
+[278.048s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/local_setup.sh
+[278.049s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/local_setup.zsh
+[278.049s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/local_setup.dsv
+[278.049s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/package.dsv
+[278.050s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/ament_index/resource_index/packages/karto_sdk
+[278.050s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/cmake/ament_cmake_export_libraries-extras.cmake
+[278.050s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/cmake/ament_cmake_export_include_directories-extras.cmake
+[278.050s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/cmake/ament_cmake_export_dependencies-extras.cmake
+[278.051s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/cmake/karto_sdkConfig.cmake
+[278.051s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/cmake/karto_sdkConfig-version.cmake
+[278.051s] -- Installing: /home/unitree/ayapov_ws/install/slam_toolbox/share/karto_sdk/package.xml
+[278.057s] Invoked command in '/home/unitree/ayapov_ws/build/slam_toolbox' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/ayapov_ws/build/slam_toolbox

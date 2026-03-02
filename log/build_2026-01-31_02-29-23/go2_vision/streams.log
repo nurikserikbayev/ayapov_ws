@@ -1,0 +1,21 @@
+[2.145s] Invoking command in '/home/unitree/ayapov_ws/src/go2_vision': PYTHONPATH=/home/unitree/ayapov_ws/build/go2_vision/prefix_override:/home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/go2_vision build --build-base /home/unitree/ayapov_ws/build/go2_vision/build install --record /home/unitree/ayapov_ws/build/go2_vision/install.log --install-scripts $base/lib/go2_vision --single-version-externally-managed
+[2.562s] running egg_info
+[2.563s] writing ../../build/go2_vision/go2_vision.egg-info/PKG-INFO
+[2.563s] writing dependency_links to ../../build/go2_vision/go2_vision.egg-info/dependency_links.txt
+[2.564s] writing entry points to ../../build/go2_vision/go2_vision.egg-info/entry_points.txt
+[2.565s] writing requirements to ../../build/go2_vision/go2_vision.egg-info/requires.txt
+[2.565s] writing top-level names to ../../build/go2_vision/go2_vision.egg-info/top_level.txt
+[2.622s] reading manifest file '../../build/go2_vision/go2_vision.egg-info/SOURCES.txt'
+[2.624s] writing manifest file '../../build/go2_vision/go2_vision.egg-info/SOURCES.txt'
+[2.624s] running build
+[2.624s] running build_py
+[2.625s] running install
+[2.626s] running install_lib
+[2.629s] running install_data
+[2.630s] running install_egg_info
+[2.633s] removing '/home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages/go2_vision-0.0.1-py3.8.egg-info' (and everything under it)
+[2.634s] Copying ../../build/go2_vision/go2_vision.egg-info to /home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages/go2_vision-0.0.1-py3.8.egg-info
+[2.635s] running install_scripts
+[2.670s] Installing backpack_detector script to /home/unitree/ayapov_ws/install/go2_vision/lib/go2_vision
+[2.671s] writing list of installed files to '/home/unitree/ayapov_ws/build/go2_vision/install.log'
+[2.725s] Invoked command in '/home/unitree/ayapov_ws/src/go2_vision' returned '0': PYTHONPATH=/home/unitree/ayapov_ws/build/go2_vision/prefix_override:/home/unitree/ayapov_ws/install/go2_vision/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/go2_vision build --build-base /home/unitree/ayapov_ws/build/go2_vision/build install --record /home/unitree/ayapov_ws/build/go2_vision/install.log --install-scripts $base/lib/go2_vision --single-version-externally-managed

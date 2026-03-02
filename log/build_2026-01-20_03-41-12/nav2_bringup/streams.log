@@ -1,0 +1,75 @@
+[0.366s] Invoking command in '/home/unitree/ayapov_ws/build/nav2_bringup': AMENT_PREFIX_PATH=/home/unitree/ayapov_ws/install/slam_toolbox:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/unitree/ayapov_ws/src/navigation2/nav2_bringup/bringup -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/nav2_bringup
+[0.467s] -- The C compiler identification is GNU 9.4.0
+[0.559s] -- The CXX compiler identification is GNU 9.4.0
+[0.567s] -- Check for working C compiler: /usr/bin/cc
+[0.700s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.703s] -- Detecting C compiler ABI info
+[0.848s] -- Detecting C compiler ABI info - done
+[0.882s] -- Detecting C compile features
+[0.883s] -- Detecting C compile features - done
+[0.888s] -- Check for working CXX compiler: /usr/bin/c++
+[1.038s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.041s] -- Detecting CXX compiler ABI info
+[1.200s] -- Detecting CXX compiler ABI info - done
+[1.233s] -- Detecting CXX compile features
+[1.234s] -- Detecting CXX compile features - done
+[1.240s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.287s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.287s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.697s] -- Found nav2_common: 0.4.7 (/opt/ros/foxy/share/nav2_common/cmake)
+[1.700s] -- Found navigation2: 0.4.7 (/opt/ros/foxy/share/navigation2/cmake)
+[1.700s] -- Setting build type to Release as none was specified.
+[1.703s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[1.909s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.914s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.915s] -- Added test 'lint_cmake' to check CMake code style
+[1.916s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[1.919s] -- Added test 'xmllint' to check XML markup files
+[1.923s] -- Configuring done
+[1.927s] -- Generating done
+[1.929s] -- Build files have been written to: /home/unitree/ayapov_ws/build/nav2_bringup
+[1.938s] Invoked command in '/home/unitree/ayapov_ws/build/nav2_bringup' returned '0': AMENT_PREFIX_PATH=/home/unitree/ayapov_ws/install/slam_toolbox:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/unitree/ayapov_ws/src/navigation2/nav2_bringup/bringup -DCMAKE_INSTALL_PREFIX=/home/unitree/ayapov_ws/install/nav2_bringup
+[1.944s] Invoking command in '/home/unitree/ayapov_ws/build/nav2_bringup': AMENT_PREFIX_PATH=/home/unitree/ayapov_ws/install/slam_toolbox:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/unitree/ayapov_ws/build/nav2_bringup -- -j4 -l4
+[2.032s] Invoked command in '/home/unitree/ayapov_ws/build/nav2_bringup' returned '0': AMENT_PREFIX_PATH=/home/unitree/ayapov_ws/install/slam_toolbox:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/unitree/ayapov_ws/build/nav2_bringup -- -j4 -l4
+[2.081s] Invoking command in '/home/unitree/ayapov_ws/build/nav2_bringup': AMENT_PREFIX_PATH=/home/unitree/ayapov_ws/install/slam_toolbox:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/unitree/ayapov_ws/build/nav2_bringup
+[2.102s] -- Install configuration: "Release"
+[2.102s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/launch
+[2.102s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/launch/bringup_launch.py
+[2.103s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/launch/multi_tb3_simulation_launch.py
+[2.103s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/launch/slam_launch.py
+[2.103s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/launch/tb3_simulation_launch.py
+[2.103s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/launch/spawn_tb3_launch.py
+[2.103s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/launch/rviz_launch.py
+[2.103s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/launch/navigation_launch.py
+[2.104s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/launch/localization_launch.py
+[2.104s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/maps
+[2.104s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/maps/turtlebot3_world.pgm
+[2.105s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/maps/turtlebot3_world.yaml
+[2.105s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/rviz
+[2.105s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/rviz/nav2_default_view.rviz
+[2.105s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/rviz/nav2_namespaced_view.rviz
+[2.105s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/worlds
+[2.106s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/worlds/world_only.model
+[2.106s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/worlds/waffle.model
+[2.106s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/params
+[2.106s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/params/nav2_params.yaml
+[2.106s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/params/nav2_multirobot_params_1.yaml
+[2.107s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/params/nav2_multirobot_params_2.yaml
+[2.107s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/urdf
+[2.107s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/urdf/turtlebot3_waffle.urdf
+[2.107s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/ament_index/resource_index/package_run_dependencies/nav2_bringup
+[2.108s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/ament_index/resource_index/parent_prefix_path/nav2_bringup
+[2.108s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/environment/ament_prefix_path.sh
+[2.108s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/environment/ament_prefix_path.dsv
+[2.109s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/environment/path.sh
+[2.109s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/environment/path.dsv
+[2.109s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/local_setup.bash
+[2.110s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/local_setup.sh
+[2.110s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/local_setup.zsh
+[2.110s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/local_setup.dsv
+[2.110s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/package.dsv
+[2.111s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/ament_index/resource_index/packages/nav2_bringup
+[2.111s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/cmake/nav2_bringupConfig.cmake
+[2.111s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/cmake/nav2_bringupConfig-version.cmake
+[2.111s] -- Installing: /home/unitree/ayapov_ws/install/nav2_bringup/share/nav2_bringup/package.xml
+[2.116s] Invoked command in '/home/unitree/ayapov_ws/build/nav2_bringup' returned '0': AMENT_PREFIX_PATH=/home/unitree/ayapov_ws/install/slam_toolbox:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/unitree/ayapov_ws/install/slam_toolbox:/home/unitree/ayapov_ws/install/pointcloud_to_laserscan:/home/unitree/ayapov_ws/install/rslidar_sdk:/home/unitree/ayapov_ws/install/rslidar_msg:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy LD_LIBRARY_PATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/unitree/ayapov_ws/install/slam_toolbox/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/unitree/ayapov_ws/build/nav2_bringup
